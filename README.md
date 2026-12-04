@@ -21,3 +21,8 @@ lake build Challenge Solution
 ```
 
 The global rational converse (`Free236ConverseConjecture`: every rational $r \notin \{-5/4, 3/2, 10/3\}$ collides) remains open. No human mathematician has yet refereed the proof.
+
+## Prior Work and Antecedents
+
+- **David A. Klarner**, *"A sufficient condition for certain semigroups to be free"* (`https://doi.org/10.1016/0021-8693(82)90009-6`) — Paywalled primary source read via Lagarias (2003, entry 97) [to check]. Proves the interval-ordering sufficiency criterion and identifies the six free (2, 3, 6) integer triples formalized over arbitrary characteristic-zero fields in...
+- **Jeffrey C. Lagarias**, *"The 3x + 1 problem: An annotated bibliography (1963-1999)"* (`https://arxiv.org/abs/math/0309224`) — Entry 97 read in full. Records Klarner (1982) and Crampin-Hilton's relation 2.6 = 3.2.2 for <2x + 1, 3x + 1, 6x + 1> formalized in Free236Machines/Examples.lean.
