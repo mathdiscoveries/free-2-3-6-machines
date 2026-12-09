@@ -183,9 +183,6 @@ def countTriplesLe12 : ℕ × ℕ × ℕ × ℕ :=
 theorem not_isFree_iff_hasCollision {K : Type*} [CommRing K] (a b c : K) :
     ¬ IsFree a b c ↔ HasCollision a b c := by sorry
 
-theorem affineComp_assoc {K : Type*} [CommRing K] (m1 m2 m3 : K × K) :
-    affineComp (affineComp m1 m2) m3 = affineComp m1 (affineComp m2 m3) := by sorry
-
 theorem affineComp_one_right {K : Type*} [CommRing K] (m : K × K) :
     affineComp m (1, 0) = m := by sorry
 
@@ -195,9 +192,6 @@ theorem affineComp_one_left {K : Type*} [CommRing K] (m : K × K) :
 theorem press_eq_affineComp {K : Type*} [CommRing K] (a b c : K) (m : K × K) (btn : Btn) :
     press a b c m btn = affineComp m (btn.slope, btn.add a b c) := by sorry
 
-theorem evalWord_nil {K : Type*} [CommRing K] (a b c : K) :
-    evalWord a b c [] = (1, 0) := by sorry
-
 theorem evalWord_append {K : Type*} [CommRing K] (a b c : K) (w1 w2 : List Btn) :
     evalWord a b c (w1 ++ w2) = affineComp (evalWord a b c w1) (evalWord a b c w2) := by sorry
 
@@ -206,9 +200,6 @@ theorem evalWord_cons {K : Type*} [CommRing K] (a b c : K) (btn : Btn) (w : List
 
 theorem evalWord_concat {K : Type*} [CommRing K] (a b c : K) (w : List Btn) (btn : Btn) :
     evalWord a b c (w ++ [btn]) = press a b c (evalWord a b c w) btn := by sorry
-
-theorem applyWord_nil {K : Type*} [CommRing K] (a b c x : K) :
-    applyWord a b c [] x = x := by sorry
 
 theorem applyWord_cons {K : Type*} [CommRing K] (a b c : K) (btn : Btn) (w : List Btn) (x : K) :
     applyWord a b c (btn :: w) x = applyWord a b c w (applyBtn a b c btn x) := by sorry

@@ -4,7 +4,7 @@ version: "v0.4"
 project:
   name: "Free (2, 3, 6) Affine Button Machines: Conjugacy Reduction, Stick Tilings, and Pure-Kernel Height-100 Classification"
   description: >-
-    Studies the affine semigroup S(a, b, c) = <2x + a, 3x + b, 6x + c> over characteristic-zero fields K. Proves 2a = b forces 2.3 = 3.2, while for 2a != b the ratio r = (5a - c)/(2a - b) is a complete affine-conjugacy invariant deciding freeness; formalizes Klarner's 1982 sufficiency theorem via open-interval ping-pong alongside Klarner's six integer triples and six [0, 1] stick tilings pairing into {-5/4, 3/2, 10/3}; proves evalAB injectivity and freeness of every irrational ratio over R; classifies all length-<=2 loci {0, 1, 2, 5/2, inf} and minimal-multiplier distinct ends; discharges the full height-100 rational iff classification (1 <= q <= 100, |p| <= 100; 12,172 finite non-Klarner collisions across 10 Init-only shards) and integer triples |5a - c|, |2a - b| <= 100 (including [0, 12]^3); and verifies nine worked/extremal collisions up to M = 725,594,112. Pure-kernel Lean 4.35 + Mathlib (7/7 main results, 112 compared theorems, 0 sorry, 0 native_decide, standard axioms only); rational converse remains open. Unrefereed. https://mathdiscoveries.org/results/free-2-3-6-machines
+    Studies the affine semigroup S(a, b, c) = <2x + a, 3x + b, 6x + c> over characteristic-zero fields K. Proves 2a = b forces 2.3 = 3.2, while for 2a != b the ratio r = (5a - c)/(2a - b) is a complete affine-conjugacy invariant deciding freeness; formalizes Klarner's 1982 sufficiency theorem via open-interval ping-pong alongside Klarner's six integer triples and six [0, 1] stick tilings pairing into {-5/4, 3/2, 10/3}; proves evalAB injectivity and freeness of every irrational ratio over R; classifies all length-<=2 loci {0, 1, 2, 5/2, inf} and minimal-multiplier distinct ends; discharges the full height-100 rational iff classification (1 <= q <= 100, |p| <= 100; 12,172 finite non-Klarner collisions across 10 Init-only shards) and integer triples |5a - c|, |2a - b| <= 100 (including [0, 12]^3); and verifies nine worked/extremal collisions up to M = 725,594,112. Pure-kernel Lean 4.35 + Mathlib (7/7 main results, 109 compared theorems, 0 sorry, 0 native_decide, standard axioms only); rational converse remains open. Unrefereed. https://mathdiscoveries.org/results/free-2-3-6-machines
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -26,10 +26,10 @@ sources:
     author_endorsement: participated
     note: >-
       Companion version 2 preprint. Covers all 7/7 proved main results and all 7/7 abstract
-      claims unconditionally in pure-kernel Lean 4 with zero external certificates (112
+      claims unconditionally in pure-kernel Lean 4 with zero external certificates (109
       compared theorems in this repository; 134/134 audited declarations in the companion
       verification archive's axiom receipt). The global rational converse conjecture
-      (Free236ConverseConjecture) remains open. Generated and checked by AI research agents
+      (Free236ConverseConjecture) remains open. Generated and checked by AI systems
       built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.
   - title: "A sufficient condition for certain semigroups to be free"
     authors:
@@ -53,10 +53,19 @@ sources:
     note: >-
       Entry 97 read in full. Records Klarner (1982) and Crampin-Hilton's relation 2.6 = 3.2.2
       for <2x + 1, 3x + 1, 6x + 1> formalized in Free236Machines/Examples.lean.
+  - title: "Klarner's sequences have density 0"
+    authors:
+      - "Alexander Kalmynin"
+    id: "https://arxiv.org/abs/2611.22034"
+    type: paper
+    location: "https://arxiv.org/abs/2611.22034"
+    relationship: background
+    author_endorsement: n/a
+    note: "Kalmynin (2026, arXiv:2611.22034) proves asymptotic density zero for orbits of Klarner's six exact triples from any density-zero seed set."
 
 status:
   scope: >-
-    All 112 compared theorems in comparator.json (and all Free236Machines modules in this
+    All 109 compared theorems in comparator.json (and all Free236Machines modules in this
     repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero sorry, zero
     native_decide, and only standard axioms [propext, Classical.choice, Quot.sound]; all 134/134
     public declarations of the companion manuscript snapshot are axiom-audited in the downloadable
@@ -71,15 +80,15 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents produced the proofs and Lean 4.35 formalization; an independent blind read-only OpenAI Codex audit verified statement fidelity against the Google-authored Lean formalization across all 7 proved main results, abstract inventory, and axiom transcript."
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems produced the proofs and Lean 4.35 formalization; an independent blind read-only OpenAI Codex audit verified statement fidelity against the Google-authored Lean formalization across all 7 proved main results, abstract inventory, and axiom transcript."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization with 10 Init-only height-100 collision certificate shards."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "AI systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on any of the 7 proved main results or 7 abstract claims (zero external certificates; the global rational converse conjecture remains explicitly open)."
@@ -91,7 +100,7 @@ review:
   notes: >-
     All 7/7 Lean-proved main results and the full abstract inventory passed an independent blind
     read-only cross-family OpenAI Codex statement-fidelity audit against the Google-authored Lean
-    formalization, plus axiom verification across all 112 compared theorems in Palomar CI
+    formalization, plus axiom verification across all 109 compared theorems in Palomar CI
     and all 134/134 declarations in the companion verification archive's axiom receipt. No human
     mathematician has yet refereed the proof.
 
@@ -100,10 +109,6 @@ alignment:
   statements:
     - source: "not_isFree_iff_hasCollision"
       lean: "Free236Machines.not_isFree_iff_hasCollision"
-      module: "Solution"
-      status: proved
-    - source: "affineComp_assoc"
-      lean: "Free236Machines.affineComp_assoc"
       module: "Solution"
       status: proved
     - source: "affineComp_one_right"
@@ -118,10 +123,6 @@ alignment:
       lean: "Free236Machines.press_eq_affineComp"
       module: "Solution"
       status: proved
-    - source: "evalWord_nil"
-      lean: "Free236Machines.evalWord_nil"
-      module: "Solution"
-      status: proved
     - source: "evalWord_append"
       lean: "Free236Machines.evalWord_append"
       module: "Solution"
@@ -132,10 +133,6 @@ alignment:
       status: proved
     - source: "evalWord_concat"
       lean: "Free236Machines.evalWord_concat"
-      module: "Solution"
-      status: proved
-    - source: "applyWord_nil"
-      lean: "Free236Machines.applyWord_nil"
       module: "Solution"
       status: proved
     - source: "applyWord_cons"

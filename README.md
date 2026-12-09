@@ -1,6 +1,6 @@
 # Free $(2, 3, 6)$ Affine Button Machines: Conjugacy Reduction, Stick Tilings, and Pure-Kernel Height-$100$ Classification
 
-Pure-kernel Lean 4.35 + Mathlib formalization covering **all 7 of 7 proved main results (100%)** and **all 7 of 7 abstract claims (100%)** with **zero external certificates** (`112` compared theorems in `Challenge.lean` / `Solution.lean`; `134/134` axiom-audited public declarations in the companion manuscript's verification archive at mathdiscoveries.org, zero `sorry` in `Solution.lean`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only).
+Pure-kernel Lean 4.35 + Mathlib formalization covering **all 7 of 7 proved main results (100%)** and **all 7 of 7 abstract claims (100%)** with **zero external certificates** (`109` compared theorems in `Challenge.lean` / `Solution.lean`; `134/134` axiom-audited public declarations in the companion manuscript's verification archive at mathdiscoveries.org, zero `sorry` in `Solution.lean`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only).
 
 - **Companion preprint, interactive Lean 4 Proof Blueprint, and verification archive:** https://mathdiscoveries.org/results/free-2-3-6-machines
 - **Author:** Tyler B. Hughes (AI-assisted mathematical research and formalization; unrefereed)
@@ -24,5 +24,6 @@ The global rational converse (`Free236ConverseConjecture`: every rational $r \no
 
 ## Prior Work and Antecedents
 
-- **David A. Klarner**, *"A sufficient condition for certain semigroups to be free"* (`https://doi.org/10.1016/0021-8693(82)90009-6`) — Paywalled primary source read via Lagarias (2003, entry 97) [to check]. Proves the interval-ordering sufficiency criterion and identifies the six free (2, 3, 6) integer triples formalized over arbitrary characteristic-zero fields in...
-- **Jeffrey C. Lagarias**, *"The 3x + 1 problem: An annotated bibliography (1963-1999)"* (`https://arxiv.org/abs/math/0309224`) — Entry 97 read in full. Records Klarner (1982) and Crampin-Hilton's relation 2.6 = 3.2.2 for <2x + 1, 3x + 1, 6x + 1> formalized in Free236Machines/Examples.lean.
+- **David A. Klarner**, *"A sufficient condition for certain semigroups to be free"* ([doi:10.1016/0021-8693(82](https://doi.org/10.1016/0021-8693(82)) — Paywalled primary source read via Lagarias (2003, entry 97) [to check]. Proves the interval-ordering sufficiency criterion and identifies the six free (2, 3, 6) integer triples formalized over arbitrary characteristic-zero fields in Free236Machines/Klarner.lean and Free236Machines/Main.lean (main_klarner_sufficiency).
+- **Jeffrey C. Lagarias**, *"The 3x + 1 problem: An annotated bibliography (1963-1999)"* ([arXiv:math/0309224](https://arxiv.org/abs/math/0309224)) — Entry 97 read in full. Records Klarner (1982) and Crampin-Hilton's relation 2.6 = 3.2.2 for <2x + 1, 3x + 1, 6x + 1> formalized in Free236Machines/Examples.lean.
+- **Alexander Kalmynin**, *"Klarner's sequences have density 0"* ([arXiv:2611.22034](https://arxiv.org/abs/2611.22034)) — Kalmynin (2026, arXiv:2611.22034) proves asymptotic density zero for orbits of Klarner's six exact triples from any density-zero seed set.
