@@ -1,0 +1,2908 @@
+{
+  "status": "PASS",
+  "verify_file": "Free236Machines/Verify.lean",
+  "print_axioms_statements": 134,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 134,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.IsKlarnerRatio",
+      "snippet": "r = 3 / 2 ∨ r = 10 / 3 ∨ r = -5 / 4",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 164,
+      "kind": "nat_truncating_sub",
+      "declaration": "Free236Machines.countCoprimeRow",
+      "snippet": "countCoprimeRange (H + 1) q 1 30 0 + countCoprimeRange (H + 1) q 31 (H - 30) 0",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 195,
+      "kind": "nat_truncating_sub",
+      "declaration": "Free236Machines.countTriplesAB",
+      "snippet": "let num : ℤ := 5 * (a : ℤ) - (c : ℤ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 144,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.invBtn",
+      "snippet": "(y - btn.add a b c) / btn.slope",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 413,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.main_height100_iff",
+      "snippet": "(hnd : 2 * a ≠ b) (hr : ratio a b c = (p : K) / (q : K)) :",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 424,
+      "kind": "nat_truncating_sub",
+      "declaration": "Free236Machines.prop_int_cube_counts_complete",
+      "snippet": "(∀ a b c : ℤ, |5 * a - c| ≤ 100 → |2 * a - b| ≤ 100 →",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 395,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.prop_short_loci_complete",
+      "snippet": "(evalWord a b c [.b3, .b6] = evalWord a b c [.b6, .b3] ↔ ratio a b c = 5 / 2) ∧",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 462,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.prop_witnesses_complete",
+      "snippet": "((invBtn 1 1 1 .b2 (-1) = -1 ∧ invBtn 1 1 1 .b2 (-1 / 5) = -3 / 5) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 130,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.ratio",
+      "snippet": "(5 * a - c) / (2 * a - b)",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 319,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.thm_conjugacy_complete",
+      "snippet": "(∀ (a b c : K) (p : ℤ) (q : ℕ), q ≠ 0 → 2 * a ≠ b → ratio a b c = (p : K) / (q : K) →",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 305,
+      "kind": "nat_truncating_sub",
+      "declaration": "Free236Machines.thm_conjugacy_complete",
+      "snippet": "c - 5 * a ≠ 0 ∧ a = (c - 5 * a) * 0 + a ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 376,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.thm_irrational_complete",
+      "snippet": "(((evalAB w2).2.1 : ℤ) - ((evalAB w1).2.1 : ℤ) : K) /",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 333,
+      "kind": "division_operator",
+      "declaration": "Free236Machines.thm_klarner_complete",
+      "snippet": "(ratio (0 : K) 2 3 = 3 / 2 ∧ ratio (1 : K) 0 2 = 3 / 2 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 7,
+    "exact_lean_claims": 7,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 7,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "Free236Machines",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Free236Machines/Sanity.lean",
+  "source_files": 22,
+  "sources_sha256": "320af89de8c2fc8a99a28cc138c2a31d7fbba0c3bbc26f21399706b792eb95d6",
+  "per_file_sha256": {
+    "Free236Machines.lean": "9b98e82f25a654f0d469817a1b4bd300dcf4d0cd9c9b4379d55174c6ad69503e",
+    "Free236Machines/CensusHeight100.lean": "838ec75cb857220380080b9b5518765b3ee988501c74ff8964ea7cbd4565795c",
+    "Free236Machines/CertChecker.lean": "4d4d9c64054b65ca8c8fd88552b2acc4fcef2b4ed4f82fb774690d83fc53db21",
+    "Free236Machines/CertShard01.lean": "5a3ab2323aa3c65d4c8234469e2fe2746a1464646233196057ab90c9cdc7f9dd",
+    "Free236Machines/CertShard02.lean": "badfa4f9d2e100f39974f7e84c8a781beb3eb30c71e92dc7b00ded5535872e90",
+    "Free236Machines/CertShard03.lean": "e92a69582f2fe07cc1248730a87c9ee67529af9f34d3afd0d3a4e3fedf244144",
+    "Free236Machines/CertShard04.lean": "1db1151fbf71dea95a7c1bd692d56d9a03fa5fc19336e2a278ffdbedea1e650b",
+    "Free236Machines/CertShard05.lean": "d88135d9ad23d7813ceae2b194582b8b4fc9a9cf89d09ce1d7c68fc1f534ad68",
+    "Free236Machines/CertShard06.lean": "24495790f88e34afd43c60347b2c66905dc9da327032140b21fd594c07dfa1a3",
+    "Free236Machines/CertShard07.lean": "2f6ea6d59e8af83594d596f2d11c34545f55448b1b90b0c804c8563df66a0f95",
+    "Free236Machines/CertShard08.lean": "b39d16330942e131998468927d0633182ec34db348a6e6fad230777468286079",
+    "Free236Machines/CertShard09.lean": "95d37e99e90f7568c4e036cf8912fc30fcab0a2bfdce478e34e01f51236658a6",
+    "Free236Machines/CertShard10.lean": "b3faa74319d4aae3b33afa9de20fdd58687dc3293757ac449a2e1918ca751cd1",
+    "Free236Machines/Conjugacy.lean": "ecae9b9c889b9a0f3168646e1c1a9d27f777609d7f5f891b9ae0c4a053aa7800",
+    "Free236Machines/Defs.lean": "43eabe0583c0930a5a7375a17e0feef818f8feaf260448bb8cef5b929f3afdfc",
+    "Free236Machines/Draft2.lean": "88b3d2d582320dadcef45a17f50f239586bc04e9e76a75eb7980e94ae1104e28",
+    "Free236Machines/Examples.lean": "90069cd339abe985669df1e107ac90381be0870c6d2a3d909d5e2a6fecc74140",
+    "Free236Machines/Klarner.lean": "39beff28a4b3d33c7455a128805f70003f64626fdbe2df15b1a749182a2b86e6",
+    "Free236Machines/Main.lean": "12e045d9de3f9b42c3a4b1b1881f57e8f06e1f2728bec2fd93bb607fab321a87",
+    "Free236Machines/Sanity.lean": "ac0763afac79497beeb3694e0222159f3230e3a6a662560c4100342717c3318e",
+    "Free236Machines/Verify.lean": "3cfe89ccb1cd1b3277c439409c6f4467719e5fdfef5dc0a35661ce36d5cb095a",
+    "Free236Machines/VerifyDraft2.lean": "c246ec8f337c6e2eee8dbf42e07efc2d616255b7136bf574a6493c928dc60556"
+  },
+  "inputs_sha256": {
+    "Free236Machines/Verify.lean": "3cfe89ccb1cd1b3277c439409c6f4467719e5fdfef5dc0a35661ce36d5cb095a",
+    "Free236Machines.lean": "9b98e82f25a654f0d469817a1b4bd300dcf4d0cd9c9b4379d55174c6ad69503e",
+    "Free236Machines/CensusHeight100.lean": "838ec75cb857220380080b9b5518765b3ee988501c74ff8964ea7cbd4565795c",
+    "Free236Machines/CertChecker.lean": "4d4d9c64054b65ca8c8fd88552b2acc4fcef2b4ed4f82fb774690d83fc53db21",
+    "Free236Machines/CertShard01.lean": "5a3ab2323aa3c65d4c8234469e2fe2746a1464646233196057ab90c9cdc7f9dd",
+    "Free236Machines/CertShard02.lean": "badfa4f9d2e100f39974f7e84c8a781beb3eb30c71e92dc7b00ded5535872e90",
+    "Free236Machines/CertShard03.lean": "e92a69582f2fe07cc1248730a87c9ee67529af9f34d3afd0d3a4e3fedf244144",
+    "Free236Machines/CertShard04.lean": "1db1151fbf71dea95a7c1bd692d56d9a03fa5fc19336e2a278ffdbedea1e650b",
+    "Free236Machines/CertShard05.lean": "d88135d9ad23d7813ceae2b194582b8b4fc9a9cf89d09ce1d7c68fc1f534ad68",
+    "Free236Machines/CertShard06.lean": "24495790f88e34afd43c60347b2c66905dc9da327032140b21fd594c07dfa1a3",
+    "Free236Machines/CertShard07.lean": "2f6ea6d59e8af83594d596f2d11c34545f55448b1b90b0c804c8563df66a0f95",
+    "Free236Machines/CertShard08.lean": "b39d16330942e131998468927d0633182ec34db348a6e6fad230777468286079",
+    "Free236Machines/CertShard09.lean": "95d37e99e90f7568c4e036cf8912fc30fcab0a2bfdce478e34e01f51236658a6",
+    "Free236Machines/CertShard10.lean": "b3faa74319d4aae3b33afa9de20fdd58687dc3293757ac449a2e1918ca751cd1",
+    "Free236Machines/Conjugacy.lean": "ecae9b9c889b9a0f3168646e1c1a9d27f777609d7f5f891b9ae0c4a053aa7800",
+    "Free236Machines/Defs.lean": "43eabe0583c0930a5a7375a17e0feef818f8feaf260448bb8cef5b929f3afdfc",
+    "Free236Machines/Draft2.lean": "88b3d2d582320dadcef45a17f50f239586bc04e9e76a75eb7980e94ae1104e28",
+    "Free236Machines/Examples.lean": "90069cd339abe985669df1e107ac90381be0870c6d2a3d909d5e2a6fecc74140",
+    "Free236Machines/Klarner.lean": "39beff28a4b3d33c7455a128805f70003f64626fdbe2df15b1a749182a2b86e6",
+    "Free236Machines/Main.lean": "12e045d9de3f9b42c3a4b1b1881f57e8f06e1f2728bec2fd93bb607fab321a87",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "8387fc7272d59f829a1e3a7f652f29f1a5eaebad656612d647e4a8d3efb223b8"
+  },
+  "per_file_code_signatures": {
+    "Free236Machines.lean": {
+      "code_sha256": "cb8df5f52a15ee4bebe9f7c48734f1e6b44b594ac055046e3034a4b65f699afc",
+      "code_lines": 19,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CensusHeight100.lean": {
+      "code_sha256": "81903415459c8c04567f9a2d94fbef23f798fd17ff29d6508d2cf2b19039bc9d",
+      "code_lines": 475,
+      "doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          390,
+          false,
+          "decl_doc"
+        ],
+        [
+          429,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ],
+        [
+          447,
+          false,
+          "decl_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertChecker.lean": {
+      "code_sha256": "4104e3ed6956542e4c52eb28e07c38323cb1a45048f9c4360e725d8258e5f8f6",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard01.lean": {
+      "code_sha256": "02798e9bbea945a3c049049e8b2b04710d83b1e9102947c2347fe0b25bb7400e",
+      "code_lines": 506,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard02.lean": {
+      "code_sha256": "c9a5f00d58288726c495917eb1393e0f15da7b320b5e00a8763d02f8038e6f18",
+      "code_lines": 489,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard03.lean": {
+      "code_sha256": "7a86607819f25d7d48ba1b095f92fd3633bfa4f89cde25b05813f48fa34a5d3b",
+      "code_lines": 487,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard04.lean": {
+      "code_sha256": "6302d2e6d285fdd7b14c7673e4f22fa19d4e40035a5585a197c991b4f32ceb62",
+      "code_lines": 489,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard05.lean": {
+      "code_sha256": "16ec46c4ee6895b63194d55b4b5dacaa9b696db61c81b88a2ec3a4775c6e219d",
+      "code_lines": 498,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard06.lean": {
+      "code_sha256": "554c13ec80290d17621e6a3b2714e24af37c9f01d52c170232ed39c29b36ce4f",
+      "code_lines": 489,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard07.lean": {
+      "code_sha256": "cb8624e2dbc2b2e3e9b404ef8ba19145da078ac27b9939dd7e79429b9e186b20",
+      "code_lines": 492,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard08.lean": {
+      "code_sha256": "86c243541bbabc3d03902a1371a3ca19b604290eb8e53164f1e4f6f53fda9eb0",
+      "code_lines": 503,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard09.lean": {
+      "code_sha256": "044a125d193385ec1543f14eb7989eee8922c1a34df8fab8d839c44b14ac42c3",
+      "code_lines": 497,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/CertShard10.lean": {
+      "code_sha256": "519468a9d785f0e69d3be79e6fd87267fc7280af662ffc1b402400e26490d86e",
+      "code_lines": 495,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Conjugacy.lean": {
+      "code_sha256": "c6fb00c1157145df1d774e05d0e9f74c2b430ee21d3ead9dbece9243fb2780f1",
+      "code_lines": 188,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Defs.lean": {
+      "code_sha256": "d7a1f8eabdabffd72cd758bb2d11c6bc02015dba9902a1383a51018c93a063fe",
+      "code_lines": 287,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Draft2.lean": {
+      "code_sha256": "293a85227e025f4003867d54c39be8e0e5630344d44e63e3868c6fca75d22d2f",
+      "code_lines": 524,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          314,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          422,
+          false,
+          "decl_doc"
+        ],
+        [
+          444,
+          false,
+          "decl_doc"
+        ],
+        [
+          463,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Examples.lean": {
+      "code_sha256": "6c796e338165dd6e426d1d2319ad36dcc4a595a659b9ebe3e3a382ed3813d704",
+      "code_lines": 180,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Klarner.lean": {
+      "code_sha256": "8f35f2a233f667b64f2a58ef2cf5fe826f90c5342a80b3d6abec44c105f56593",
+      "code_lines": 258,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Main.lean": {
+      "code_sha256": "e8605a94da3197d36649d4dfbe9abcbeb1beb4629c3df18d1a87aeca6fad918e",
+      "code_lines": 34,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Sanity.lean": {
+      "code_sha256": "ba0db53b7f513c930e1b4e5967feb8145c31cba253822bd49d54ec94a001ba3a",
+      "code_lines": 148,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "mod_doc"
+        ],
+        [
+          72,
+          false,
+          "mod_doc"
+        ],
+        [
+          88,
+          false,
+          "mod_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "mod_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/Verify.lean": {
+      "code_sha256": "18d287879ce3f80e4c6bd9d50df3a1ebf720560b2d39a9f3efd6ed532a55a72f",
+      "code_lines": 136,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Free236Machines/VerifyDraft2.lean": {
+      "code_sha256": "18d287879ce3f80e4c6bd9d50df3a1ebf720560b2d39a9f3efd6ed532a55a72f",
+      "code_lines": 136,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "8387fc7272d59f829a1e3a7f652f29f1a5eaebad656612d647e4a8d3efb223b8",
+    "lakefile.toml": "80102320ef2dd78b5b168edb0a027435051e196d7c75360e4d2177fa0b87a787"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "Free236Machines.Sanity.applyWord_affirm",
+      "Free236Machines.Sanity.word320_213_affirm",
+      "Free236Machines.Sanity.word543_163_affirm",
+      "Free236Machines.Sanity.ratio_negate",
+      "Free236Machines.Sanity.countTriplesLe12_goA_affirm",
+      "Free236Machines.Sanity.countReducedBlock_affirm",
+      "Free236Machines.Sanity.addQuad_negate",
+      "Free236Machines.Sanity.countTriplesAB_goC_negate",
+      "Free236Machines.Sanity.countTriplesA_affirm",
+      "Free236Machines.Sanity.gcdFuel_negate",
+      "Free236Machines.Sanity.wordM99_79_negate",
+      "Free236Machines.Sanity.countReducedFinite_30_negate",
+      "Free236Machines.Sanity.wordM86_69_affirm",
+      "Free236Machines.Sanity.btn_slope_affirm",
+      "Free236Machines.Sanity.evalAB_affirm",
+      "Free236Machines.Sanity.wordM29_23_affirm",
+      "Free236Machines.Sanity.countTriplesAB_affirm",
+      "Free236Machines.Sanity.collision_premise_witness",
+      "Free236Machines.Sanity.press_affirm",
+      "Free236Machines.Sanity.countTriplesA_goB_negate",
+      "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+      "Free236Machines.Sanity.evalWord_affirm",
+      "Free236Machines.Sanity.wordM201_161_affirm",
+      "Free236Machines.Sanity.isFree_negate",
+      "Free236Machines.Sanity.isKlarnerRatio_affirm",
+      "Free236Machines.Sanity.evalWord_negate",
+      "Free236Machines.Sanity.applyBtn_affirm",
+      "Free236Machines.Sanity.ratio_affirm",
+      "Free236Machines.Sanity.countCoprimeRange_negate",
+      "Free236Machines.Sanity.wordM86_69_negate",
+      "Free236Machines.Sanity.invBtn_affirm",
+      "Free236Machines.Sanity.countTriplesA_negate",
+      "Free236Machines.Sanity.invWord_affirm",
+      "Free236Machines.Sanity.word108_affirm",
+      "Free236Machines.Sanity.addQuad_affirm",
+      "Free236Machines.Sanity.word320_213_negate",
+      "Free236Machines.Sanity.word1353_904_affirm",
+      "Free236Machines.Sanity.btn_add_affirm",
+      "Free236Machines.Sanity.countCoprimeRow_branches_affirm",
+      "Free236Machines.Sanity.countTriplesLe12_affirm",
+      "Free236Machines.Sanity.wordM99_79_affirm",
+      "Free236Machines.Sanity.applyBtn_negate",
+      "Free236Machines.Sanity.stepAB_affirm",
+      "Free236Machines.Sanity.evalABAux_negate",
+      "Free236Machines.Sanity.countReducedFinite_affirm",
+      "Free236Machines.Sanity.main_height100_iff_nonvacuous",
+      "Free236Machines.Sanity.applyWord_negate",
+      "Free236Machines.Sanity.countCoprimeRow_negate",
+      "Free236Machines.Sanity.btn_add_negate",
+      "Free236Machines.Sanity.irrational_premise_witness",
+      "Free236Machines.Sanity.countTriplesLe12_goA_negate",
+      "Free236Machines.Sanity.countTriplesLe12_negate",
+      "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+      "Free236Machines.Sanity.press_negate",
+      "Free236Machines.Sanity.countCoprimeRow_affirm",
+      "Free236Machines.Sanity.stepAB_negate",
+      "Free236Machines.Sanity.wordM29_23_negate",
+      "Free236Machines.Sanity.countTriplesAB_goC_affirm",
+      "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+      "Free236Machines.Sanity.countCoprimeRow_61_negate",
+      "Free236Machines.Sanity.invBtn_negate",
+      "Free236Machines.Sanity.countReducedBlock_negate",
+      "Free236Machines.Sanity.evalABAux_affirm",
+      "Free236Machines.Sanity.gcdFuel_affirm",
+      "Free236Machines.Sanity.word108_negate",
+      "Free236Machines.Sanity.countCoprimeRange_affirm",
+      "Free236Machines.Sanity.countTriplesAB_negate",
+      "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+      "Free236Machines.Sanity.word1353_904_negate",
+      "Free236Machines.Sanity.evalAB_negate",
+      "Free236Machines.Sanity.countTriplesA_goB_affirm",
+      "Free236Machines.Sanity.thm_klarner_complete_nonvacuous",
+      "Free236Machines.Sanity.invWord_negate",
+      "Free236Machines.Sanity.isFree_affirm",
+      "Free236Machines.Sanity.height100_both_sides",
+      "Free236Machines.Sanity.word543_163_negate",
+      "Free236Machines.Sanity.wordM201_161_negate",
+      "Free236Machines.Sanity.btn_slope_negate",
+      "Free236Machines.Sanity.isKlarnerRatio_negate",
+      "Free236Machines.Sanity.countReducedFinite_negate"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 38,
+    "negative_tests": 36,
+    "errors": []
+  },
+  "declarations_verified": 134,
+  "axioms_stdout_sha256": "4a4b3d22f5d3bc0c141e09d491bf85d001421eb0737061704f95c4c75e711b7d",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "Free236Machines.extremal_height100_max_mult_lengths": "And (Eq Free236Machines.wordM86_69A.length 14) (Eq Free236Machines.wordM86_69B.length 15)",
+      "Free236Machines.gcdFuel_eq_gcd": "∀ (fuel a b : Nat), instLTNat.lt b fuel → Eq (Free236Machines.gcdFuel fuel a b) (a.gcd b)",
+      "Free236Machines.decodeCodeAux_injective": "∀ (fuel c1 c2 : Nat) (w : List Free236Machines.Btn),   Eq (Free236Machines.decodeCodeAux fuel c1) (Option.some w) →     Eq (Free236Machines.decodeCodeAux fuel c2) (Option.some w) → Eq c1 c2",
+      "Free236Machines.evalABCode_sound": "∀ (fuel code N A B : Nat),   Ne (Free236Machines.evalABCode fuel code N A B).fst 0 →     Exists fun w =>       And (Eq (Free236Machines.decodeCodeAux fuel code) (Option.some w))         (Eq (Free236Machines.evalABAux { fst := N, snd := { fst := A, snd := B } } w)           (Free236Machines.evalABCode fuel code N A B))",
+      "Free236Machines.checkPair_sound": "∀ (q : Nat) (isNeg : Bool) (p c1 c2 : Nat),   Eq (Free236Machines.checkPair q isNeg p c1 c2) Bool.true →     Exists fun w1 =>       Exists fun w2 =>         And (Ne w1 w2)           (And (Eq (Free236Machines.evalAB w1).fst (Free236Machines.evalAB w2).fst)             (ite (Eq isNeg Bool.true)               (Eq                 (instHAdd.hAdd (instHMul.hMul (Free236Machines.evalAB w1).snd.fst q)                   (instHMul.hMul (Free236Machines.evalAB w2).snd.snd p))                 (instHAdd.hAdd (instHMul.hMul (Free236Machines.evalAB w2).snd.fst q)                   (instHMul.hMul (Free236Machines.evalAB w1).snd.snd p)))               (Eq                 (instHAdd.hAdd (instHMul.hMul (Free236Machines.evalAB w1).snd.fst q)                   (instHMul.hMul (Free236Machines.evalAB w1).snd.snd p))                 (instHAdd.hAdd (instHMul.hMul (Free236Machines.evalAB w2).snd.fst q)                   (instHMul.hMul (Free236Machines.evalAB w2).snd.snd p)))))",
+      "Free236Machines.checkRange_sound": "∀ (q : Nat) (isNeg : Bool) (count lo : Nat) (wits : List (Prod Nat Nat)),   Eq (Free236Machines.checkRange q isNeg lo count wits) Bool.true →     ∀ (p : Nat),       instLENat.le lo p →         instLTNat.lt p (instHAdd.hAdd lo count) →           Eq (Free236Machines.gcdFuel 101 p q) 1 →             Eq (Free236Machines.isFreeTriple q isNeg p) Bool.false →               Exists fun c1 => Exists fun c2 => Eq (Free236Machines.checkPair q isNeg p c1 c2) Bool.true",
+      "Free236Machines.rowOk_of_checkRange": "∀ (q : Nat) (isNeg : Bool) (lo count : Nat) (wits : List (Prod Nat Nat)),   Eq (Free236Machines.checkRange q isNeg lo count wits) Bool.true →     Free236Machines.RowOk q isNeg lo (instHAdd.hAdd lo count)",
+      "Free236Machines.rowOk_append": "∀ (q : Nat) (isNeg : Bool) (lo mid hi : Nat),   Free236Machines.RowOk q isNeg lo mid → Free236Machines.RowOk q isNeg mid hi → Free236Machines.RowOk q isNeg lo hi",
+      "Free236Machines.rowOk_quad": "∀ (q : Nat) (isNeg : Bool) (a b c d e : Nat),   Free236Machines.RowOk q isNeg a b →     Free236Machines.RowOk q isNeg b c →       Free236Machines.RowOk q isNeg c d → Free236Machines.RowOk q isNeg d e → Free236Machines.RowOk q isNeg a e",
+      "Free236Machines.shard01_ok": "∀ (q : Nat),   instLENat.le 1 q →     instLENat.le q 10 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard02_ok": "∀ (q : Nat),   instLENat.le 11 q →     instLENat.le q 20 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard03_ok": "∀ (q : Nat),   instLENat.le 21 q →     instLENat.le q 30 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard04_ok": "∀ (q : Nat),   instLENat.le 31 q →     instLENat.le q 40 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard05_ok": "∀ (q : Nat),   instLENat.le 41 q →     instLENat.le q 50 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard06_ok": "∀ (q : Nat),   instLENat.le 51 q →     instLENat.le q 60 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard07_ok": "∀ (q : Nat),   instLENat.le 61 q →     instLENat.le q 70 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard08_ok": "∀ (q : Nat),   instLENat.le 71 q →     instLENat.le q 80 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard09_ok": "∀ (q : Nat),   instLENat.le 81 q →     instLENat.le q 90 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.shard10_ok": "∀ (q : Nat),   instLENat.le 91 q →     instLENat.le q 100 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.not_isFree_iff_hasCollision": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K),   Iff (Not (Free236Machines.IsFree a b c)) (Free236Machines.HasCollision a b c)",
+      "Free236Machines.affineComp_assoc": "∀ {K : Type u_1} [inst : CommRing K] (m1 m2 m3 : Prod K K),   Eq (Free236Machines.affineComp (Free236Machines.affineComp m1 m2) m3)     (Free236Machines.affineComp m1 (Free236Machines.affineComp m2 m3))",
+      "Free236Machines.affineComp_one_right": "∀ {K : Type u_1} [inst : CommRing K] (m : Prod K K), Eq (Free236Machines.affineComp m { fst := 1, snd := 0 }) m",
+      "Free236Machines.affineComp_one_left": "∀ {K : Type u_1} [inst : CommRing K] (m : Prod K K), Eq (Free236Machines.affineComp { fst := 1, snd := 0 } m) m",
+      "Free236Machines.press_eq_affineComp": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (m : Prod K K) (btn : Free236Machines.Btn),   Eq (Free236Machines.press a b c m btn)     (Free236Machines.affineComp m { fst := btn.slope, snd := Free236Machines.Btn.add a b c btn })",
+      "Free236Machines.evalWord_nil": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K), Eq (Free236Machines.evalWord a b c List.nil) { fst := 1, snd := 0 }",
+      "Free236Machines.evalWord_append": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (w1 w2 : List Free236Machines.Btn),   Eq (Free236Machines.evalWord a b c (instHAppendOfAppend.hAppend w1 w2))     (Free236Machines.affineComp (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2))",
+      "Free236Machines.evalWord_cons": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (btn : Free236Machines.Btn) (w : List Free236Machines.Btn),   Eq (Free236Machines.evalWord a b c (List.cons btn w))     (Free236Machines.affineComp { fst := btn.slope, snd := Free236Machines.Btn.add a b c btn }       (Free236Machines.evalWord a b c w))",
+      "Free236Machines.evalWord_concat": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (w : List Free236Machines.Btn) (btn : Free236Machines.Btn),   Eq (Free236Machines.evalWord a b c (instHAppendOfAppend.hAppend w (List.cons btn List.nil)))     (Free236Machines.press a b c (Free236Machines.evalWord a b c w) btn)",
+      "Free236Machines.applyWord_nil": "∀ {K : Type u_1} [inst : CommRing K] (a b c x : K), Eq (Free236Machines.applyWord a b c List.nil x) x",
+      "Free236Machines.applyWord_cons": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (btn : Free236Machines.Btn) (w : List Free236Machines.Btn) (x : K),   Eq (Free236Machines.applyWord a b c (List.cons btn w) x)     (Free236Machines.applyWord a b c w (Free236Machines.applyBtn a b c btn x))",
+      "Free236Machines.applyWord_append": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (w1 w2 : List Free236Machines.Btn) (x : K),   Eq (Free236Machines.applyWord a b c (instHAppendOfAppend.hAppend w1 w2) x)     (Free236Machines.applyWord a b c w2 (Free236Machines.applyWord a b c w1 x))",
+      "Free236Machines.applyWord_eq_evalWord": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (w : List Free236Machines.Btn) (x : K),   Eq (Free236Machines.applyWord a b c w x)     (instHAdd.hAdd (instHMul.hMul (Free236Machines.evalWord a b c w).fst x) (Free236Machines.evalWord a b c w).snd)",
+      "Free236Machines.applyWord_eq_iff_evalWord_eq": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (w1 w2 : List Free236Machines.Btn),   Iff (Eq (Free236Machines.applyWord a b c w1) (Free236Machines.applyWord a b c w2))     (Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2))",
+      "Free236Machines.isFree_iff_applyWord_injective": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K),   Iff (Free236Machines.IsFree a b c) (Function.Injective (Free236Machines.applyWord a b c))",
+      "Free236Machines.evalAB_fst_pos": "∀ (w : List Free236Machines.Btn), instLTNat.lt 0 (Free236Machines.evalAB w).fst",
+      "Free236Machines.evalAB_fst_eq_one_iff": "∀ (w : List Free236Machines.Btn), Iff (Eq (Free236Machines.evalAB w).fst 1) (Eq w List.nil)",
+      "Free236Machines.evalWord_eq_evalAB": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (w : List Free236Machines.Btn),   Eq (Free236Machines.evalWord a b c w)     { fst := (Free236Machines.evalAB w).fst.cast,       snd :=         instHSub.hSub           (instHSub.hSub (instHMul.hMul (instHSub.hSub (Free236Machines.evalAB w).fst.cast 1) a)             (instHMul.hMul (Free236Machines.evalAB w).snd.fst.cast (instHSub.hSub (instHMul.hMul 2 a) b)))           (instHMul.hMul (Free236Machines.evalAB w).snd.snd.cast (instHSub.hSub (instHMul.hMul 5 a) c)) }",
+      "Free236Machines.evalWord_fst_eq_evalAB": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K) (w : List Free236Machines.Btn),   Eq (Free236Machines.evalWord a b c w).fst (Free236Machines.evalAB w).fst.cast",
+      "Free236Machines.evalWord_normalForm_eq_evalAB": "∀ {K : Type u_1} [inst : CommRing K] (q p : K) (w : List Free236Machines.Btn),   Eq     (Free236Machines.evalWord 0 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg q)       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg p) w)     { fst := (Free236Machines.evalAB w).fst.cast,       snd :=         SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg           (instHAdd.hAdd (instHMul.hMul (Free236Machines.evalAB w).snd.fst.cast q)             (instHMul.hMul (Free236Machines.evalAB w).snd.snd.cast p)) }",
+      "Free236Machines.evalWord_fst_ne_zero": "∀ {K : Type u_1} [inst : CommRing K] [CharZero K] (a b c : K) (w : List Free236Machines.Btn),   Ne (Free236Machines.evalWord a b c w).fst 0",
+      "Free236Machines.btn_slope_ne_zero": "∀ {K : Type u_1} [inst : CommRing K] [CharZero K] (btn : Free236Machines.Btn), Ne btn.slope 0",
+      "Free236Machines.evalWord_left_cancel": "∀ {K : Type u_1} [inst : CommRing K] [IsDomain K] [CharZero K] (a b c : K) (btn : Free236Machines.Btn)   (w1 w2 : List Free236Machines.Btn),   Iff (Eq (Free236Machines.evalWord a b c (List.cons btn w1)) (Free236Machines.evalWord a b c (List.cons btn w2)))     (Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2))",
+      "Free236Machines.evalWord_right_cancel": "∀ {K : Type u_1} [inst : CommRing K] [IsDomain K] [CharZero K] (a b c : K) (btn : Free236Machines.Btn)   (w1 w2 : List Free236Machines.Btn),   Iff     (Eq (Free236Machines.evalWord a b c (instHAppendOfAppend.hAppend w1 (List.cons btn List.nil)))       (Free236Machines.evalWord a b c (instHAppendOfAppend.hAppend w2 (List.cons btn List.nil))))     (Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2))",
+      "Free236Machines.evalWord_map_ringHom": "∀ {R : Type u_1} {S : Type u_2} [inst : CommRing R] [inst_1 : CommRing S] (f : RingHom R S) (a b c : R)   (w : List Free236Machines.Btn),   Eq     (Free236Machines.evalWord (RingHom.instFunLike.coe f a) (RingHom.instFunLike.coe f b) (RingHom.instFunLike.coe f c)       w)     { fst := RingHom.instFunLike.coe f (Free236Machines.evalWord a b c w).fst,       snd := RingHom.instFunLike.coe f (Free236Machines.evalWord a b c w).snd }",
+      "Free236Machines.isFree_map_of_injective": "∀ {R : Type u_1} {S : Type u_2} [inst : CommRing R] [inst_1 : CommRing S] (f : RingHom R S),   Function.Injective (RingHom.instFunLike.coe f) →     ∀ (a b c : R),       Iff         (Free236Machines.IsFree (RingHom.instFunLike.coe f a) (RingHom.instFunLike.coe f b)           (RingHom.instFunLike.coe f c))         (Free236Machines.IsFree a b c)",
+      "Free236Machines.isFree_intCast_iff": "∀ {K : Type u_1} [inst : CommRing K] [CharZero K] (a b c : Int),   Iff (Free236Machines.IsFree a.cast b.cast c.cast) (Free236Machines.IsFree a b c)",
+      "Free236Machines.isFree_ratCast_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : Rat),   Iff (Free236Machines.IsFree a.cast b.cast c.cast) (Free236Machines.IsFree a b c)",
+      "Free236Machines.evalWord_b2_b3_eq_b3_b2_iff": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K),   Iff     (Eq (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b3 List.nil)))       (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b2 List.nil))))     (Eq (instHMul.hMul 2 a) b)",
+      "Free236Machines.not_isFree_of_two_mul_eq": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K), Eq (instHMul.hMul 2 a) b → Not (Free236Machines.IsFree a b c)",
+      "Free236Machines.commute_all_of_degenerate_zero": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K),   Eq (instHMul.hMul 2 a) b →     Eq (instHMul.hMul 5 a) c →       ∀ (btn1 btn2 : Free236Machines.Btn),         Eq (Free236Machines.evalWord a b c (List.cons btn1 (List.cons btn2 List.nil)))           (Free236Machines.evalWord a b c (List.cons btn2 (List.cons btn1 List.nil)))",
+      "Free236Machines.evalWord_conj": "∀ {K : Type u_1} [inst : CommRing K] (u μ a b c : K) (w : List Free236Machines.Btn),   Eq     (Free236Machines.evalWord (instHAdd.hAdd (instHMul.hMul u a) μ)       (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ)) (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)) w)     { fst := (Free236Machines.evalWord a b c w).fst,       snd :=         instHAdd.hAdd (instHMul.hMul u (Free236Machines.evalWord a b c w).snd)           (instHMul.hMul (instHSub.hSub (Free236Machines.evalWord a b c w).fst 1) μ) }",
+      "Free236Machines.applyWord_conj": "∀ {K : Type u_1} [inst : CommRing K] (u μ a b c : K) (w : List Free236Machines.Btn) (x : K),   Eq     (Free236Machines.applyWord (instHAdd.hAdd (instHMul.hMul u a) μ)       (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ)) (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)) w       (instHSub.hSub (instHMul.hMul u x) μ))     (instHSub.hSub (instHMul.hMul u (Free236Machines.applyWord a b c w x)) μ)",
+      "Free236Machines.denom_conj": "∀ {K : Type u_1} [inst : CommRing K] (u μ a b : K),   Eq     (instHSub.hSub (instHMul.hMul 2 (instHAdd.hAdd (instHMul.hMul u a) μ))       (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ)))     (instHMul.hMul u (instHSub.hSub (instHMul.hMul 2 a) b))",
+      "Free236Machines.numer_conj": "∀ {K : Type u_1} [inst : CommRing K] (u μ a c : K),   Eq     (instHSub.hSub (instHMul.hMul 5 (instHAdd.hAdd (instHMul.hMul u a) μ))       (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)))     (instHMul.hMul u (instHSub.hSub (instHMul.hMul 5 a) c))",
+      "Free236Machines.ratio_conj": "∀ {K : Type u_1} [inst : Field K] (u μ a b c : K),   Ne u 0 →     Eq       (Free236Machines.ratio (instHAdd.hAdd (instHMul.hMul u a) μ)         (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ)) (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)))       (Free236Machines.ratio a b c)",
+      "Free236Machines.isFree_conj_iff": "∀ {K : Type u_1} [inst : Field K] (u μ a b c : K),   Ne u 0 →     Iff       (Free236Machines.IsFree (instHAdd.hAdd (instHMul.hMul u a) μ)         (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ)) (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)))       (Free236Machines.IsFree a b c)",
+      "Free236Machines.eq_conj_canonical": "∀ {K : Type u_1} [inst : Field K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     And (Eq a (instHAdd.hAdd (instHMul.hMul (instHSub.hSub (instHMul.hMul 2 a) b) 0) a))       (And (Eq b (instHAdd.hAdd (instHMul.hMul (instHSub.hSub (instHMul.hMul 2 a) b) (-1)) (instHMul.hMul 2 a)))         (Eq c           (instHAdd.hAdd             (instHMul.hMul (instHSub.hSub (instHMul.hMul 2 a) b)               (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (Free236Machines.ratio a b c)))             (instHMul.hMul 5 a))))",
+      "Free236Machines.isFree_iff_canonical": "∀ {K : Type u_1} [inst : Field K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     Iff (Free236Machines.IsFree a b c)       (Free236Machines.IsFree 0 (-1)         (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (Free236Machines.ratio a b c)))",
+      "Free236Machines.exists_conj_of_ratio_eq": "∀ {K : Type u_1} [inst : Field K] (a b c a' b' c' : K),   Ne (instHMul.hMul 2 a) b →     Ne (instHMul.hMul 2 a') b' →       Eq (Free236Machines.ratio a b c) (Free236Machines.ratio a' b' c') →         Exists fun u =>           Exists fun μ =>             And (Ne u 0)               (And (Eq a' (instHAdd.hAdd (instHMul.hMul u a) μ))                 (And (Eq b' (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ)))                   (Eq c' (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)))))",
+      "Free236Machines.isFree_iff_of_ratio_eq": "∀ {K : Type u_1} [inst : Field K] (a b c a' b' c' : K),   Ne (instHMul.hMul 2 a) b →     Ne (instHMul.hMul 2 a') b' →       Eq (Free236Machines.ratio a b c) (Free236Machines.ratio a' b' c') →         Iff (Free236Machines.IsFree a b c) (Free236Machines.IsFree a' b' c')",
+      "Free236Machines.ratio_normalForm": "∀ {K : Type u_1} [inst : Field K] (q p : K),   Ne q 0 →     Eq       (Free236Machines.ratio 0 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg q)         (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg p))       (instHDiv.hDiv p q)",
+      "Free236Machines.isFree_iff_normalForm_int": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K) (p : Int) (q : Nat),   Ne q 0 →     Ne (instHMul.hMul 2 a) b →       Eq (Free236Machines.ratio a b c) (instHDiv.hDiv p.cast q.cast) →         Iff (Free236Machines.IsFree a b c) (Free236Machines.IsFree 0 (Int.instNegInt.neg q.cast) (Int.instNegInt.neg p))",
+      "Free236Machines.collision_b6_b2_b3_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     Iff       (Eq (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b6 List.nil))         (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b3 List.nil))))       (Eq (Free236Machines.ratio a b c) 1)",
+      "Free236Machines.collision_b6_b3_b2_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     Iff       (Eq (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b6 List.nil))         (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b2 List.nil))))       (Eq (Free236Machines.ratio a b c) 2)",
+      "Free236Machines.collision_b2_b6_b6_b2_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     Iff       (Eq         (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)))         (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b6 (List.cons Free236Machines.Btn.b2 List.nil))))       (Eq (Free236Machines.ratio a b c) 0)",
+      "Free236Machines.collision_b3_b6_b6_b3_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     Iff       (Eq         (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b6 List.nil)))         (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b6 (List.cons Free236Machines.Btn.b3 List.nil))))       (Eq (Free236Machines.ratio a b c) (5 / 2))",
+      "Free236Machines.applyBtn_invBtn": "∀ (a b c : Rat) (btn : Free236Machines.Btn) (y : Rat),   Eq (Free236Machines.applyBtn a b c btn (Free236Machines.invBtn a b c btn y)) y",
+      "Free236Machines.invBtn_applyBtn": "∀ (a b c : Rat) (btn : Free236Machines.Btn) (x : Rat),   Eq (Free236Machines.invBtn a b c btn (Free236Machines.applyBtn a b c btn x)) x",
+      "Free236Machines.applyWord_invWord": "∀ (a b c : Rat) (w : List Free236Machines.Btn) (y : Rat),   Eq (Free236Machines.applyWord a b c w (Free236Machines.invWord a b c w y)) y",
+      "Free236Machines.invWord_applyWord": "∀ (a b c : Rat) (w : List Free236Machines.Btn) (x : Rat),   Eq (Free236Machines.invWord a b c w (Free236Machines.applyWord a b c w x)) x",
+      "Free236Machines.invWord_eq_of_evalWord_eq": "∀ (a b c : Rat) (w1 w2 : List Free236Machines.Btn) (y : Rat),   Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2) →     Eq (Free236Machines.invWord a b c w1 y) (Free236Machines.invWord a b c w2 y)",
+      "Free236Machines.isFree_of_open_ping_pong": "∀ (a b c lo hi : Rat),   Rat.instLT.lt lo hi →     (∀ (btn : Free236Machines.Btn) (y : Rat),         Rat.instLT.lt lo y →           Rat.instLT.lt y hi →             And (Rat.instLT.lt lo (Free236Machines.invBtn a b c btn y))               (Rat.instLT.lt (Free236Machines.invBtn a b c btn y) hi)) →       (∀ (btn1 btn2 : Free236Machines.Btn),           Ne btn1 btn2 →             ∀ (y1 y2 : Rat),               Rat.instLT.lt lo y1 →                 Rat.instLT.lt y1 hi →                   Rat.instLT.lt lo y2 →                     Rat.instLT.lt y2 hi →                       Ne (Free236Machines.invBtn a b c btn1 y1) (Free236Machines.invBtn a b c btn2 y2)) →         Free236Machines.IsFree a b c",
+      "Free236Machines.isFree_klarner_0_2_3_rat": "Free236Machines.IsFree 0 2 3",
+      "Free236Machines.isFree_klarner_0_3_10_rat": "Free236Machines.IsFree 0 3 10",
+      "Free236Machines.isFree_klarner_2_0_15_rat": "Free236Machines.IsFree 2 0 15",
+      "Free236Machines.klarner_isFree": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b → Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c",
+      "Free236Machines.klarner_six_ratios": "∀ {K : Type u_1} [inst : Field K] [CharZero K],   And (Eq (Free236Machines.ratio 0 2 3) (3 / 2))     (And (Eq (Free236Machines.ratio 1 0 2) (3 / 2))       (And (Eq (Free236Machines.ratio 0 3 10) (10 / 3))         (And (Eq (Free236Machines.ratio 2 1 0) (10 / 3))           (And (Eq (Free236Machines.ratio 2 0 15) (-5 / 4)) (Eq (Free236Machines.ratio 1 6 0) (-5 / 4))))))",
+      "Free236Machines.klarner_six_all_free": "∀ {K : Type u_1} [inst : Field K] [CharZero K],   And (Free236Machines.IsFree 0 2 3)     (And (Free236Machines.IsFree 1 0 2)       (And (Free236Machines.IsFree 0 3 10)         (And (Free236Machines.IsFree 2 1 0) (And (Free236Machines.IsFree 2 0 15) (Free236Machines.IsFree 1 6 0)))))",
+      "Free236Machines.six_stick_orders_ratios": "And (Eq (Free236Machines.ratio 0 (-3 / 2) (-5)) (10 / 3))   (And (Eq (Free236Machines.ratio 0 (-2) (-3)) (3 / 2))     (And (Eq (Free236Machines.ratio (-2 / 3) 0 (-5)) (-5 / 4))       (And (Eq (Free236Machines.ratio (-1) 0 (-2)) (3 / 2))         (And (Eq (Free236Machines.ratio (-1 / 3) (-2) 0) (-5 / 4))           (Eq (Free236Machines.ratio (-1) (-1 / 2) 0) (10 / 3))))))",
+      "Free236Machines.stick_cut_0_2_3": "And   (And (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 (-1)) (-1))     (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 0) (-2 / 3)))   (And     (And (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 (-1)) (-2 / 3))       (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 0) (-1 / 2)))     (And (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 (-1)) (-1 / 2))       (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 0) 0)))",
+      "Free236Machines.evalAB_injective": "Function.Injective Free236Machines.evalAB",
+      "Free236Machines.collision_fixes_unique_ratio": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     ∀ (w1 w2 : List Free236Machines.Btn),       Ne w1 w2 →         Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2) →           And (Ne (Free236Machines.evalAB w1).snd.snd.cast (Free236Machines.evalAB w2).snd.snd.cast)             (Eq (Free236Machines.ratio a b c)               (instHDiv.hDiv                 (instHSub.hSub (Free236Machines.evalAB w2).snd.fst.cast.cast                   (Free236Machines.evalAB w1).snd.fst.cast.cast)                 (instHSub.hSub (Free236Machines.evalAB w1).snd.snd.cast.cast                   (Free236Machines.evalAB w2).snd.snd.cast.cast)))",
+      "Free236Machines.irrational_ratio_isFree": "∀ (a b c : Real), Ne (instHMul.hMul 2 a) b → Irrational (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c",
+      "Free236Machines.example_1_1_1_ratio": "∀ {K : Type u_1} [inst : Field K] [CharZero K], Eq (Free236Machines.ratio 1 1 1) 4",
+      "Free236Machines.example_1_1_1_collision": "∀ {K : Type u_1} [inst : CommRing K],   And     (Eq (Free236Machines.evalWord 1 1 1 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)))       { fst := 12, snd := 7 })     (Eq       (Free236Machines.evalWord 1 1 1         (List.cons Free236Machines.Btn.b3           (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil))))       { fst := 12, snd := 7 })",
+      "Free236Machines.example_1_1_1_orbit_one": "∀ {K : Type u_1} [inst : CommRing K],   And     (Eq       (Free236Machines.applyWord 1 1 1 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)) 1)       19)     (Eq       (Free236Machines.applyWord 1 1 1         (List.cons Free236Machines.Btn.b3           (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil)))         1)       19)",
+      "Free236Machines.example_1_1_1_not_isFree": "∀ {K : Type u_1} [inst : CommRing K], Not (Free236Machines.IsFree 1 1 1)",
+      "Free236Machines.example_1_1_1_mult12_table": "∀ {K : Type u_1} [inst : CommRing K],   And     (Eq (Free236Machines.evalWord 1 1 1 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)))       { fst := 12, snd := 7 })     (And       (Eq         (Free236Machines.evalWord 1 1 1 (List.cons Free236Machines.Btn.b6 (List.cons Free236Machines.Btn.b2 List.nil)))         { fst := 12, snd := 3 })       (And         (Eq           (Free236Machines.evalWord 1 1 1             (List.cons Free236Machines.Btn.b2               (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b3 List.nil))))           { fst := 12, snd := 10 })         (And           (Eq             (Free236Machines.evalWord 1 1 1               (List.cons Free236Machines.Btn.b2                 (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b2 List.nil))))             { fst := 12, snd := 9 })           (Eq             (Free236Machines.evalWord 1 1 1               (List.cons Free236Machines.Btn.b3                 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil))))             { fst := 12, snd := 7 }))))",
+      "Free236Machines.example_1_1_1_stick_collision": "And   (And     (Eq       (Free236Machines.invWord 1 1 1 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil))         (-1))       (-2 / 3))     (Eq       (Free236Machines.invWord 1 1 1 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil))         (-1 / 5))       (-3 / 5)))   (And     (Eq       (Free236Machines.invWord 1 1 1         (List.cons Free236Machines.Btn.b3           (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil)))         (-1))       (-2 / 3))     (Eq       (Free236Machines.invWord 1 1 1         (List.cons Free236Machines.Btn.b3           (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil)))         (-1 / 5))       (-3 / 5)))",
+      "Free236Machines.example_1_1_1_minimal_mult12": "∀ (w1 w2 : List Free236Machines.Btn),   instLTNat.lt (Free236Machines.evalAB w1).fst 12 →     Eq (Free236Machines.evalWord 1 1 1 w1) (Free236Machines.evalWord 1 1 1 w2) → Eq w1 w2",
+      "Free236Machines.example_1_0_8_ratio": "∀ {K : Type u_1} [inst : Field K] [CharZero K], Eq (Free236Machines.ratio 1 0 8) (-3 / 2)",
+      "Free236Machines.example_1_0_8_collision": "∀ {K : Type u_1} [inst : CommRing K],   And (Eq (Free236Machines.evalWord 1 0 8 Free236Machines.word108A) { fst := 1296, snd := 663 })     (Eq (Free236Machines.evalWord 1 0 8 Free236Machines.word108B) { fst := 1296, snd := 663 })",
+      "Free236Machines.example_1_0_8_orbit_one": "∀ {K : Type u_1} [inst : CommRing K],   And (Eq (Free236Machines.applyWord 1 0 8 Free236Machines.word108A 1) 1959)     (Eq (Free236Machines.applyWord 1 0 8 Free236Machines.word108B 1) 1959)",
+      "Free236Machines.example_1_0_8_not_isFree": "∀ {K : Type u_1} [inst : CommRing K], Not (Free236Machines.IsFree 1 0 8)",
+      "Free236Machines.extremal_height30_collision": "And (Eq Free236Machines.wordM29_23A.length 15)   (And (Eq Free236Machines.wordM29_23B.length 11)     (And (Ne Free236Machines.wordM29_23A Free236Machines.wordM29_23B)       (And (Eq (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A).fst 373248)         (Eq (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A)           (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23B)))))",
+      "Free236Machines.extremal_height100_longest_collision": "And (Eq Free236Machines.wordM99_79A.length 18)   (And (Eq Free236Machines.wordM99_79B.length 12)     (And (Ne Free236Machines.wordM99_79A Free236Machines.wordM99_79B)       (And (Eq (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A).fst 15116544)         (Eq (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A)           (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79B)))))",
+      "Free236Machines.extremal_height100_max_mult_collision": "And (Ne Free236Machines.wordM86_69A Free236Machines.wordM86_69B)   (And (Eq (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A).fst 30233088)     (Eq (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A)       (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69B)))",
+      "Free236Machines.all_shards_ok": "∀ (q : Nat),   instLENat.le 1 q →     instLENat.le q 100 → And (Free236Machines.RowOk q Bool.false 0 101) (Free236Machines.RowOk q Bool.true 1 101)",
+      "Free236Machines.not_isFree_pos_of_checkPair": "∀ (q p c1 c2 : Nat),   Eq (Free236Machines.checkPair q Bool.false p c1 c2) Bool.true →     Not (Free236Machines.IsFree 0 (Int.instNegInt.neg q.cast) (Int.instNegInt.neg p.cast))",
+      "Free236Machines.not_isFree_neg_of_checkPair": "∀ (q p c1 c2 : Nat),   Eq (Free236Machines.checkPair q Bool.true p c1 c2) Bool.true →     Not (Free236Machines.IsFree 0 (Int.instNegInt.neg q.cast) p.cast)",
+      "Free236Machines.height100_coprime_not_isFree": "∀ (p : Int) (q : Nat),   instLENat.le 1 q →     instLENat.le q 100 →       Int.instLEInt.le (-100) p →         Int.instLEInt.le p 100 →           Eq (p.natAbs.gcd q) 1 →             Not (And (Eq p 3) (Eq q 2)) →               Not (And (Eq p 10) (Eq q 3)) →                 Not (And (Eq p (-5)) (Eq q 4)) →                   Not (Free236Machines.IsFree 0 (Int.instNegInt.neg q.cast) (Int.instNegInt.neg p))",
+      "Free236Machines.height100_all_collide": "∀ (p : Int) (q : Nat),   instLENat.le 1 q →     instLENat.le q 100 →       Int.instLEInt.le (-100) p →         Int.instLEInt.le p 100 →           Ne (instHDiv.hDiv p.cast q.cast) (3 / 2) →             Ne (instHDiv.hDiv p.cast q.cast) (10 / 3) →               Ne (instHDiv.hDiv p.cast q.cast) (-5 / 4) →                 Not (Free236Machines.IsFree 0 (Rat.instNeg.neg q.cast) (Rat.instNeg.neg p.cast))",
+      "Free236Machines.height100_classification": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K) (p : Int) (q : Nat),   instLENat.le 1 q →     instLENat.le q 100 →       Int.instLEInt.le (-100) p →         Int.instLEInt.le p 100 →           Ne (instHMul.hMul 2 a) b →             Eq (Free236Machines.ratio a b c) (instHDiv.hDiv p.cast q.cast) →               Iff (Free236Machines.IsFree a b c) (Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c))",
+      "Free236Machines.isFree_int_iff_of_bounds": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : Int),   Int.instLEInt.le (abs (instHSub.hSub (instHMul.hMul 5 a) c)) 100 →     Int.instLEInt.le (abs (instHSub.hSub (instHMul.hMul 2 a) b)) 100 →       Iff (Free236Machines.IsFree a.cast b.cast c.cast)         (And (Ne (instHMul.hMul 2 a) b)           (Or             (Eq (instHMul.hMul 2 (instHSub.hSub (instHMul.hMul 5 a) c))               (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 2 a) b)))             (Or               (Eq (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 5 a) c))                 (instHMul.hMul 10 (instHSub.hSub (instHMul.hMul 2 a) b)))               (Eq (instHMul.hMul 4 (instHSub.hSub (instHMul.hMul 5 a) c))                 (instHMul.hMul (-5) (instHSub.hSub (instHMul.hMul 2 a) b))))))",
+      "Free236Machines.int_triples_le_12_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : Nat),   instLENat.le a 12 →     instLENat.le b 12 →       instLENat.le c 12 →         Iff (Free236Machines.IsFree a.cast b.cast c.cast)           (And (Ne (instHMul.hMul 2 a.cast) b.cast)             (Or               (Eq (instHMul.hMul 2 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                 (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast)))               (Or                 (Eq (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                   (instHMul.hMul 10 (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast)))                 (Eq (instHMul.hMul 4 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                   (instHMul.hMul (-5) (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast))))))",
+      "Free236Machines.countReducedBlock_add": "∀ (H qLo a b : Nat),   Eq (Free236Machines.countReducedBlock H qLo (instHAdd.hAdd a b))     (instHAdd.hAdd (Free236Machines.countReducedBlock H qLo a)       (Free236Machines.countReducedBlock H (instHAdd.hAdd qLo a) b))",
+      "Free236Machines.exact_reduced_ratio_counts": "And (Eq (Free236Machines.countReducedFinite 30) 1111)   (And (Eq (Free236Machines.countReducedFinite 60) 4407) (Eq (Free236Machines.countReducedFinite 100) 12175))",
+      "Free236Machines.exact_triples_le_12_counts": "Eq Free236Machines.countTriplesLe12 { fst := 3, snd := { fst := 88, snd := { fst := 37, snd := 2069 } } }",
+      "Free236Machines.main_ratio_decides_freeness": "∀ {K : Type u_1} [inst : Field K] (a b c a' b' c' : K),   Ne (instHMul.hMul 2 a) b →     Ne (instHMul.hMul 2 a') b' →       Eq (Free236Machines.ratio a b c) (Free236Machines.ratio a' b' c') →         Iff (Free236Machines.IsFree a b c) (Free236Machines.IsFree a' b' c')",
+      "Free236Machines.main_klarner_sufficiency": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b → Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c",
+      "Free236Machines.main_irrational_ratio_free": "∀ (a b c : Real), Ne (instHMul.hMul 2 a) b → Irrational (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c",
+      "Free236Machines.main_height100_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K) (p : Int) (q : Nat),   instLENat.le 1 q →     instLENat.le q 100 →       Int.instLEInt.le (-100) p →         Int.instLEInt.le p 100 →           Ne (instHMul.hMul 2 a) b →             Eq (Free236Machines.ratio a b c) (instHDiv.hDiv p.cast q.cast) →               Iff (Free236Machines.IsFree a b c) (Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c))",
+      "Free236Machines.main_int_triples_le_12_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : Nat),   instLENat.le a 12 →     instLENat.le b 12 →       instLENat.le c 12 →         Iff (Free236Machines.IsFree a.cast b.cast c.cast)           (And (Ne (instHMul.hMul 2 a.cast) b.cast)             (Or               (Eq (instHMul.hMul 2 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                 (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast)))               (Or                 (Eq (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                   (instHMul.hMul 10 (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast)))                 (Eq (instHMul.hMul 4 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                   (instHMul.hMul (-5) (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast))))))",
+      "Free236Machines.degenerate_conj_zero": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K),   Eq (instHMul.hMul 2 a) b →     Eq (instHMul.hMul 5 a) c →       And (Eq a (instHAdd.hAdd (instHMul.hMul 1 0) a))         (And (Eq b (instHAdd.hAdd (instHMul.hMul 1 0) (instHMul.hMul 2 a)))           (Eq c (instHAdd.hAdd (instHMul.hMul 1 0) (instHMul.hMul 5 a))))",
+      "Free236Machines.eq_conj_inf_canonical": "∀ {K : Type u_1} [inst : CommRing K] (a b c : K),   Eq (instHMul.hMul 2 a) b →     Ne (instHMul.hMul 5 a) c →       And (Ne (instHSub.hSub c (instHMul.hMul 5 a)) 0)         (And (Eq a (instHAdd.hAdd (instHMul.hMul (instHSub.hSub c (instHMul.hMul 5 a)) 0) a))           (And (Eq b (instHAdd.hAdd (instHMul.hMul (instHSub.hSub c (instHMul.hMul 5 a)) 0) (instHMul.hMul 2 a)))             (Eq c (instHAdd.hAdd (instHMul.hMul (instHSub.hSub c (instHMul.hMul 5 a)) 1) (instHMul.hMul 5 a)))))",
+      "Free236Machines.ratio_pos_normalForm": "∀ {K : Type u_1} [inst : Field K] (q p : K), Ne q 0 → Eq (Free236Machines.ratio 0 q p) (instHDiv.hDiv p q)",
+      "Free236Machines.eq_conj_pos_canonical": "∀ {K : Type u_1} [inst : Field K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     And (Ne (instHSub.hSub b (instHMul.hMul 2 a)) 0)       (And (Eq a (instHAdd.hAdd (instHMul.hMul (instHSub.hSub b (instHMul.hMul 2 a)) 0) a))         (And (Eq b (instHAdd.hAdd (instHMul.hMul (instHSub.hSub b (instHMul.hMul 2 a)) 1) (instHMul.hMul 2 a)))           (Eq c             (instHAdd.hAdd (instHMul.hMul (instHSub.hSub b (instHMul.hMul 2 a)) (Free236Machines.ratio a b c))               (instHMul.hMul 5 a)))))",
+      "Free236Machines.isFree_iff_pos_normalForm_int": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K) (p : Int) (q : Nat),   Ne q 0 →     Ne (instHMul.hMul 2 a) b →       Eq (Free236Machines.ratio a b c) (instHDiv.hDiv p.cast q.cast) →         Iff (Free236Machines.IsFree a b c) (Free236Machines.IsFree 0 q.cast p)",
+      "Free236Machines.evalAB_cons_fst": "∀ (btn : Free236Machines.Btn) (w : List Free236Machines.Btn),   Eq (Free236Machines.evalAB (List.cons btn w)).fst (instHMul.hMul btn.slopeNat (Free236Machines.evalAB w).fst)",
+      "Free236Machines.evalAB_concat_fst": "∀ (w : List Free236Machines.Btn) (btn : Free236Machines.Btn),   Eq (Free236Machines.evalAB (instHAppendOfAppend.hAppend w (List.cons btn List.nil))).fst     (instHMul.hMul btn.slopeNat (Free236Machines.evalAB w).fst)",
+      "Free236Machines.short_word_collision_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K),   Ne (instHMul.hMul 2 a) b →     Iff       (Exists fun w1 =>         Exists fun w2 =>           And (instLENat.le w1.length 2)             (And (instLENat.le w2.length 2)               (And (Ne w1 w2) (Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2)))))       (Or (Eq (Free236Machines.ratio a b c) 0)         (Or (Eq (Free236Machines.ratio a b c) 1)           (Or (Eq (Free236Machines.ratio a b c) 2) (Eq (Free236Machines.ratio a b c) (5 / 2)))))",
+      "Free236Machines.minimal_collision_distinct_ends": "∀ {K : Type u_1} [inst : CommRing K] [IsDomain K] [CharZero K] (a b c : K) (w1 w2 : List Free236Machines.Btn),   Ne w1 w2 →     Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2) →       (∀ (u1 u2 : List Free236Machines.Btn),           Ne u1 u2 →             Eq (Free236Machines.evalWord a b c u1) (Free236Machines.evalWord a b c u2) →               instLENat.le (Free236Machines.evalAB w1).fst (Free236Machines.evalAB u1).fst) →         And (Ne w1 List.nil) (And (Ne w2 List.nil) (And (Ne w1.head? w2.head?) (Ne w1.getLast? w2.getLast?)))",
+      "Free236Machines.six_stick_orders_tile_unit_interval": "And   (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 0) 0)     (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 1) (1 / 2))       (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 0) (1 / 2))         (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 1) (2 / 3))           (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 0) (2 / 3))             (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 1) 1))))))   (And     (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 0) 0)       (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 1) (1 / 3))         (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 0) (1 / 3))           (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 1) (1 / 2))             (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 0) (1 / 2))               (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 1) 1))))))     (And       (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 0) 0)         (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 1) (1 / 2))           (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 0) (1 / 2))             (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 1) (5 / 6))               (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 0) (5 / 6))                 (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 1) 1))))))       (And         (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 0) 0)           (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 1) (1 / 6))             (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 0) (1 / 6))               (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 1) (1 / 2))                 (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 0) (1 / 2))                   (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 1) 1))))))         (And           (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 0) 0)             (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 1) (1 / 3))               (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 0) (1 / 3))                 (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 1) (5 / 6))                   (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 0) (5 / 6))                     (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 1) 1))))))           (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 0) 0)             (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 1) (1 / 6))               (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 0) (1 / 6))                 (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 1) (2 / 3))                   (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 0) (2 / 3))                     (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 1) 1))))))))))",
+      "Free236Machines.stick_overlap_1_1_1": "And   (And (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1)) (-1))     (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1 / 5)) (-3 / 5)))   (And     (And (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1)) (-2 / 3))       (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1 / 5)) (-2 / 5)))     (And (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1)) (-1 / 3))       (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1 / 5)) (-1 / 5))))",
+      "Free236Machines.extremal_random400_collision": "And (Eq Free236Machines.word1353_904A.length 23)   (And (Eq Free236Machines.word1353_904B.length 20)     (And (Ne Free236Machines.word1353_904A Free236Machines.word1353_904B)       (And (Eq (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A).fst 214990848)         (Eq (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A)           (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904B)))))",
+      "Free236Machines.extremal_near_3_2_collision": "And (Eq Free236Machines.word320_213A.length 21)   (And (Eq Free236Machines.word320_213B.length 21)     (And (Ne Free236Machines.word320_213A Free236Machines.word320_213B)       (And (Eq (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A).fst 429981696)         (Eq (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A)           (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213B)))))",
+      "Free236Machines.extremal_near_10_3_collision": "And (Eq Free236Machines.word543_163A.length 18)   (And (Eq Free236Machines.word543_163B.length 19)     (And (Ne Free236Machines.word543_163A Free236Machines.word543_163B)       (And (Eq (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A).fst 483729408)         (Eq (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A)           (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163B)))))",
+      "Free236Machines.extremal_near_m5_4_collision": "And (Eq Free236Machines.wordM201_161A.length 16)   (And (Eq Free236Machines.wordM201_161B.length 21)     (And (Ne Free236Machines.wordM201_161A Free236Machines.wordM201_161B)       (And (Eq (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A).fst 725594112)         (Eq (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A)           (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161B)))))",
+      "Free236Machines.thm_conjugacy_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K],   And     (∀ (a b c : K),       Eq (instHMul.hMul 2 a) b →         And           (Eq             (Free236Machines.evalWord a b c               (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b3 List.nil)))             (Free236Machines.evalWord a b c               (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b2 List.nil))))           (Not (Free236Machines.IsFree a b c)))     (And       (∀ (a b c : K),         Eq (instHMul.hMul 2 a) b →           Eq (instHMul.hMul 5 a) c →             And               (And (Eq a (instHAdd.hAdd (instHMul.hMul 1 0) a))                 (And (Eq b (instHAdd.hAdd (instHMul.hMul 1 0) (instHMul.hMul 2 a)))                   (Eq c (instHAdd.hAdd (instHMul.hMul 1 0) (instHMul.hMul 5 a)))))               (∀ (btn1 btn2 : Free236Machines.Btn),                 Eq (Free236Machines.evalWord a b c (List.cons btn1 (List.cons btn2 List.nil)))                   (Free236Machines.evalWord a b c (List.cons btn2 (List.cons btn1 List.nil)))))       (And         (∀ (a b c : K),           Eq (instHMul.hMul 2 a) b →             Ne (instHMul.hMul 5 a) c →               And (Ne (instHSub.hSub c (instHMul.hMul 5 a)) 0)                 (And (Eq a (instHAdd.hAdd (instHMul.hMul (instHSub.hSub c (instHMul.hMul 5 a)) 0) a))                   (And                     (Eq b (instHAdd.hAdd (instHMul.hMul (instHSub.hSub c (instHMul.hMul 5 a)) 0) (instHMul.hMul 2 a)))                     (Eq c                       (instHAdd.hAdd (instHMul.hMul (instHSub.hSub c (instHMul.hMul 5 a)) 1) (instHMul.hMul 5 a))))))         (And           (∀ (u μ a b c : K),             Ne u 0 →               And                 (Eq                   (Free236Machines.ratio (instHAdd.hAdd (instHMul.hMul u a) μ)                     (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ))                     (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)))                   (Free236Machines.ratio a b c))                 (Iff                   (Free236Machines.IsFree (instHAdd.hAdd (instHMul.hMul u a) μ)                     (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ))                     (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)))                   (Free236Machines.IsFree a b c)))           (And             (∀ (a b c a' b' c' : K),               Ne (instHMul.hMul 2 a) b →                 Ne (instHMul.hMul 2 a') b' →                   And                     (Iff (Eq (Free236Machines.ratio a b c) (Free236Machines.ratio a' b' c'))                       (Exists fun u =>                         Exists fun μ =>                           And (Ne u 0)                             (And (Eq a' (instHAdd.hAdd (instHMul.hMul u a) μ))                               (And (Eq b' (instHAdd.hAdd (instHMul.hMul u b) (instHMul.hMul 2 μ)))                                 (Eq c' (instHAdd.hAdd (instHMul.hMul u c) (instHMul.hMul 5 μ)))))))                     (Eq (Free236Machines.ratio a b c) (Free236Machines.ratio a' b' c') →                       Iff (Free236Machines.IsFree a b c) (Free236Machines.IsFree a' b' c')))             (And               (∀ (a b c : K),                 Ne (instHMul.hMul 2 a) b →                   And                     (And (Eq a (instHAdd.hAdd (instHMul.hMul (instHSub.hSub (instHMul.hMul 2 a) b) 0) a))                       (And                         (Eq b                           (instHAdd.hAdd (instHMul.hMul (instHSub.hSub (instHMul.hMul 2 a) b) (-1))                             (instHMul.hMul 2 a)))                         (Eq c                           (instHAdd.hAdd                             (instHMul.hMul (instHSub.hSub (instHMul.hMul 2 a) b)                               (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (Free236Machines.ratio a b c)))                             (instHMul.hMul 5 a)))))                     (And (Ne (instHSub.hSub b (instHMul.hMul 2 a)) 0)                       (And (Eq a (instHAdd.hAdd (instHMul.hMul (instHSub.hSub b (instHMul.hMul 2 a)) 0) a))                         (And                           (Eq b                             (instHAdd.hAdd (instHMul.hMul (instHSub.hSub b (instHMul.hMul 2 a)) 1) (instHMul.hMul 2 a)))                           (Eq c                             (instHAdd.hAdd                               (instHMul.hMul (instHSub.hSub b (instHMul.hMul 2 a)) (Free236Machines.ratio a b c))                               (instHMul.hMul 5 a)))))))               (∀ (a b c : K) (p : Int) (q : Nat),                 Ne q 0 →                   Ne (instHMul.hMul 2 a) b →                     Eq (Free236Machines.ratio a b c) (instHDiv.hDiv p.cast q.cast) →                       And                         (Iff (Free236Machines.IsFree a b c)                           (Free236Machines.IsFree 0 (Int.instNegInt.neg q.cast) (Int.instNegInt.neg p)))                         (Iff (Free236Machines.IsFree a b c) (Free236Machines.IsFree 0 q.cast p))))))))",
+      "Free236Machines.thm_klarner_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K],   And     (∀ (a b c : K),       Ne (instHMul.hMul 2 a) b →         Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c)     (And       (And (Eq (Free236Machines.ratio 0 2 3) (3 / 2))         (And (Eq (Free236Machines.ratio 1 0 2) (3 / 2))           (And (Eq (Free236Machines.ratio 0 3 10) (10 / 3))             (And (Eq (Free236Machines.ratio 2 1 0) (10 / 3))               (And (Eq (Free236Machines.ratio 2 0 15) (-5 / 4)) (Eq (Free236Machines.ratio 1 6 0) (-5 / 4)))))))       (And         (And (Free236Machines.IsFree 0 2 3)           (And (Free236Machines.IsFree 1 0 2)             (And (Free236Machines.IsFree 0 3 10)               (And (Free236Machines.IsFree 2 1 0)                 (And (Free236Machines.IsFree 2 0 15) (Free236Machines.IsFree 1 6 0))))))         (And           (And (Eq (Free236Machines.ratio 0 (-3 / 2) (-5)) (10 / 3))             (And (Eq (Free236Machines.ratio 0 (-2) (-3)) (3 / 2))               (And (Eq (Free236Machines.ratio (-2 / 3) 0 (-5)) (-5 / 4))                 (And (Eq (Free236Machines.ratio (-1) 0 (-2)) (3 / 2))                   (And (Eq (Free236Machines.ratio (-1 / 3) (-2) 0) (-5 / 4))                     (Eq (Free236Machines.ratio (-1) (-1 / 2) 0) (10 / 3)))))))           (And             (And               (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 0) 0)                 (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 1) (1 / 2))                   (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 0) (1 / 2))                     (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 1) (2 / 3))                       (And (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 0) (2 / 3))                         (Eq (Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 1) 1))))))               (And                 (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 0) 0)                   (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 1) (1 / 3))                     (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 0) (1 / 3))                       (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 1) (1 / 2))                         (And (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 0) (1 / 2))                           (Eq (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 1) 1))))))                 (And                   (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 0) 0)                     (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 1) (1 / 2))                       (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 0) (1 / 2))                         (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 1) (5 / 6))                           (And (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 0) (5 / 6))                             (Eq (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 1) 1))))))                   (And                     (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 0) 0)                       (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 1) (1 / 6))                         (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 0) (1 / 6))                           (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 1) (1 / 2))                             (And (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 0) (1 / 2))                               (Eq (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 1) 1))))))                     (And                       (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 0) 0)                         (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 1) (1 / 3))                           (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 0) (1 / 3))                             (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 1) (5 / 6))                               (And (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 0) (5 / 6))                                 (Eq (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 1) 1))))))                       (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 0) 0)                         (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 1) (1 / 6))                           (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 0) (1 / 6))                             (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 1) (2 / 3))                               (And (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 0) (2 / 3))                                 (Eq (Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 1) 1)))))))))))             (And               (And (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 (-1)) (-1))                 (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 0) (-2 / 3)))               (And                 (And (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 (-1)) (-2 / 3))                   (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 0) (-1 / 2)))                 (And (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 (-1)) (-1 / 2))                   (Eq (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 0) 0))))))))",
+      "Free236Machines.thm_irrational_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K],   And (Function.Injective Free236Machines.evalAB)     (And       (∀ (a b c : K),         Ne (instHMul.hMul 2 a) b →           ∀ (w1 w2 : List Free236Machines.Btn),             Ne w1 w2 →               Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2) →                 And (Ne (Free236Machines.evalAB w1).snd.snd.cast (Free236Machines.evalAB w2).snd.snd.cast)                   (Eq (Free236Machines.ratio a b c)                     (instHDiv.hDiv                       (instHSub.hSub (Free236Machines.evalAB w2).snd.fst.cast.cast                         (Free236Machines.evalAB w1).snd.fst.cast.cast)                       (instHSub.hSub (Free236Machines.evalAB w1).snd.snd.cast.cast                         (Free236Machines.evalAB w2).snd.snd.cast.cast))))       (∀ (a b c : Real),         Ne (instHMul.hMul 2 a) b → Irrational (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c))",
+      "Free236Machines.prop_short_loci_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K],   And     (∀ (a b c : K),       Iff         (Eq           (Free236Machines.evalWord a b c             (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b3 List.nil)))           (Free236Machines.evalWord a b c             (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b2 List.nil))))         (Eq (instHMul.hMul 2 a) b))     (And       (∀ (a b c : K),         Ne (instHMul.hMul 2 a) b →           And             (Iff               (Eq (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b6 List.nil))                 (Free236Machines.evalWord a b c                   (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b3 List.nil))))               (Eq (Free236Machines.ratio a b c) 1))             (And               (Iff                 (Eq (Free236Machines.evalWord a b c (List.cons Free236Machines.Btn.b6 List.nil))                   (Free236Machines.evalWord a b c                     (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b2 List.nil))))                 (Eq (Free236Machines.ratio a b c) 2))               (And                 (Iff                   (Eq                     (Free236Machines.evalWord a b c                       (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)))                     (Free236Machines.evalWord a b c                       (List.cons Free236Machines.Btn.b6 (List.cons Free236Machines.Btn.b2 List.nil))))                   (Eq (Free236Machines.ratio a b c) 0))                 (And                   (Iff                     (Eq                       (Free236Machines.evalWord a b c                         (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b6 List.nil)))                       (Free236Machines.evalWord a b c                         (List.cons Free236Machines.Btn.b6 (List.cons Free236Machines.Btn.b3 List.nil))))                     (Eq (Free236Machines.ratio a b c) (5 / 2)))                   (Iff                     (Exists fun w1 =>                       Exists fun w2 =>                         And (instLENat.le w1.length 2)                           (And (instLENat.le w2.length 2)                             (And (Ne w1 w2)                               (Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2)))))                     (Or (Eq (Free236Machines.ratio a b c) 0)                       (Or (Eq (Free236Machines.ratio a b c) 1)                         (Or (Eq (Free236Machines.ratio a b c) 2) (Eq (Free236Machines.ratio a b c) (5 / 2))))))))))       (∀ (a b c : K) (w1 w2 : List Free236Machines.Btn),         Ne w1 w2 →           Eq (Free236Machines.evalWord a b c w1) (Free236Machines.evalWord a b c w2) →             (∀ (u1 u2 : List Free236Machines.Btn),                 Ne u1 u2 →                   Eq (Free236Machines.evalWord a b c u1) (Free236Machines.evalWord a b c u2) →                     instLENat.le (Free236Machines.evalAB w1).fst (Free236Machines.evalAB u1).fst) →               And (Ne w1 List.nil) (And (Ne w2 List.nil) (And (Ne w1.head? w2.head?) (Ne w1.getLast? w2.getLast?)))))",
+      "Free236Machines.prop_int_cube_counts_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K],   And     (∀ (a b c : Int),       Int.instLEInt.le (abs (instHSub.hSub (instHMul.hMul 5 a) c)) 100 →         Int.instLEInt.le (abs (instHSub.hSub (instHMul.hMul 2 a) b)) 100 →           Iff (Free236Machines.IsFree a.cast b.cast c.cast)             (And (Ne (instHMul.hMul 2 a) b)               (Or                 (Eq (instHMul.hMul 2 (instHSub.hSub (instHMul.hMul 5 a) c))                   (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 2 a) b)))                 (Or                   (Eq (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 5 a) c))                     (instHMul.hMul 10 (instHSub.hSub (instHMul.hMul 2 a) b)))                   (Eq (instHMul.hMul 4 (instHSub.hSub (instHMul.hMul 5 a) c))                     (instHMul.hMul (-5) (instHSub.hSub (instHMul.hMul 2 a) b)))))))     (And       (∀ (a b c : Nat),         instLENat.le a 12 →           instLENat.le b 12 →             instLENat.le c 12 →               Iff (Free236Machines.IsFree a.cast b.cast c.cast)                 (And (Ne (instHMul.hMul 2 a.cast) b.cast)                   (Or                     (Eq (instHMul.hMul 2 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                       (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast)))                     (Or                       (Eq (instHMul.hMul 3 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                         (instHMul.hMul 10 (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast)))                       (Eq (instHMul.hMul 4 (instHSub.hSub (instHMul.hMul 5 a.cast) c.cast))                         (instHMul.hMul (-5) (instHSub.hSub (instHMul.hMul 2 a.cast) b.cast)))))))       (And         (And (Eq (Free236Machines.countReducedFinite 30) 1111)           (And (Eq (Free236Machines.countReducedFinite 60) 4407) (Eq (Free236Machines.countReducedFinite 100) 12175)))         (Eq Free236Machines.countTriplesLe12 { fst := 3, snd := { fst := 88, snd := { fst := 37, snd := 2069 } } })))",
+      "Free236Machines.prop_witnesses_complete": "And   (And (Eq (Free236Machines.ratio 1 1 1) 4)     (And       (Eq         (Free236Machines.evalWord 1 1 1 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)))         { fst := 12, snd := 7 })       (And         (Eq           (Free236Machines.evalWord 1 1 1             (List.cons Free236Machines.Btn.b6 (List.cons Free236Machines.Btn.b2 List.nil)))           { fst := 12, snd := 3 })         (And           (Eq             (Free236Machines.evalWord 1 1 1               (List.cons Free236Machines.Btn.b2                 (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b3 List.nil))))             { fst := 12, snd := 10 })           (And             (Eq               (Free236Machines.evalWord 1 1 1                 (List.cons Free236Machines.Btn.b2                   (List.cons Free236Machines.Btn.b3 (List.cons Free236Machines.Btn.b2 List.nil))))               { fst := 12, snd := 9 })             (And               (Eq                 (Free236Machines.evalWord 1 1 1                   (List.cons Free236Machines.Btn.b3                     (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil))))                 { fst := 12, snd := 7 })               (And                 (Eq                   (Free236Machines.applyWord 1 1 1                     (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)) 1)                   19)                 (And                   (Eq                     (Free236Machines.applyWord 1 1 1                       (List.cons Free236Machines.Btn.b3                         (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil)))                       1)                     19)                   (∀ (w1 w2 : List Free236Machines.Btn),                     instLTNat.lt (Free236Machines.evalAB w1).fst 12 →                       Eq (Free236Machines.evalWord 1 1 1 w1) (Free236Machines.evalWord 1 1 1 w2) → Eq w1 w2)))))))))   (And     (And       (And (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1)) (-1))         (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1 / 5)) (-3 / 5)))       (And         (And (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1)) (-2 / 3))           (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1 / 5)) (-2 / 5)))         (And           (And (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1)) (-1 / 3))             (Eq (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1 / 5)) (-1 / 5)))           (And             (And               (Eq                 (Free236Machines.invWord 1 1 1                   (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)) (-1))                 (-2 / 3))               (Eq                 (Free236Machines.invWord 1 1 1                   (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b6 List.nil)) (-1 / 5))                 (-3 / 5)))             (And               (Eq                 (Free236Machines.invWord 1 1 1                   (List.cons Free236Machines.Btn.b3                     (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil)))                   (-1))                 (-2 / 3))               (Eq                 (Free236Machines.invWord 1 1 1                   (List.cons Free236Machines.Btn.b3                     (List.cons Free236Machines.Btn.b2 (List.cons Free236Machines.Btn.b2 List.nil)))                   (-1 / 5))                 (-3 / 5)))))))     (And       (And (Eq (Free236Machines.ratio 1 0 8) (-3 / 2))         (And (Eq (Free236Machines.evalWord 1 0 8 Free236Machines.word108A) { fst := 1296, snd := 663 })           (And (Eq (Free236Machines.evalWord 1 0 8 Free236Machines.word108B) { fst := 1296, snd := 663 })             (And (Eq (Free236Machines.applyWord 1 0 8 Free236Machines.word108A 1) 1959)               (Eq (Free236Machines.applyWord 1 0 8 Free236Machines.word108B 1) 1959)))))       (And         (And (Eq Free236Machines.wordM29_23A.length 15)           (And (Eq Free236Machines.wordM29_23B.length 11)             (And (Ne Free236Machines.wordM29_23A Free236Machines.wordM29_23B)               (And (Eq (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A).fst 373248)                 (Eq (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A)                   (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23B))))))         (And           (And (Eq Free236Machines.wordM99_79A.length 18)             (And (Eq Free236Machines.wordM99_79B.length 12)               (And (Ne Free236Machines.wordM99_79A Free236Machines.wordM99_79B)                 (And (Eq (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A).fst 15116544)                   (Eq (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A)                     (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79B))))))           (And             (And (Eq Free236Machines.wordM86_69A.length 14)               (And (Eq Free236Machines.wordM86_69B.length 15)                 (And (Ne Free236Machines.wordM86_69A Free236Machines.wordM86_69B)                   (And (Eq (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A).fst 30233088)                     (Eq (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A)                       (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69B))))))             (And               (And (Eq Free236Machines.word1353_904A.length 23)                 (And (Eq Free236Machines.word1353_904B.length 20)                   (And (Ne Free236Machines.word1353_904A Free236Machines.word1353_904B)                     (And (Eq (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A).fst 214990848)                       (Eq (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A)                         (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904B))))))               (And                 (And (Eq Free236Machines.word320_213A.length 21)                   (And (Eq Free236Machines.word320_213B.length 21)                     (And (Ne Free236Machines.word320_213A Free236Machines.word320_213B)                       (And (Eq (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A).fst 429981696)                         (Eq (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A)                           (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213B))))))                 (And                   (And (Eq Free236Machines.word543_163A.length 18)                     (And (Eq Free236Machines.word543_163B.length 19)                       (And (Ne Free236Machines.word543_163A Free236Machines.word543_163B)                         (And (Eq (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A).fst 483729408)                           (Eq (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A)                             (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163B))))))                   (And (Eq Free236Machines.wordM201_161A.length 16)                     (And (Eq Free236Machines.wordM201_161B.length 21)                       (And (Ne Free236Machines.wordM201_161A Free236Machines.wordM201_161B)                         (And (Eq (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A).fst 725594112)                           (Eq (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A)                             (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161B))))))))))))))"
+    },
+    "verify_axiom_queries_count": 134,
+    "trusted_definition_surface": [
+      "Free236Machines.Btn (Free236Machines.CertChecker)",
+      "Free236Machines.Btn.add (Free236Machines.Defs)",
+      "Free236Machines.Btn.b2 (Free236Machines.CertChecker)",
+      "Free236Machines.Btn.b3 (Free236Machines.CertChecker)",
+      "Free236Machines.Btn.b6 (Free236Machines.CertChecker)",
+      "Free236Machines.Btn.casesOn (Free236Machines.CertChecker)",
+      "Free236Machines.Btn.rec (Free236Machines.CertChecker)",
+      "Free236Machines.Btn.slope (Free236Machines.Defs)",
+      "Free236Machines.Btn.slope._proof_1 (Free236Machines.Defs)",
+      "Free236Machines.Btn.slope._proof_2 (Free236Machines.Defs)",
+      "Free236Machines.Btn.slope._proof_3 (Free236Machines.Defs)",
+      "Free236Machines.Btn.slopeNat (Free236Machines.Defs)",
+      "Free236Machines.Btn.slopeNat.match_1 (Free236Machines.Defs)",
+      "Free236Machines.HasCollision (Free236Machines.Defs)",
+      "Free236Machines.IsFree (Free236Machines.Defs)",
+      "Free236Machines.IsKlarnerRatio (Free236Machines.Defs)",
+      "Free236Machines.IsKlarnerRatio._proof_1 (Free236Machines.Defs)",
+      "Free236Machines.IsKlarnerRatio._proof_2 (Free236Machines.Defs)",
+      "Free236Machines.RowOk (Free236Machines.CertChecker)",
+      "Free236Machines.addQuad (Free236Machines.CensusHeight100)",
+      "Free236Machines.affineComp (Free236Machines.Defs)",
+      "Free236Machines.applyBtn (Free236Machines.Defs)",
+      "Free236Machines.applyWord (Free236Machines.Defs)",
+      "Free236Machines.checkPair (Free236Machines.CertChecker)",
+      "Free236Machines.checkRange (Free236Machines.CertChecker)",
+      "Free236Machines.checkRange._f (Free236Machines.CertChecker)",
+      "Free236Machines.checkRange.match_1 (Free236Machines.CertChecker)",
+      "Free236Machines.checkRange.match_3 (Free236Machines.CertChecker)",
+      "Free236Machines.countCoprimeRange (Free236Machines.CensusHeight100)",
+      "Free236Machines.countCoprimeRange._f (Free236Machines.CensusHeight100)",
+      "Free236Machines.countCoprimeRange.match_1 (Free236Machines.CensusHeight100)",
+      "Free236Machines.countCoprimeRow (Free236Machines.CensusHeight100)",
+      "Free236Machines.countReducedBlock (Free236Machines.CensusHeight100)",
+      "Free236Machines.countReducedBlock._f (Free236Machines.CensusHeight100)",
+      "Free236Machines.countReducedBlock.match_1 (Free236Machines.CensusHeight100)",
+      "Free236Machines.countReducedFinite (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesA (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesA.goB (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesA.goB._f (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesAB (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesAB.goC (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesAB.goC._f (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesAB.goC.match_1 (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesLe12 (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesLe12.goA (Free236Machines.CensusHeight100)",
+      "Free236Machines.countTriplesLe12.goA._f (Free236Machines.CensusHeight100)",
+      "Free236Machines.decodeCodeAux (Free236Machines.CertChecker)",
+      "Free236Machines.decodeCodeAux._f (Free236Machines.CertChecker)",
+      "Free236Machines.decodeCodeAux.match_1 (Free236Machines.CertChecker)",
+      "Free236Machines.decodeCodeAux.match_3 (Free236Machines.CertChecker)",
+      "Free236Machines.evalAB (Free236Machines.CertChecker)",
+      "Free236Machines.evalABAux (Free236Machines.CertChecker)",
+      "Free236Machines.evalABAux._f (Free236Machines.CertChecker)",
+      "Free236Machines.evalABAux.match_1 (Free236Machines.CertChecker)",
+      "Free236Machines.evalABCode (Free236Machines.CertChecker)",
+      "Free236Machines.evalABCode._f (Free236Machines.CertChecker)",
+      "Free236Machines.evalABCode.match_1 (Free236Machines.CertChecker)",
+      "Free236Machines.evalWord (Free236Machines.Defs)",
+      "Free236Machines.gcdFuel (Free236Machines.CertChecker)",
+      "Free236Machines.gcdFuel._f (Free236Machines.CertChecker)",
+      "Free236Machines.gcdFuel.match_1 (Free236Machines.CertChecker)",
+      "Free236Machines.invBtn (Free236Machines.Klarner)",
+      "Free236Machines.invWord (Free236Machines.Klarner)",
+      "Free236Machines.invWord._f (Free236Machines.Klarner)",
+      "Free236Machines.invWord.match_1 (Free236Machines.Klarner)",
+      "Free236Machines.isFreeTriple (Free236Machines.CertChecker)",
+      "Free236Machines.press (Free236Machines.Defs)",
+      "Free236Machines.ratio (Free236Machines.Defs)",
+      "Free236Machines.ratio._proof_1 (Free236Machines.Defs)",
+      "Free236Machines.stepAB (Free236Machines.CertChecker)",
+      "Free236Machines.word108A (Free236Machines.Examples)",
+      "Free236Machines.word108B (Free236Machines.Examples)",
+      "Free236Machines.word1353_904A (Free236Machines.Draft2)",
+      "Free236Machines.word1353_904B (Free236Machines.Draft2)",
+      "Free236Machines.word320_213A (Free236Machines.Draft2)",
+      "Free236Machines.word320_213B (Free236Machines.Draft2)",
+      "Free236Machines.word543_163A (Free236Machines.Draft2)",
+      "Free236Machines.word543_163B (Free236Machines.Draft2)",
+      "Free236Machines.wordM201_161A (Free236Machines.Draft2)",
+      "Free236Machines.wordM201_161B (Free236Machines.Draft2)",
+      "Free236Machines.wordM29_23A (Free236Machines.Examples)",
+      "Free236Machines.wordM29_23B (Free236Machines.Examples)",
+      "Free236Machines.wordM86_69A (Free236Machines.Examples)",
+      "Free236Machines.wordM86_69B (Free236Machines.Examples)",
+      "Free236Machines.wordM99_79A (Free236Machines.Examples)",
+      "Free236Machines.wordM99_79B (Free236Machines.Examples)"
+    ],
+    "custom_definition_count": 86,
+    "spec_comparator_checked": 70,
+    "spec_comparator_theorems_checked": 7,
+    "spec_comparator_definitions_checked": 63,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "Free236Machines.thm_conjugacy_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : K), 2 * a = b → Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b3] = Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b2] ∧ ¬Free236Machines.IsFree a b c) ∧ (∀ (a b c : K), 2 * a = b → 5 * a = c → (a = 1 * 0 + a ∧ b = 1 * 0 + 2 * a ∧ c = 1 * 0 + 5 * a) ∧ ∀ (btn1 btn2 : Free236Machines.Btn), Free236Machines.evalWord a b c [btn1, btn2] = Free236Machines.evalWord a b c [btn2, btn1]) ∧ (∀ (a b c : K), 2 * a = b → 5 * a ≠ c → c - 5 * a ≠ 0 ∧ a = (c - 5 * a) * 0 + a ∧ b = (c - 5 * a) * 0 + 2 * a ∧ c = (c - 5 * a) * 1 + 5 * a) ∧ (∀ (u μ a b c : K), u ≠ 0 → Free236Machines.ratio (u * a + μ) (u * b + 2 * μ) (u * c + 5 * μ) = Free236Machines.ratio a b c ∧ (Free236Machines.IsFree (u * a + μ) (u * b + 2 * μ) (u * c + 5 * μ) ↔ Free236Machines.IsFree a b c)) ∧ (∀ (a b c a' b' c' : K), 2 * a ≠ b → 2 * a' ≠ b' → (Free236Machines.ratio a b c = Free236Machines.ratio a' b' c' ↔ ∃ (u : K) (μ : K), u ≠ 0 ∧ a' = u * a + μ ∧ b' = u * b + 2 * μ ∧ c' = u * c + 5 * μ) ∧ (Free236Machines.ratio a b c = Free236Machines.ratio a' b' c' → (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree a' b' c'))) ∧ (∀ (a b c : K), 2 * a ≠ b → (a = (2 * a - b) * 0 + a ∧ b = (2 * a - b) * -1 + 2 * a ∧ c = (2 * a - b) * -Free236Machines.ratio a b c + 5 * a) ∧ b - 2 * a ≠ 0 ∧ a = (b - 2 * a) * 0 + a ∧ b = (b - 2 * a) * 1 + 2 * a ∧ c = (b - 2 * a) * Free236Machines.ratio a b c + 5 * a) ∧ ∀ (a b c : K) (p : ℤ) (q : ℕ), q ≠ 0 → 2 * a ≠ b → Free236Machines.ratio a b c = ↑p / ↑q → (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree 0 (-↑q) (-p)) ∧ (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree 0 (↑q) p)",
+      "Free236Machines.thm_klarner_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : K), 2 * a ≠ b → Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c) ∧ (Free236Machines.ratio 0 2 3 = 3 / 2 ∧ Free236Machines.ratio 1 0 2 = 3 / 2 ∧ Free236Machines.ratio 0 3 10 = 10 / 3 ∧ Free236Machines.ratio 2 1 0 = 10 / 3 ∧ Free236Machines.ratio 2 0 15 = -5 / 4 ∧ Free236Machines.ratio 1 6 0 = -5 / 4) ∧ (Free236Machines.IsFree 0 2 3 ∧ Free236Machines.IsFree 1 0 2 ∧ Free236Machines.IsFree 0 3 10 ∧ Free236Machines.IsFree 2 1 0 ∧ Free236Machines.IsFree 2 0 15 ∧ Free236Machines.IsFree 1 6 0) ∧ (Free236Machines.ratio 0 (-3 / 2) (-5) = 10 / 3 ∧ Free236Machines.ratio 0 (-2) (-3) = 3 / 2 ∧ Free236Machines.ratio (-2 / 3) 0 (-5) = -5 / 4 ∧ Free236Machines.ratio (-1) 0 (-2) = 3 / 2 ∧ Free236Machines.ratio (-1 / 3) (-2) 0 = -5 / 4 ∧ Free236Machines.ratio (-1) (-1 / 2) 0 = 10 / 3) ∧ ((Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 0 = 0 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 1 = 1 / 2 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 0 = 1 / 2 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 1 = 2 / 3 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 0 = 2 / 3 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 1 = 1) ∧ (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 0 = 0 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 1 = 1 / 3 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 0 = 1 / 3 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 1 = 1 / 2 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 0 = 1 / 2 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 1 = 1) ∧ (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 0 = 0 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 1 = 1 / 2 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 0 = 1 / 2 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 1 = 5 / 6 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 0 = 5 / 6 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 1 = 1) ∧ (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 0 = 0 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 1 = 1 / 6 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 0 = 1 / 6 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 1 = 1 / 2 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 0 = 1 / 2 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 1 = 1) ∧ (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 0 = 0 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 1 = 1 / 3 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 0 = 1 / 3 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 1 = 5 / 6 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 0 = 5 / 6 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 1 = 1) ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 0 = 0 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 1 = 1 / 6 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 0 = 1 / 6 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 1 = 2 / 3 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 0 = 2 / 3 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 1 = 1) ∧ (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 (-1) = -1 ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 0 = -2 / 3) ∧ (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 (-1) = -2 / 3 ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 0 = -1 / 2) ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 (-1) = -1 / 2 ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 0 = 0",
+      "Free236Machines.thm_irrational_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K], Function.Injective Free236Machines.evalAB ∧ (∀ (a b c : K), 2 * a ≠ b → ∀ (w1 w2 : List Free236Machines.Btn), w1 ≠ w2 → Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2 → ↑(Free236Machines.evalAB w1).2.2 ≠ ↑(Free236Machines.evalAB w2).2.2 ∧ Free236Machines.ratio a b c = (↑↑(Free236Machines.evalAB w2).2.1 - ↑↑(Free236Machines.evalAB w1).2.1) / (↑↑(Free236Machines.evalAB w1).2.2 - ↑↑(Free236Machines.evalAB w2).2.2)) ∧ ∀ (a b c : ℝ), 2 * a ≠ b → Irrational (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c",
+      "Free236Machines.prop_short_loci_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : K), Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b3] = Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b2] ↔ 2 * a = b) ∧ (∀ (a b c : K), 2 * a ≠ b → (Free236Machines.evalWord a b c [Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b3] ↔ Free236Machines.ratio a b c = 1) ∧ (Free236Machines.evalWord a b c [Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b2] ↔ Free236Machines.ratio a b c = 2) ∧ (Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b6, Free236Machines.Btn.b2] ↔ Free236Machines.ratio a b c = 0) ∧ (Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b6, Free236Machines.Btn.b3] ↔ Free236Machines.ratio a b c = 5 / 2) ∧ ((∃ (w1 : List Free236Machines.Btn) (w2 : List Free236Machines.Btn), w1.length ≤ 2 ∧ w2.length ≤ 2 ∧ w1 ≠ w2 ∧ Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2) ↔ Free236Machines.ratio a b c = 0 ∨ Free236Machines.ratio a b c = 1 ∨ Free236Machines.ratio a b c = 2 ∨ Free236Machines.ratio a b c = 5 / 2)) ∧ ∀ (a b c : K) (w1 w2 : List Free236Machines.Btn), w1 ≠ w2 → Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2 → (∀ (u1 u2 : List Free236Machines.Btn), u1 ≠ u2 → Free236Machines.evalWord a b c u1 = Free236Machines.evalWord a b c u2 → (Free236Machines.evalAB w1).1 ≤ (Free236Machines.evalAB u1).1) → w1 ≠ [] ∧ w2 ≠ [] ∧ w1.head? ≠ w2.head? ∧ w1.getLast? ≠ w2.getLast?",
+      "Free236Machines.main_height100_iff": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K) (p : ℤ) (q : ℕ), 1 ≤ q → q ≤ 100 → -100 ≤ p → p ≤ 100 → 2 * a ≠ b → Free236Machines.ratio a b c = ↑p / ↑q → (Free236Machines.IsFree a b c ↔ Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c))",
+      "Free236Machines.prop_int_cube_counts_complete": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : ℤ), |5 * a - c| ≤ 100 → |2 * a - b| ≤ 100 → (Free236Machines.IsFree ↑a ↑b ↑c ↔ 2 * a ≠ b ∧ (2 * (5 * a - c) = 3 * (2 * a - b) ∨ 3 * (5 * a - c) = 10 * (2 * a - b) ∨ 4 * (5 * a - c) = -5 * (2 * a - b)))) ∧ (∀ (a b c : ℕ), a ≤ 12 → b ≤ 12 → c ≤ 12 → (Free236Machines.IsFree ↑a ↑b ↑c ↔ 2 * ↑a ≠ ↑b ∧ (2 * (5 * ↑a - ↑c) = 3 * (2 * ↑a - ↑b) ∨ 3 * (5 * ↑a - ↑c) = 10 * (2 * ↑a - ↑b) ∨ 4 * (5 * ↑a - ↑c) = -5 * (2 * ↑a - ↑b)))) ∧ (Free236Machines.countReducedFinite 30 = 1111 ∧ Free236Machines.countReducedFinite 60 = 4407 ∧ Free236Machines.countReducedFinite 100 = 12175) ∧ Free236Machines.countTriplesLe12 = (3, 88, 37, 2069)",
+      "Free236Machines.prop_witnesses_complete": "(Free236Machines.ratio 1 1 1 = 4 ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] = (12, 7) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b6, Free236Machines.Btn.b2] = (12, 3) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b3] = (12, 10) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b2] = (12, 9) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] = (12, 7) ∧ Free236Machines.applyWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] 1 = 19 ∧ Free236Machines.applyWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] 1 = 19 ∧ ∀ (w1 w2 : List Free236Machines.Btn), (Free236Machines.evalAB w1).1 < 12 → Free236Machines.evalWord 1 1 1 w1 = Free236Machines.evalWord 1 1 1 w2 → w1 = w2) ∧ ((Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1) = -1 ∧ Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1 / 5) = -3 / 5) ∧ (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1) = -2 / 3 ∧ Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1 / 5) = -2 / 5) ∧ (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1) = -1 / 3 ∧ Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1 / 5) = -1 / 5) ∧ (Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] (-1) = -2 / 3 ∧ Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] (-1 / 5) = -3 / 5) ∧ Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] (-1) = -2 / 3 ∧ Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] (-1 / 5) = -3 / 5) ∧ (Free236Machines.ratio 1 0 8 = -3 / 2 ∧ Free236Machines.evalWord 1 0 8 Free236Machines.word108A = (1296, 663) ∧ Free236Machines.evalWord 1 0 8 Free236Machines.word108B = (1296, 663) ∧ Free236Machines.applyWord 1 0 8 Free236Machines.word108A 1 = 1959 ∧ Free236Machines.applyWord 1 0 8 Free236Machines.word108B 1 = 1959) ∧ (Free236Machines.wordM29_23A.length = 15 ∧ Free236Machines.wordM29_23B.length = 11 ∧ Free236Machines.wordM29_23A ≠ Free236Machines.wordM29_23B ∧ (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A).1 = 373248 ∧ Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A = Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23B) ∧ (Free236Machines.wordM99_79A.length = 18 ∧ Free236Machines.wordM99_79B.length = 12 ∧ Free236Machines.wordM99_79A ≠ Free236Machines.wordM99_79B ∧ (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A).1 = 15116544 ∧ Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A = Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79B) ∧ (Free236Machines.wordM86_69A.length = 14 ∧ Free236Machines.wordM86_69B.length = 15 ∧ Free236Machines.wordM86_69A ≠ Free236Machines.wordM86_69B ∧ (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A).1 = 30233088 ∧ Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A = Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69B) ∧ (Free236Machines.word1353_904A.length = 23 ∧ Free236Machines.word1353_904B.length = 20 ∧ Free236Machines.word1353_904A ≠ Free236Machines.word1353_904B ∧ (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A).1 = 214990848 ∧ Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A = Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904B) ∧ (Free236Machines.word320_213A.length = 21 ∧ Free236Machines.word320_213B.length = 21 ∧ Free236Machines.word320_213A ≠ Free236Machines.word320_213B ∧ (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A).1 = 429981696 ∧ Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A = Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213B) ∧ (Free236Machines.word543_163A.length = 18 ∧ Free236Machines.word543_163B.length = 19 ∧ Free236Machines.word543_163A ≠ Free236Machines.word543_163B ∧ (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A).1 = 483729408 ∧ Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A = Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163B) ∧ Free236Machines.wordM201_161A.length = 16 ∧ Free236Machines.wordM201_161B.length = 21 ∧ Free236Machines.wordM201_161A ≠ Free236Machines.wordM201_161B ∧ (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A).1 = 725594112 ∧ Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A = Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161B"
+    },
+    "statement_sha256": {
+      "Free236Machines.thm_conjugacy_complete": "d65b0e549d98d27749f9215b26bb53ef630709529271f02d049e45f706def397",
+      "Free236Machines.thm_klarner_complete": "26914daced9b089e2ce87ea8061d77214336612812f08f8c26b97f9a3d932c85",
+      "Free236Machines.thm_irrational_complete": "634f5eab2559287a1fbe7502f14d1b3a71bc7b40a118c63c15b744d6af85c93a",
+      "Free236Machines.prop_short_loci_complete": "a25e89e7492dcee5d3755210da1f77c9b719da2355dd3d9ac071aec9dd67d129",
+      "Free236Machines.main_height100_iff": "f6a70acb5b6973e66295a3d176aceb984136f47cb2d7ad7ccd2f6598bb9ae52a",
+      "Free236Machines.prop_int_cube_counts_complete": "b7b57920eb71b6ac95f3c524104b1579c43d9dfea2df8c200e627ef3344679c6",
+      "Free236Machines.prop_witnesses_complete": "fd8757c55dd092d11962b3c4f1744788c87a63d8cb3d26436a58ac66b4eee2de"
+    },
+    "binders": {
+      "Free236Machines.thm_conjugacy_complete": 3,
+      "Free236Machines.thm_klarner_complete": 3,
+      "Free236Machines.thm_irrational_complete": 3,
+      "Free236Machines.prop_short_loci_complete": 3,
+      "Free236Machines.main_height100_iff": 14,
+      "Free236Machines.prop_int_cube_counts_complete": 3,
+      "Free236Machines.prop_witnesses_complete": 0
+    },
+    "witness_coverage": {
+      "Free236Machines.thm_conjugacy_complete": "required",
+      "Free236Machines.thm_klarner_complete": "required",
+      "Free236Machines.thm_irrational_complete": "required",
+      "Free236Machines.prop_short_loci_complete": "required",
+      "Free236Machines.main_height100_iff": "required",
+      "Free236Machines.prop_int_cube_counts_complete": "required",
+      "Free236Machines.prop_witnesses_complete": "inapplicable"
+    },
+    "nonvacuity": {
+      "Free236Machines.thm_conjugacy_complete": "∃ (K : Type u_1) (inst : Field K) (_ : CharZero K), True",
+      "Free236Machines.thm_klarner_complete": "∃ (K : Type u_1) (inst : Field K) (_ : CharZero K), True",
+      "Free236Machines.thm_irrational_complete": "∃ (K : Type u_1) (inst : Field K) (_ : CharZero K), True",
+      "Free236Machines.prop_short_loci_complete": "∃ (K : Type u_1) (inst : Field K) (_ : CharZero K), True",
+      "Free236Machines.main_height100_iff": "∃ (K : Type u_1) (inst : Field K) (_ : CharZero K) (a : K) (b : K) (c : K) (p : ℤ) (q : ℕ) (_ : 1 ≤ q) (_ : q ≤ 100) (_ : -100 ≤ p) (_ : p ≤ 100) (_ : 2 * a ≠ b) (_ : Free236Machines.ratio a b c = ↑p / ↑q), True",
+      "Free236Machines.prop_int_cube_counts_complete": "∃ (K : Type u_1) (inst : Field K) (_ : CharZero K), True",
+      "Free236Machines.prop_witnesses_complete": "True"
+    },
+    "witnesses": {
+      "Free236Machines.main_height100_iff": [
+        "Free236Machines.Sanity.main_height100_iff_nonvacuous"
+      ],
+      "Free236Machines.prop_int_cube_counts_complete": [
+        "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+        "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_klarner_complete_nonvacuous"
+      ],
+      "Free236Machines.prop_short_loci_complete": [
+        "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+        "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_klarner_complete_nonvacuous"
+      ],
+      "Free236Machines.prop_witnesses_complete": [],
+      "Free236Machines.thm_conjugacy_complete": [
+        "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+        "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_klarner_complete_nonvacuous"
+      ],
+      "Free236Machines.thm_irrational_complete": [
+        "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+        "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_klarner_complete_nonvacuous"
+      ],
+      "Free236Machines.thm_klarner_complete": [
+        "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+        "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+        "Free236Machines.Sanity.thm_klarner_complete_nonvacuous"
+      ]
+    },
+    "surface": [
+      "Free236Machines.ratio",
+      "Free236Machines.IsFree",
+      "Free236Machines.evalWord",
+      "Free236Machines.press",
+      "Free236Machines.Btn.add",
+      "Free236Machines.Btn.rec",
+      "Free236Machines.Btn.b6",
+      "Free236Machines.Btn",
+      "Free236Machines.Btn.b3",
+      "Free236Machines.Btn.b2",
+      "Free236Machines.Btn.slope",
+      "Free236Machines.invBtn",
+      "Free236Machines.IsKlarnerRatio",
+      "Free236Machines.evalAB",
+      "Free236Machines.evalABAux",
+      "Free236Machines.stepAB",
+      "Free236Machines.countTriplesLe12",
+      "Free236Machines.countTriplesLe12.goA",
+      "Free236Machines.countTriplesA",
+      "Free236Machines.countTriplesA.goB",
+      "Free236Machines.countTriplesAB",
+      "Free236Machines.countTriplesAB.goC",
+      "Free236Machines.addQuad",
+      "Free236Machines.countReducedFinite",
+      "Free236Machines.countReducedBlock",
+      "Free236Machines.countCoprimeRow",
+      "Free236Machines.countCoprimeRange",
+      "Free236Machines.gcdFuel",
+      "Free236Machines.wordM201_161B",
+      "Free236Machines.wordM201_161A",
+      "Free236Machines.word543_163B",
+      "Free236Machines.word543_163A",
+      "Free236Machines.word320_213B",
+      "Free236Machines.word320_213A",
+      "Free236Machines.word1353_904B",
+      "Free236Machines.word1353_904A",
+      "Free236Machines.wordM86_69B",
+      "Free236Machines.wordM86_69A",
+      "Free236Machines.wordM99_79B",
+      "Free236Machines.wordM99_79A",
+      "Free236Machines.wordM29_23B",
+      "Free236Machines.wordM29_23A",
+      "Free236Machines.word108B",
+      "Free236Machines.word108A",
+      "Free236Machines.invWord",
+      "Free236Machines.applyWord",
+      "Free236Machines.applyBtn"
+    ],
+    "domain_model_surface": [
+      "Free236Machines.ratio",
+      "Free236Machines.IsFree",
+      "Free236Machines.evalWord",
+      "Free236Machines.press",
+      "Free236Machines.Btn.add",
+      "Free236Machines.Btn",
+      "Free236Machines.Btn.slope",
+      "Free236Machines.invBtn",
+      "Free236Machines.IsKlarnerRatio",
+      "Free236Machines.evalAB",
+      "Free236Machines.evalABAux",
+      "Free236Machines.stepAB",
+      "Free236Machines.countTriplesLe12",
+      "Free236Machines.countTriplesLe12.goA",
+      "Free236Machines.countTriplesA",
+      "Free236Machines.countTriplesA.goB",
+      "Free236Machines.countTriplesAB",
+      "Free236Machines.countTriplesAB.goC",
+      "Free236Machines.addQuad",
+      "Free236Machines.countReducedFinite",
+      "Free236Machines.countReducedBlock",
+      "Free236Machines.countCoprimeRow",
+      "Free236Machines.countCoprimeRange",
+      "Free236Machines.gcdFuel",
+      "Free236Machines.wordM201_161B",
+      "Free236Machines.wordM201_161A",
+      "Free236Machines.word543_163B",
+      "Free236Machines.word543_163A",
+      "Free236Machines.word320_213B",
+      "Free236Machines.word320_213A",
+      "Free236Machines.word1353_904B",
+      "Free236Machines.word1353_904A",
+      "Free236Machines.wordM86_69B",
+      "Free236Machines.wordM86_69A",
+      "Free236Machines.wordM99_79B",
+      "Free236Machines.wordM99_79A",
+      "Free236Machines.wordM29_23B",
+      "Free236Machines.wordM29_23A",
+      "Free236Machines.word108B",
+      "Free236Machines.word108A",
+      "Free236Machines.invWord",
+      "Free236Machines.applyWord",
+      "Free236Machines.applyBtn"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.IsKlarnerRatio",
+        "details": [
+          "HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "Free236Machines.countCoprimeRow",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.invBtn",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.main_height100_iff",
+        "details": [
+          "HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.prop_short_loci_complete",
+        "details": [
+          "HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.prop_witnesses_complete",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.ratio",
+        "details": [
+          "HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.thm_conjugacy_complete",
+        "details": [
+          "HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.thm_irrational_complete",
+        "details": [
+          "HDiv.hDiv"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "Free236Machines.thm_klarner_complete",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.applyWord",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b2",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.applyWord_affirm",
+        "statement": "Free236Machines.applyWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] 1 = 19"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word320_213A",
+          "Free236Machines.word320_213B"
+        ],
+        "name": "Free236Machines.Sanity.word320_213_affirm",
+        "statement": "Free236Machines.word320_213A.length = 21 ∧ Free236Machines.word320_213B.length = 21"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word543_163A",
+          "Free236Machines.word543_163B"
+        ],
+        "name": "Free236Machines.Sanity.word543_163_affirm",
+        "statement": "Free236Machines.word543_163A.length = 18 ∧ Free236Machines.word543_163B.length = 19"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.ratio"
+        ],
+        "name": "Free236Machines.Sanity.ratio_negate",
+        "statement": "Free236Machines.ratio 1 1 1 ≠ 3 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countTriplesLe12.goA"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesLe12_goA_affirm",
+        "statement": "Free236Machines.countTriplesLe12.goA 0 = (0, 0, 0, 0)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countReducedBlock"
+        ],
+        "name": "Free236Machines.Sanity.countReducedBlock_affirm",
+        "statement": "Free236Machines.countReducedBlock 1 1 1 = 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.addQuad"
+        ],
+        "name": "Free236Machines.Sanity.addQuad_negate",
+        "statement": "Free236Machines.addQuad (1, 2, 3, 4) (10, 20, 30, 40) ≠ (11, 22, 33, 45)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countTriplesAB.goC"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesAB_goC_negate",
+        "statement": "Free236Machines.countTriplesAB.goC 0 0 1 (0, 0, 0, 0) ≠ (0, 1, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countTriplesA"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesA_affirm",
+        "statement": "Free236Machines.countTriplesA 0 = (1, 12, 5, 151)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.gcdFuel"
+        ],
+        "name": "Free236Machines.Sanity.gcdFuel_negate",
+        "statement": "Free236Machines.gcdFuel 10 12 18 ≠ 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM99_79A",
+          "Free236Machines.wordM99_79B"
+        ],
+        "name": "Free236Machines.Sanity.wordM99_79_negate",
+        "statement": "Free236Machines.wordM99_79A ≠ Free236Machines.wordM99_79B"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countReducedFinite"
+        ],
+        "name": "Free236Machines.Sanity.countReducedFinite_30_negate",
+        "statement": "Free236Machines.countReducedFinite 30 ≠ 1110"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM86_69A",
+          "Free236Machines.wordM86_69B"
+        ],
+        "name": "Free236Machines.Sanity.wordM86_69_affirm",
+        "statement": "Free236Machines.wordM86_69A.length = 14 ∧ Free236Machines.wordM86_69B.length = 15"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn.slope",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.btn_slope_affirm",
+        "statement": "Free236Machines.Btn.b6.slope = 6"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.evalAB",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b3",
+          "Free236Machines.Btn.b2"
+        ],
+        "name": "Free236Machines.Sanity.evalAB_affirm",
+        "statement": "Free236Machines.evalAB [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] = (12, 4, 0)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM29_23A",
+          "Free236Machines.wordM29_23B"
+        ],
+        "name": "Free236Machines.Sanity.wordM29_23_affirm",
+        "statement": "Free236Machines.wordM29_23A.length = 15 ∧ Free236Machines.wordM29_23B.length = 11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countTriplesAB"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesAB_affirm",
+        "statement": "Free236Machines.countTriplesAB 0 0 = (1, 12, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.evalWord"
+        ],
+        "name": "Free236Machines.Sanity.collision_premise_witness",
+        "statement": "∃ (a : ℚ) (b : ℚ) (c : ℚ) (w1 : List Free236Machines.Btn) (w2 : List Free236Machines.Btn), 2 * a ≠ b ∧ w1 ≠ w2 ∧ Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.press",
+          "Free236Machines.Btn.b2"
+        ],
+        "name": "Free236Machines.Sanity.press_affirm",
+        "statement": "Free236Machines.press 1 1 1 (1, 0) Free236Machines.Btn.b2 = (2, 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countTriplesA.goB"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesA_goB_negate",
+        "statement": "Free236Machines.countTriplesA.goB 0 1 ≠ (0, 0, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+        "statement": "∃ (K : Type) (x : Field K) (_ : CharZero K), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.evalWord",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b2",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.evalWord_affirm",
+        "statement": "Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] = (12, 7)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM201_161A",
+          "Free236Machines.wordM201_161B"
+        ],
+        "name": "Free236Machines.Sanity.wordM201_161_affirm",
+        "statement": "Free236Machines.wordM201_161A.length = 16 ∧ Free236Machines.wordM201_161B.length = 21"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.IsFree"
+        ],
+        "name": "Free236Machines.Sanity.isFree_negate",
+        "statement": "¬Free236Machines.IsFree 1 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.IsKlarnerRatio"
+        ],
+        "name": "Free236Machines.Sanity.isKlarnerRatio_affirm",
+        "statement": "Free236Machines.IsKlarnerRatio (10 / 3)"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.evalWord",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b6",
+          "Free236Machines.Btn.b2"
+        ],
+        "name": "Free236Machines.Sanity.evalWord_negate",
+        "statement": "Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b6, Free236Machines.Btn.b2] ≠ (12, 7)"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.applyBtn",
+          "Free236Machines.Btn.b3"
+        ],
+        "name": "Free236Machines.Sanity.applyBtn_affirm",
+        "statement": "Free236Machines.applyBtn 1 1 1 Free236Machines.Btn.b3 1 = 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.ratio"
+        ],
+        "name": "Free236Machines.Sanity.ratio_affirm",
+        "statement": "Free236Machines.ratio 0 2 3 = 3 / 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countCoprimeRange"
+        ],
+        "name": "Free236Machines.Sanity.countCoprimeRange_negate",
+        "statement": "Free236Machines.countCoprimeRange 7 6 1 6 0 ≠ 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM86_69A",
+          "Free236Machines.wordM86_69B"
+        ],
+        "name": "Free236Machines.Sanity.wordM86_69_negate",
+        "statement": "Free236Machines.wordM86_69A ≠ Free236Machines.wordM86_69B"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.invBtn",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.invBtn_affirm",
+        "statement": "Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 1 = 2 / 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countTriplesA"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesA_negate",
+        "statement": "Free236Machines.countTriplesA 0 ≠ (1, 12, 4, 152)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.invWord",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b2",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.invWord_affirm",
+        "statement": "Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] (-1) = -2 / 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word108A",
+          "Free236Machines.word108B"
+        ],
+        "name": "Free236Machines.Sanity.word108_affirm",
+        "statement": "Free236Machines.word108A.length = 6 ∧ Free236Machines.word108B.length = 8"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.addQuad"
+        ],
+        "name": "Free236Machines.Sanity.addQuad_affirm",
+        "statement": "Free236Machines.addQuad (1, 2, 3, 4) (10, 20, 30, 40) = (11, 22, 33, 44)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word320_213A",
+          "Free236Machines.word320_213B"
+        ],
+        "name": "Free236Machines.Sanity.word320_213_negate",
+        "statement": "Free236Machines.word320_213A ≠ Free236Machines.word320_213B"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word1353_904A",
+          "Free236Machines.word1353_904B"
+        ],
+        "name": "Free236Machines.Sanity.word1353_904_affirm",
+        "statement": "Free236Machines.word1353_904A.length = 23 ∧ Free236Machines.word1353_904B.length = 20"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn.add",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.btn_add_affirm",
+        "statement": "Free236Machines.Btn.add 1 2 3 Free236Machines.Btn.b6 = 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countCoprimeRow"
+        ],
+        "name": "Free236Machines.Sanity.countCoprimeRow_branches_affirm",
+        "statement": "Free236Machines.countCoprimeRow 25 4 = 26 ∧ Free236Machines.countCoprimeRow 45 3 = 60 ∧ Free236Machines.countCoprimeRow 61 1 = 123 ∧ Free236Machines.countCoprimeRow 74 2 = 74 ∧ Free236Machines.countCoprimeRow 80 1 = 161"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countTriplesLe12"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesLe12_affirm",
+        "statement": "Free236Machines.countTriplesLe12 = (3, 88, 37, 2069)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM99_79A",
+          "Free236Machines.wordM99_79B"
+        ],
+        "name": "Free236Machines.Sanity.wordM99_79_affirm",
+        "statement": "Free236Machines.wordM99_79A.length = 18 ∧ Free236Machines.wordM99_79B.length = 12"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.applyBtn",
+          "Free236Machines.Btn.b3"
+        ],
+        "name": "Free236Machines.Sanity.applyBtn_negate",
+        "statement": "Free236Machines.applyBtn 1 1 1 Free236Machines.Btn.b3 1 ≠ 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.stepAB",
+          "Free236Machines.Btn.b3"
+        ],
+        "name": "Free236Machines.Sanity.stepAB_affirm",
+        "statement": "Free236Machines.stepAB 1 0 0 Free236Machines.Btn.b3 = (3, 1, 0)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.evalABAux",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b2",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.evalABAux_negate",
+        "statement": "Free236Machines.evalABAux (1, 0, 0) [Free236Machines.Btn.b2, Free236Machines.Btn.b6] ≠ (12, 1, 0)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countReducedFinite"
+        ],
+        "name": "Free236Machines.Sanity.countReducedFinite_affirm",
+        "statement": "Free236Machines.countReducedFinite 2 = 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.ratio"
+        ],
+        "name": "Free236Machines.Sanity.main_height100_iff_nonvacuous",
+        "statement": "∃ (K : Type) (x : Field K) (_ : CharZero K) (a : K) (b : K) (c : K) (p : ℤ) (q : ℕ) (_ : 1 ≤ q) (_ : q ≤ 100) (_ : -100 ≤ p) (_ : p ≤ 100) (_ : 2 * a ≠ b) (_ : Free236Machines.ratio a b c = ↑p / ↑q), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.applyWord",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b6",
+          "Free236Machines.Btn.b2"
+        ],
+        "name": "Free236Machines.Sanity.applyWord_negate",
+        "statement": "Free236Machines.applyWord 1 1 1 [Free236Machines.Btn.b6, Free236Machines.Btn.b2] 1 ≠ 19"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countCoprimeRow"
+        ],
+        "name": "Free236Machines.Sanity.countCoprimeRow_negate",
+        "statement": "Free236Machines.countCoprimeRow 3 2 ≠ 7"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn.add",
+          "Free236Machines.Btn.b2"
+        ],
+        "name": "Free236Machines.Sanity.btn_add_negate",
+        "statement": "Free236Machines.Btn.add 1 2 3 Free236Machines.Btn.b2 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.ratio"
+        ],
+        "name": "Free236Machines.Sanity.irrational_premise_witness",
+        "statement": "∃ (a : ℝ) (b : ℝ) (c : ℝ), 2 * a ≠ b ∧ Irrational (Free236Machines.ratio a b c)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countTriplesLe12.goA"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesLe12_goA_negate",
+        "statement": "Free236Machines.countTriplesLe12.goA 1 ≠ (0, 0, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countTriplesLe12"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesLe12_negate",
+        "statement": "Free236Machines.countTriplesLe12 ≠ (3, 88, 38, 2068)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+        "statement": "∃ (K : Type) (x : Field K) (_ : CharZero K), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.press",
+          "Free236Machines.Btn.b2"
+        ],
+        "name": "Free236Machines.Sanity.press_negate",
+        "statement": "Free236Machines.press 1 1 1 (1, 0) Free236Machines.Btn.b2 ≠ (2, 0)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countCoprimeRow"
+        ],
+        "name": "Free236Machines.Sanity.countCoprimeRow_affirm",
+        "statement": "Free236Machines.countCoprimeRow 3 2 = 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.stepAB",
+          "Free236Machines.Btn.b3"
+        ],
+        "name": "Free236Machines.Sanity.stepAB_negate",
+        "statement": "Free236Machines.stepAB 1 0 0 Free236Machines.Btn.b3 ≠ (3, 0, 1)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM29_23A",
+          "Free236Machines.wordM29_23B"
+        ],
+        "name": "Free236Machines.Sanity.wordM29_23_negate",
+        "statement": "Free236Machines.wordM29_23A ≠ Free236Machines.wordM29_23B"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countTriplesAB.goC"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesAB_goC_affirm",
+        "statement": "Free236Machines.countTriplesAB.goC 0 0 1 (0, 0, 0, 0) = (1, 0, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+        "statement": "∃ (K : Type) (x : Field K) (_ : CharZero K), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countCoprimeRow"
+        ],
+        "name": "Free236Machines.Sanity.countCoprimeRow_61_negate",
+        "statement": "Free236Machines.countCoprimeRow 61 1 ≠ 151"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.invBtn",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.invBtn_negate",
+        "statement": "Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 1 ≠ 1 / 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countReducedBlock"
+        ],
+        "name": "Free236Machines.Sanity.countReducedBlock_negate",
+        "statement": "Free236Machines.countReducedBlock 1 1 1 ≠ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.evalABAux",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b2",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.evalABAux_affirm",
+        "statement": "Free236Machines.evalABAux (1, 0, 0) [Free236Machines.Btn.b2, Free236Machines.Btn.b6] = (12, 0, 1)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.gcdFuel"
+        ],
+        "name": "Free236Machines.Sanity.gcdFuel_affirm",
+        "statement": "Free236Machines.gcdFuel 10 12 18 = 6"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word108A",
+          "Free236Machines.word108B"
+        ],
+        "name": "Free236Machines.Sanity.word108_negate",
+        "statement": "Free236Machines.word108A ≠ Free236Machines.word108B"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countCoprimeRange"
+        ],
+        "name": "Free236Machines.Sanity.countCoprimeRange_affirm",
+        "statement": "Free236Machines.countCoprimeRange 7 6 1 6 0 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countTriplesAB"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesAB_negate",
+        "statement": "Free236Machines.countTriplesAB 0 0 ≠ (0, 13, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+        "statement": "∃ (K : Type) (x : Field K) (_ : CharZero K), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word1353_904A",
+          "Free236Machines.word1353_904B"
+        ],
+        "name": "Free236Machines.Sanity.word1353_904_negate",
+        "statement": "Free236Machines.word1353_904A ≠ Free236Machines.word1353_904B"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.evalAB",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b2",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.evalAB_negate",
+        "statement": "Free236Machines.evalAB [Free236Machines.Btn.b2, Free236Machines.Btn.b6] ≠ Free236Machines.evalAB [Free236Machines.Btn.b6, Free236Machines.Btn.b2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.countTriplesA.goB"
+        ],
+        "name": "Free236Machines.Sanity.countTriplesA_goB_affirm",
+        "statement": "Free236Machines.countTriplesA.goB 0 0 = (0, 0, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "Free236Machines.Sanity.thm_klarner_complete_nonvacuous",
+        "statement": "∃ (K : Type) (x : Field K) (_ : CharZero K), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.invWord",
+          "Free236Machines.Btn",
+          "Free236Machines.Btn.b2",
+          "Free236Machines.Btn.b6"
+        ],
+        "name": "Free236Machines.Sanity.invWord_negate",
+        "statement": "Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] (-1) ≠ -3 / 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.IsFree"
+        ],
+        "name": "Free236Machines.Sanity.isFree_affirm",
+        "statement": "Free236Machines.IsFree 0 2 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Free236Machines.IsFree"
+        ],
+        "name": "Free236Machines.Sanity.height100_both_sides",
+        "statement": "¬Free236Machines.IsFree 1 1 1 ∧ Free236Machines.IsFree 0 2 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.word543_163A",
+          "Free236Machines.word543_163B"
+        ],
+        "name": "Free236Machines.Sanity.word543_163_negate",
+        "statement": "Free236Machines.word543_163A ≠ Free236Machines.word543_163B"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn",
+          "Free236Machines.wordM201_161A",
+          "Free236Machines.wordM201_161B"
+        ],
+        "name": "Free236Machines.Sanity.wordM201_161_negate",
+        "statement": "Free236Machines.wordM201_161A ≠ Free236Machines.wordM201_161B"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.Btn.slope",
+          "Free236Machines.Btn.b2"
+        ],
+        "name": "Free236Machines.Sanity.btn_slope_negate",
+        "statement": "Free236Machines.Btn.b2.slope ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.IsKlarnerRatio"
+        ],
+        "name": "Free236Machines.Sanity.isKlarnerRatio_negate",
+        "statement": "¬Free236Machines.IsKlarnerRatio 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Free236Machines.countReducedFinite"
+        ],
+        "name": "Free236Machines.Sanity.countReducedFinite_negate",
+        "statement": "Free236Machines.countReducedFinite 2 ≠ 5"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "Free236Machines.Sanity.addQuad_affirm",
+        "Free236Machines.Sanity.applyBtn_affirm",
+        "Free236Machines.Sanity.applyWord_affirm",
+        "Free236Machines.Sanity.btn_add_affirm",
+        "Free236Machines.Sanity.btn_slope_affirm",
+        "Free236Machines.Sanity.collision_premise_witness",
+        "Free236Machines.Sanity.countCoprimeRange_affirm",
+        "Free236Machines.Sanity.countCoprimeRow_affirm",
+        "Free236Machines.Sanity.countCoprimeRow_branches_affirm",
+        "Free236Machines.Sanity.countReducedBlock_affirm",
+        "Free236Machines.Sanity.countReducedFinite_affirm",
+        "Free236Machines.Sanity.countTriplesAB_affirm",
+        "Free236Machines.Sanity.countTriplesAB_goC_affirm",
+        "Free236Machines.Sanity.countTriplesA_affirm",
+        "Free236Machines.Sanity.countTriplesA_goB_affirm",
+        "Free236Machines.Sanity.countTriplesLe12_affirm",
+        "Free236Machines.Sanity.countTriplesLe12_goA_affirm",
+        "Free236Machines.Sanity.evalABAux_affirm",
+        "Free236Machines.Sanity.evalAB_affirm",
+        "Free236Machines.Sanity.evalWord_affirm",
+        "Free236Machines.Sanity.gcdFuel_affirm",
+        "Free236Machines.Sanity.height100_both_sides",
+        "Free236Machines.Sanity.invBtn_affirm",
+        "Free236Machines.Sanity.invWord_affirm",
+        "Free236Machines.Sanity.irrational_premise_witness",
+        "Free236Machines.Sanity.isFree_affirm",
+        "Free236Machines.Sanity.isKlarnerRatio_affirm",
+        "Free236Machines.Sanity.press_affirm",
+        "Free236Machines.Sanity.ratio_affirm",
+        "Free236Machines.Sanity.stepAB_affirm",
+        "Free236Machines.Sanity.word108_affirm",
+        "Free236Machines.Sanity.word1353_904_affirm",
+        "Free236Machines.Sanity.word320_213_affirm",
+        "Free236Machines.Sanity.word543_163_affirm",
+        "Free236Machines.Sanity.wordM201_161_affirm",
+        "Free236Machines.Sanity.wordM29_23_affirm",
+        "Free236Machines.Sanity.wordM86_69_affirm",
+        "Free236Machines.Sanity.wordM99_79_affirm"
+      ],
+      "negative": [
+        "Free236Machines.Sanity.addQuad_negate",
+        "Free236Machines.Sanity.applyBtn_negate",
+        "Free236Machines.Sanity.applyWord_negate",
+        "Free236Machines.Sanity.btn_add_negate",
+        "Free236Machines.Sanity.btn_slope_negate",
+        "Free236Machines.Sanity.countCoprimeRange_negate",
+        "Free236Machines.Sanity.countCoprimeRow_61_negate",
+        "Free236Machines.Sanity.countCoprimeRow_negate",
+        "Free236Machines.Sanity.countReducedBlock_negate",
+        "Free236Machines.Sanity.countReducedFinite_30_negate",
+        "Free236Machines.Sanity.countReducedFinite_negate",
+        "Free236Machines.Sanity.countTriplesAB_goC_negate",
+        "Free236Machines.Sanity.countTriplesAB_negate",
+        "Free236Machines.Sanity.countTriplesA_goB_negate",
+        "Free236Machines.Sanity.countTriplesA_negate",
+        "Free236Machines.Sanity.countTriplesLe12_goA_negate",
+        "Free236Machines.Sanity.countTriplesLe12_negate",
+        "Free236Machines.Sanity.evalABAux_negate",
+        "Free236Machines.Sanity.evalAB_negate",
+        "Free236Machines.Sanity.evalWord_negate",
+        "Free236Machines.Sanity.gcdFuel_negate",
+        "Free236Machines.Sanity.invBtn_negate",
+        "Free236Machines.Sanity.invWord_negate",
+        "Free236Machines.Sanity.isFree_negate",
+        "Free236Machines.Sanity.isKlarnerRatio_negate",
+        "Free236Machines.Sanity.press_negate",
+        "Free236Machines.Sanity.ratio_negate",
+        "Free236Machines.Sanity.stepAB_negate",
+        "Free236Machines.Sanity.word108_negate",
+        "Free236Machines.Sanity.word1353_904_negate",
+        "Free236Machines.Sanity.word320_213_negate",
+        "Free236Machines.Sanity.word543_163_negate",
+        "Free236Machines.Sanity.wordM201_161_negate",
+        "Free236Machines.Sanity.wordM29_23_negate",
+        "Free236Machines.Sanity.wordM86_69_negate",
+        "Free236Machines.Sanity.wordM99_79_negate"
+      ]
+    }
+  }
+}

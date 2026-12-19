@@ -1,4 +1,4 @@
-name = "free_2_3_6_machines"
+name = "Free236Machines"
 version = "0.1.0"
 defaultTargets = ["Free236Machines", "Challenge", "Solution"]
 

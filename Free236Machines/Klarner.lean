@@ -8,7 +8,11 @@ module
 public import Free236Machines.Conjugacy
 public import Mathlib.NumberTheory.Real.Irrational
 
-import Mathlib.Tactic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # Klarner's 1982 Sufficiency Theorem, Stick Tilings, and Irrational Ratio Freeness
@@ -44,12 +48,12 @@ def invWord (a b c : ℚ) : List Btn → ℚ → ℚ
 theorem applyBtn_invBtn (a b c : ℚ) (btn : Btn) (y : ℚ) :
     applyBtn a b c btn (invBtn a b c btn y) = y := by
   unfold applyBtn invBtn Btn.slope
-  cases btn <;> dsimp <;> ring
+  cases btn <;> ring
 
 theorem invBtn_applyBtn (a b c : ℚ) (btn : Btn) (x : ℚ) :
     invBtn a b c btn (applyBtn a b c btn x) = x := by
   unfold applyBtn invBtn Btn.slope
-  cases btn <;> dsimp <;> ring
+  cases btn <;> ring
 
 theorem applyWord_invWord (a b c : ℚ) :
     ∀ (w : List Btn) (y : ℚ), applyWord a b c w (invWord a b c w y) = y
@@ -256,7 +260,6 @@ theorem stick_cut_0_2_3 :
     (invBtn 0 2 3 .b6 (-1) = -2 / 3 ∧ invBtn 0 2 3 .b6 0 = -1 / 2) ∧
     (invBtn 0 2 3 .b2 (-1) = -1 / 2 ∧ invBtn 0 2 3 .b2 0 = 0) := by
   unfold invBtn Btn.add Btn.slope
-  dsimp
   norm_num
 
 -- ============================================================================

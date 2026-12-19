@@ -11,7 +11,9 @@ public import Mathlib.Algebra.Ring.Int.Defs
 public import Mathlib.Algebra.Ring.Hom.Defs
 public import Mathlib.Algebra.CharZero.Defs
 
-import Mathlib.Tactic
+import Mathlib.Data.Rat.Cast.CharZero
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.Ring
 
 /-!
 # Core Definitions for Free 2-3-6 Button Machines
@@ -27,16 +29,22 @@ conjugacy invariant ratio `r = (5a - c) / (2a - b)`, Klarner's three free ratios
 namespace Free236Machines
 
 /-- Natural-number slope of a button: `2`, `3`, or `6`. -/
-def Btn.slopeNat (btn : Btn) : ℕ :=
-  Btn.casesOn (motive := fun _ => ℕ) btn 2 3 6
+def Btn.slopeNat : Btn → ℕ
+  | .b2 => 2
+  | .b3 => 3
+  | .b6 => 6
 
 /-- Ring slope of a button: `2`, `3`, or `6`. -/
-def Btn.slope {K : Type*} [CommRing K] (btn : Btn) : K :=
-  Btn.casesOn (motive := fun _ => K) btn 2 3 6
+def Btn.slope {K : Type*} [CommRing K] : Btn → K
+  | .b2 => 2
+  | .b3 => 3
+  | .b6 => 6
 
 /-- Translation constant of a button for parameters `(a, b, c)`. -/
-def Btn.add {K : Type*} (a b c : K) (btn : Btn) : K :=
-  Btn.casesOn (motive := fun _ => K) btn a b c
+def Btn.add {K : Type*} (a b c : K) : Btn → K
+  | .b2 => a
+  | .b3 => b
+  | .b6 => c
 
 /-- Press one button after the affine machine `(N, T)` (`x ↦ N * x + T`). -/
 def press {K : Type*} [CommRing K] (a b c : K) (m : K × K) (btn : Btn) : K × K :=

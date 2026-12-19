@@ -7,7 +7,10 @@ module
 
 public import Free236Machines.Defs
 
-import Mathlib.Tactic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # Affine Conjugacy, Ratio Invariance, Degenerate Cases, and Short-Word Collisions

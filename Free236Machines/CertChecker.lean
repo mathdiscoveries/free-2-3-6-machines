@@ -27,12 +27,14 @@ inductive Btn : Type where
   | b6 : Btn
   deriving DecidableEq, Repr, BEq
 
+-- `Btn.casesOn` rather than `match`: this module then creates no matcher on `Btn`,
+-- so a one-file restatement of these definitions names its matchers as here.
 /-- One-step update of `(N, A, B)` where at `(a, b, c) = (0, -q, -p)` the machine
-is `x ↦ N * x - (A * q + B * p)`. -/
-def stepAB (N A B : Nat) : Btn → Nat × Nat × Nat
-  | .b2 => (2 * N, 2 * A, 2 * B)
-  | .b3 => (3 * N, 3 * A + 1, 3 * B)
-  | .b6 => (6 * N, 6 * A, 6 * B + 1)
+is `x ↦ N * x - (A * q + B * p)`. The three arguments of `Btn.casesOn` are the
+`b2`, `b3` and `b6` cases. -/
+def stepAB (N A B : Nat) (b : Btn) : Nat × Nat × Nat :=
+  b.casesOn (motive := fun _ => Nat × Nat × Nat)
+    (2 * N, 2 * A, 2 * B) (3 * N, 3 * A + 1, 3 * B) (6 * N, 6 * A, 6 * B + 1)
 
 /-- Accumulator-form evaluation of `(N, A, B)` for a button word pressed left to right. -/
 def evalABAux (acc : Nat × Nat × Nat) : List Btn → Nat × Nat × Nat

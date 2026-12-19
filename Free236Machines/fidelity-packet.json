@@ -1,0 +1,524 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [],
+          "name": "Free236Machines.Btn.b2",
+          "type": "Free236Machines.Btn"
+        },
+        {
+          "arguments": [],
+          "name": "Free236Machines.Btn.b3",
+          "type": "Free236Machines.Btn"
+        },
+        {
+          "arguments": [],
+          "name": "Free236Machines.Btn.b6",
+          "type": "Free236Machines.Btn"
+        }
+      ],
+      "kind": "inductive",
+      "name": "Free236Machines.Btn",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.Btn.add",
+      "type": "{K : Type u_1} → K → K → K → Free236Machines.Btn → K",
+      "value": "fun {K : Type u_1} (a b c : K) (x : Free236Machines.Btn) =>\n  match x with\n  | Free236Machines.Btn.b2 => a\n  | Free236Machines.Btn.b3 => b\n  | Free236Machines.Btn.b6 => c"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.Btn.slope.eq_1",
+          "statement": "∀ {K : Type u_1} [inst : CommRing K], Free236Machines.Btn.b2.slope = 2"
+        },
+        {
+          "name": "Free236Machines.Btn.slope.eq_2",
+          "statement": "∀ {K : Type u_1} [inst : CommRing K], Free236Machines.Btn.b3.slope = 3"
+        },
+        {
+          "name": "Free236Machines.Btn.slope.eq_3",
+          "statement": "∀ {K : Type u_1} [inst : CommRing K], Free236Machines.Btn.b6.slope = 6"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.Btn.slope",
+      "type": "{K : Type u_1} → [CommRing K] → Free236Machines.Btn → K",
+      "value": "fun {K : Type u_1} [CommRing K] (x : Free236Machines.Btn) =>\n  match x with\n  | Free236Machines.Btn.b2 => 2\n  | Free236Machines.Btn.b3 => 3\n  | Free236Machines.Btn.b6 => 6"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.IsFree",
+      "type": "{K : Type u_1} → [CommRing K] → K → K → K → Prop",
+      "value": "fun {K : Type u_1} [CommRing K] (a b c : K) => Function.Injective (Free236Machines.evalWord a b c)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.IsKlarnerRatio.eq_1",
+          "statement": "∀ {K : Type u_1} [inst : Field K] (r : K), Free236Machines.IsKlarnerRatio r = (r = 3 / 2 ∨ r = 10 / 3 ∨ r = -5 / 4)"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.IsKlarnerRatio",
+      "type": "{K : Type u_1} → [Field K] → K → Prop",
+      "value": "fun {K : Type u_1} [Field K] (r : K) => r = 3 / 2 ∨ r = 10 / 3 ∨ r = -5 / 4"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.addQuad",
+      "type": "ℕ × ℕ × ℕ × ℕ → ℕ × ℕ × ℕ × ℕ → ℕ × ℕ × ℕ × ℕ",
+      "value": "fun (x y : ℕ × ℕ × ℕ × ℕ) => (x.1 + y.1, x.2.1 + y.2.1, x.2.2.1 + y.2.2.1, x.2.2.2 + y.2.2.2)"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.applyBtn",
+      "type": "{K : Type u_1} → [CommRing K] → K → K → K → Free236Machines.Btn → K → K",
+      "value": "fun {K : Type u_1} [CommRing K] (a b c : K) (btn : Free236Machines.Btn) (x : K) =>\n  btn.slope * x + Free236Machines.Btn.add a b c btn"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.applyWord",
+      "type": "{K : Type u_1} → [CommRing K] → K → K → K → List Free236Machines.Btn → K → K",
+      "value": "fun {K : Type u_1} [CommRing K] (a b c : K) (w : List Free236Machines.Btn) (x : K) =>\n  List.foldl (fun (y : K) (btn : Free236Machines.Btn) => Free236Machines.applyBtn a b c btn y) x w"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.countCoprimeRange.eq_1",
+          "statement": "∀ (fuel q lo x : ℕ), Free236Machines.countCoprimeRange fuel q lo 0 x = x"
+        },
+        {
+          "name": "Free236Machines.countCoprimeRange.eq_2",
+          "statement": "∀ (fuel q lo x c : ℕ), Free236Machines.countCoprimeRange fuel q lo c.succ x = Free236Machines.countCoprimeRange fuel q (lo + 1) c (if (Free236Machines.gcdFuel fuel lo q == 1) = true then x + 1 else x)"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.countCoprimeRange",
+      "type": "ℕ → ℕ → ℕ → ℕ → ℕ → ℕ",
+      "value": "fun (fuel q lo x x_1 : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℕ → ℕ) x (Free236Machines.countCoprimeRange._f fuel q) lo x_1"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.countCoprimeRow",
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (H q : ℕ) =>\n  have pos :=\n    if H ≤ 30 then Free236Machines.countCoprimeRange (H + 1) q 1 H 0\n    else\n      if H ≤ 60 then\n        Free236Machines.countCoprimeRange (H + 1) q 1 30 0 + Free236Machines.countCoprimeRange (H + 1) q 31 (H - 30) 0\n      else\n        if H ≤ 75 then\n          Free236Machines.countCoprimeRange (H + 1) q 1 25 0 + Free236Machines.countCoprimeRange (H + 1) q 26 25 0 +\n            Free236Machines.countCoprimeRange (H + 1) q 51 (H - 50) 0\n        else\n          Free236Machines.countCoprimeRange (H + 1) q 1 25 0 + Free236Machines.countCoprimeRange (H + 1) q 26 25 0 +\n              Free236Machines.countCoprimeRange (H + 1) q 51 25 0 +\n            Free236Machines.countCoprimeRange (H + 1) q 76 (H - 75) 0;\n  (if (q == 1) = true then 1 else 0) + 2 * pos"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.countReducedBlock.eq_1",
+          "statement": "∀ (H qLo : ℕ), Free236Machines.countReducedBlock H qLo 0 = 0"
+        },
+        {
+          "name": "Free236Machines.countReducedBlock.eq_2",
+          "statement": "∀ (H qLo c : ℕ), Free236Machines.countReducedBlock H qLo c.succ = Free236Machines.countCoprimeRow H qLo + Free236Machines.countReducedBlock H (qLo + 1) c"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.countReducedBlock",
+      "type": "ℕ → ℕ → ℕ → ℕ",
+      "value": "fun (H qLo x : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℕ) x (Free236Machines.countReducedBlock._f H) qLo"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.countReducedFinite",
+      "type": "ℕ → ℕ",
+      "value": "fun (H : ℕ) => Free236Machines.countReducedBlock H 1 H"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.countTriplesA",
+      "type": "ℕ → ℕ × ℕ × ℕ × ℕ",
+      "value": "fun (a : ℕ) => Free236Machines.countTriplesA.goB a 13"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.countTriplesA.goB.eq_1",
+          "statement": "∀ (a : ℕ), Free236Machines.countTriplesA.goB a 0 = (0, 0, 0, 0)"
+        },
+        {
+          "name": "Free236Machines.countTriplesA.goB.eq_2",
+          "statement": "∀ (a c : ℕ), Free236Machines.countTriplesA.goB a c.succ = Free236Machines.addQuad (Free236Machines.countTriplesAB a c) (Free236Machines.countTriplesA.goB a c)"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.countTriplesA.goB",
+      "type": "ℕ → ℕ → ℕ × ℕ × ℕ × ℕ",
+      "value": "fun (a a_1 : ℕ) => Nat.brecOn a_1 (Free236Machines.countTriplesA.goB._f a)"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.countTriplesAB",
+      "type": "ℕ → ℕ → ℕ × ℕ × ℕ × ℕ",
+      "value": "fun (a b : ℕ) => Free236Machines.countTriplesAB.goC a b 13 (0, 0, 0, 0)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.countTriplesAB.goC.eq_1",
+          "statement": "∀ (a b : ℕ) (a_1 : ℕ × ℕ × ℕ × ℕ), Free236Machines.countTriplesAB.goC a b 0 a_1 = a_1"
+        },
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℤ"
+          ],
+          "name": "Free236Machines.countTriplesAB.goC.eq_2",
+          "statement": "∀ (a b c d0 dinf dfree dcoll : ℕ), Free236Machines.countTriplesAB.goC a b c.succ (d0, dinf, dfree, dcoll) = Free236Machines.countTriplesAB.goC a b c (if (2 * (↑a : ℤ) - (↑b : ℤ) == 0) = true then if (5 * (↑a : ℤ) - (↑c : ℤ) == 0) = true then (d0 + 1, dinf, dfree, dcoll) else (d0, dinf + 1, dfree, dcoll) else if (2 * (5 * (↑a : ℤ) - (↑c : ℤ)) == 3 * (2 * (↑a : ℤ) - (↑b : ℤ)) || 3 * (5 * (↑a : ℤ) - (↑c : ℤ)) == 10 * (2 * (↑a : ℤ) - (↑b : ℤ)) || 4 * (5 * (↑a : ℤ) - (↑c : ℤ)) == -5 * (2 * (↑a : ℤ) - (↑b : ℤ))) = true then (d0, dinf, dfree + 1, dcoll) else (d0, dinf, dfree, dcoll + 1))"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.countTriplesAB.goC",
+      "type": "ℕ → ℕ → ℕ → ℕ × ℕ × ℕ × ℕ → ℕ × ℕ × ℕ × ℕ",
+      "value": "fun (a b a_1 : ℕ) (a_2 : ℕ × ℕ × ℕ × ℕ) =>\n  Nat.brecOn (motive := fun (a : ℕ) => ℕ × ℕ × ℕ × ℕ → ℕ × ℕ × ℕ × ℕ) a_1 (Free236Machines.countTriplesAB.goC._f a b)\n    a_2"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.countTriplesLe12",
+      "type": "ℕ × ℕ × ℕ × ℕ",
+      "value": "Free236Machines.countTriplesLe12.goA 13"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.countTriplesLe12.goA.eq_1",
+          "statement": "Free236Machines.countTriplesLe12.goA 0 = (0, 0, 0, 0)"
+        },
+        {
+          "name": "Free236Machines.countTriplesLe12.goA.eq_2",
+          "statement": "∀ (c : ℕ), Free236Machines.countTriplesLe12.goA c.succ = Free236Machines.addQuad (Free236Machines.countTriplesA c) (Free236Machines.countTriplesLe12.goA c)"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.countTriplesLe12.goA",
+      "type": "ℕ → ℕ × ℕ × ℕ × ℕ",
+      "value": "fun (a : ℕ) => Nat.brecOn a Free236Machines.countTriplesLe12.goA._f"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.evalAB",
+      "type": "List Free236Machines.Btn → ℕ × ℕ × ℕ",
+      "value": "fun (w : List Free236Machines.Btn) => Free236Machines.evalABAux (1, 0, 0) w"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.evalABAux.eq_1",
+          "statement": "∀ (acc : ℕ × ℕ × ℕ), Free236Machines.evalABAux acc [] = acc"
+        },
+        {
+          "name": "Free236Machines.evalABAux.eq_2",
+          "statement": "∀ (acc : ℕ × ℕ × ℕ) (b : Free236Machines.Btn) (bs : List Free236Machines.Btn), Free236Machines.evalABAux acc (b :: bs) = Free236Machines.evalABAux (Free236Machines.stepAB acc.1 acc.2.1 acc.2.2 b) bs"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.evalABAux",
+      "type": "ℕ × ℕ × ℕ → List Free236Machines.Btn → ℕ × ℕ × ℕ",
+      "value": "fun (acc : ℕ × ℕ × ℕ) (x : List Free236Machines.Btn) =>\n  List.brecOn (motive := fun (x : List Free236Machines.Btn) => ℕ × ℕ × ℕ → ℕ × ℕ × ℕ) x Free236Machines.evalABAux._f acc"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.evalWord",
+      "type": "{K : Type u_1} → [CommRing K] → K → K → K → List Free236Machines.Btn → K × K",
+      "value": "fun {K : Type u_1} [CommRing K] (a b c : K) (w : List Free236Machines.Btn) =>\n  List.foldl (Free236Machines.press a b c) (1, 0) w"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.gcdFuel.eq_1",
+          "statement": "∀ (x x_1 : ℕ), Free236Machines.gcdFuel 0 x x_1 = x"
+        },
+        {
+          "name": "Free236Machines.gcdFuel.eq_2",
+          "statement": "∀ (x x_1 fuel : ℕ), Free236Machines.gcdFuel fuel.succ x x_1 = if (x_1 == 0) = true then x else Free236Machines.gcdFuel fuel x_1 (x % x_1)"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.gcdFuel",
+      "type": "ℕ → ℕ → ℕ → ℕ",
+      "value": "fun (x x_1 x_2 : ℕ) => Nat.brecOn (motive := fun (x : ℕ) => ℕ → ℕ → ℕ) x Free236Machines.gcdFuel._f x_1 x_2"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.invBtn",
+      "type": "ℚ → ℚ → ℚ → Free236Machines.Btn → ℚ → ℚ",
+      "value": "fun (a b c : ℚ) (btn : Free236Machines.Btn) (y : ℚ) => (y - Free236Machines.Btn.add a b c btn) / btn.slope"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.invWord.eq_1",
+          "statement": "∀ (a b c x : ℚ), Free236Machines.invWord a b c [] x = x"
+        },
+        {
+          "name": "Free236Machines.invWord.eq_2",
+          "statement": "∀ (a b c x : ℚ) (btn : Free236Machines.Btn) (bs : List Free236Machines.Btn), Free236Machines.invWord a b c (btn :: bs) x = Free236Machines.invBtn a b c btn (Free236Machines.invWord a b c bs x)"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.invWord",
+      "type": "ℚ → ℚ → ℚ → List Free236Machines.Btn → ℚ → ℚ",
+      "value": "fun (a b c : ℚ) (x : List Free236Machines.Btn) (x_1 : ℚ) =>\n  List.brecOn (motive := fun (x : List Free236Machines.Btn) => ℚ → ℚ) x (Free236Machines.invWord._f a b c) x_1"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.press",
+      "type": "{K : Type u_1} → [CommRing K] → K → K → K → K × K → Free236Machines.Btn → K × K",
+      "value": "fun {K : Type u_1} [CommRing K] (a b c : K) (m : K × K) (btn : Free236Machines.Btn) =>\n  (btn.slope * m.1, btn.slope * m.2 + Free236Machines.Btn.add a b c btn)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Free236Machines.ratio.eq_1",
+          "statement": "∀ {K : Type u_1} [inst : Field K] (a b c : K), Free236Machines.ratio a b c = (5 * a - c) / (2 * a - b)"
+        }
+      ],
+      "kind": "def",
+      "name": "Free236Machines.ratio",
+      "type": "{K : Type u_1} → [Field K] → K → K → K → K",
+      "value": "fun {K : Type u_1} [Field K] (a b c : K) => (5 * a - c) / (2 * a - b)"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.stepAB",
+      "type": "ℕ → ℕ → ℕ → Free236Machines.Btn → ℕ × ℕ × ℕ",
+      "value": "fun (N A B : ℕ) (b : Free236Machines.Btn) =>\n  Free236Machines.Btn.casesOn b (2 * N, 2 * A, 2 * B) (3 * N, 3 * A + 1, 3 * B) (6 * N, 6 * A, 6 * B + 1)"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word108A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b3, Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b6, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b3]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word108B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word1353_904A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word1353_904B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b6, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b3]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word320_213A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b6]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word320_213B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b6, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word543_163A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b3, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.word543_163B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b6, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b6, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b6, Free236Machines.Btn.b3]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM201_161A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b2, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b6, Free236Machines.Btn.b3, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM201_161B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b6, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM29_23A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM29_23B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b3, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b6, Free236Machines.Btn.b3]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM86_69A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b2, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b6]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM86_69B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b6, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM99_79A",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b3,\n  Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b2]"
+    },
+    {
+      "kind": "def",
+      "name": "Free236Machines.wordM99_79B",
+      "type": "List Free236Machines.Btn",
+      "value": "[Free236Machines.Btn.b3, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b6,\n  Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b3, Free236Machines.Btn.b2,\n  Free236Machines.Btn.b6, Free236Machines.Btn.b6, Free236Machines.Btn.b3]"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "Free236Machines.IsKlarnerRatio",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.countCoprimeRow",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "Free236Machines.invBtn",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.main_height100_iff",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.prop_short_loci_complete",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.prop_witnesses_complete",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.ratio",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.thm_conjugacy_complete",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.thm_irrational_complete",
+      "details": [
+        "HDiv.hDiv"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "Free236Machines.thm_klarner_complete",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → K",
+        "Nat.cast : ℕ → K"
+      ],
+      "name": "Free236Machines.main_height100_iff",
+      "statement": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K) (p : ℤ) (q : ℕ), 1 ≤ q → q ≤ 100 → -100 ≤ p → p ≤ 100 → 2 * a ≠ b → Free236Machines.ratio a b c = ↑p / ↑q → (Free236Machines.IsFree a b c ↔ Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c))",
+      "statement_sha256": "f6a70acb5b6973e66295a3d176aceb984136f47cb2d7ad7ccd2f6598bb9ae52a",
+      "statement_typed": "∀ {K : Type u_1} [inst : Field K] [CharZero K] (a b c : K) (p : ℤ) (q : ℕ), 1 ≤ q → q ≤ 100 → -100 ≤ p → p ≤ 100 → 2 * a ≠ b → Free236Machines.ratio a b c = (↑p : K) / (↑q : K) → (Free236Machines.IsFree a b c ↔ Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c))"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → K",
+        "Nat.cast : ℕ → K",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "Free236Machines.prop_int_cube_counts_complete",
+      "statement": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : ℤ), |5 * a - c| ≤ 100 → |2 * a - b| ≤ 100 → (Free236Machines.IsFree ↑a ↑b ↑c ↔ 2 * a ≠ b ∧ (2 * (5 * a - c) = 3 * (2 * a - b) ∨ 3 * (5 * a - c) = 10 * (2 * a - b) ∨ 4 * (5 * a - c) = -5 * (2 * a - b)))) ∧ (∀ (a b c : ℕ), a ≤ 12 → b ≤ 12 → c ≤ 12 → (Free236Machines.IsFree ↑a ↑b ↑c ↔ 2 * ↑a ≠ ↑b ∧ (2 * (5 * ↑a - ↑c) = 3 * (2 * ↑a - ↑b) ∨ 3 * (5 * ↑a - ↑c) = 10 * (2 * ↑a - ↑b) ∨ 4 * (5 * ↑a - ↑c) = -5 * (2 * ↑a - ↑b)))) ∧ (Free236Machines.countReducedFinite 30 = 1111 ∧ Free236Machines.countReducedFinite 60 = 4407 ∧ Free236Machines.countReducedFinite 100 = 12175) ∧ Free236Machines.countTriplesLe12 = (3, 88, 37, 2069)",
+      "statement_sha256": "b7b57920eb71b6ac95f3c524104b1579c43d9dfea2df8c200e627ef3344679c6",
+      "statement_typed": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : ℤ), |5 * a - c| ≤ 100 → |2 * a - b| ≤ 100 → (Free236Machines.IsFree (↑a : K) (↑b : K) (↑c : K) ↔ 2 * a ≠ b ∧ (2 * (5 * a - c) = 3 * (2 * a - b) ∨ 3 * (5 * a - c) = 10 * (2 * a - b) ∨ 4 * (5 * a - c) = -5 * (2 * a - b)))) ∧ (∀ (a b c : ℕ), a ≤ 12 → b ≤ 12 → c ≤ 12 → (Free236Machines.IsFree (↑a : K) (↑b : K) (↑c : K) ↔ 2 * (↑a : ℤ) ≠ (↑b : ℤ) ∧ (2 * (5 * (↑a : ℤ) - (↑c : ℤ)) = 3 * (2 * (↑a : ℤ) - (↑b : ℤ)) ∨ 3 * (5 * (↑a : ℤ) - (↑c : ℤ)) = 10 * (2 * (↑a : ℤ) - (↑b : ℤ)) ∨ 4 * (5 * (↑a : ℤ) - (↑c : ℤ)) = -5 * (2 * (↑a : ℤ) - (↑b : ℤ))))) ∧ (Free236Machines.countReducedFinite 30 = 1111 ∧ Free236Machines.countReducedFinite 60 = 4407 ∧ Free236Machines.countReducedFinite 100 = 12175) ∧ Free236Machines.countTriplesLe12 = (3, 88, 37, 2069)"
+    },
+    {
+      "name": "Free236Machines.prop_short_loci_complete",
+      "statement": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : K), Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b3] = Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b2] ↔ 2 * a = b) ∧ (∀ (a b c : K), 2 * a ≠ b → (Free236Machines.evalWord a b c [Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b3] ↔ Free236Machines.ratio a b c = 1) ∧ (Free236Machines.evalWord a b c [Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b2] ↔ Free236Machines.ratio a b c = 2) ∧ (Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b6, Free236Machines.Btn.b2] ↔ Free236Machines.ratio a b c = 0) ∧ (Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b6] = Free236Machines.evalWord a b c [Free236Machines.Btn.b6, Free236Machines.Btn.b3] ↔ Free236Machines.ratio a b c = 5 / 2) ∧ ((∃ (w1 : List Free236Machines.Btn) (w2 : List Free236Machines.Btn), w1.length ≤ 2 ∧ w2.length ≤ 2 ∧ w1 ≠ w2 ∧ Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2) ↔ Free236Machines.ratio a b c = 0 ∨ Free236Machines.ratio a b c = 1 ∨ Free236Machines.ratio a b c = 2 ∨ Free236Machines.ratio a b c = 5 / 2)) ∧ ∀ (a b c : K) (w1 w2 : List Free236Machines.Btn), w1 ≠ w2 → Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2 → (∀ (u1 u2 : List Free236Machines.Btn), u1 ≠ u2 → Free236Machines.evalWord a b c u1 = Free236Machines.evalWord a b c u2 → (Free236Machines.evalAB w1).1 ≤ (Free236Machines.evalAB u1).1) → w1 ≠ [] ∧ w2 ≠ [] ∧ w1.head? ≠ w2.head? ∧ w1.getLast? ≠ w2.getLast?",
+      "statement_sha256": "a25e89e7492dcee5d3755210da1f77c9b719da2355dd3d9ac071aec9dd67d129"
+    },
+    {
+      "name": "Free236Machines.prop_witnesses_complete",
+      "statement": "(Free236Machines.ratio 1 1 1 = 4 ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] = (12, 7) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b6, Free236Machines.Btn.b2] = (12, 3) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b2, Free236Machines.Btn.b3] = (12, 10) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b3, Free236Machines.Btn.b2] = (12, 9) ∧ Free236Machines.evalWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] = (12, 7) ∧ Free236Machines.applyWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] 1 = 19 ∧ Free236Machines.applyWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] 1 = 19 ∧ ∀ (w1 w2 : List Free236Machines.Btn), (Free236Machines.evalAB w1).1 < 12 → Free236Machines.evalWord 1 1 1 w1 = Free236Machines.evalWord 1 1 1 w2 → w1 = w2) ∧ ((Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1) = -1 ∧ Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b2 (-1 / 5) = -3 / 5) ∧ (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1) = -2 / 3 ∧ Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b3 (-1 / 5) = -2 / 5) ∧ (Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1) = -1 / 3 ∧ Free236Machines.invBtn 1 1 1 Free236Machines.Btn.b6 (-1 / 5) = -1 / 5) ∧ (Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] (-1) = -2 / 3 ∧ Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b2, Free236Machines.Btn.b6] (-1 / 5) = -3 / 5) ∧ Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] (-1) = -2 / 3 ∧ Free236Machines.invWord 1 1 1 [Free236Machines.Btn.b3, Free236Machines.Btn.b2, Free236Machines.Btn.b2] (-1 / 5) = -3 / 5) ∧ (Free236Machines.ratio 1 0 8 = -3 / 2 ∧ Free236Machines.evalWord 1 0 8 Free236Machines.word108A = (1296, 663) ∧ Free236Machines.evalWord 1 0 8 Free236Machines.word108B = (1296, 663) ∧ Free236Machines.applyWord 1 0 8 Free236Machines.word108A 1 = 1959 ∧ Free236Machines.applyWord 1 0 8 Free236Machines.word108B 1 = 1959) ∧ (Free236Machines.wordM29_23A.length = 15 ∧ Free236Machines.wordM29_23B.length = 11 ∧ Free236Machines.wordM29_23A ≠ Free236Machines.wordM29_23B ∧ (Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A).1 = 373248 ∧ Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23A = Free236Machines.evalWord 0 (-23) 29 Free236Machines.wordM29_23B) ∧ (Free236Machines.wordM99_79A.length = 18 ∧ Free236Machines.wordM99_79B.length = 12 ∧ Free236Machines.wordM99_79A ≠ Free236Machines.wordM99_79B ∧ (Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A).1 = 15116544 ∧ Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79A = Free236Machines.evalWord 0 (-79) 99 Free236Machines.wordM99_79B) ∧ (Free236Machines.wordM86_69A.length = 14 ∧ Free236Machines.wordM86_69B.length = 15 ∧ Free236Machines.wordM86_69A ≠ Free236Machines.wordM86_69B ∧ (Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A).1 = 30233088 ∧ Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69A = Free236Machines.evalWord 0 (-69) 86 Free236Machines.wordM86_69B) ∧ (Free236Machines.word1353_904A.length = 23 ∧ Free236Machines.word1353_904B.length = 20 ∧ Free236Machines.word1353_904A ≠ Free236Machines.word1353_904B ∧ (Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A).1 = 214990848 ∧ Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904A = Free236Machines.evalWord 0 (-904) (-1353) Free236Machines.word1353_904B) ∧ (Free236Machines.word320_213A.length = 21 ∧ Free236Machines.word320_213B.length = 21 ∧ Free236Machines.word320_213A ≠ Free236Machines.word320_213B ∧ (Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A).1 = 429981696 ∧ Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213A = Free236Machines.evalWord 0 (-213) (-320) Free236Machines.word320_213B) ∧ (Free236Machines.word543_163A.length = 18 ∧ Free236Machines.word543_163B.length = 19 ∧ Free236Machines.word543_163A ≠ Free236Machines.word543_163B ∧ (Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A).1 = 483729408 ∧ Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163A = Free236Machines.evalWord 0 (-163) (-543) Free236Machines.word543_163B) ∧ Free236Machines.wordM201_161A.length = 16 ∧ Free236Machines.wordM201_161B.length = 21 ∧ Free236Machines.wordM201_161A ≠ Free236Machines.wordM201_161B ∧ (Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A).1 = 725594112 ∧ Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161A = Free236Machines.evalWord 0 (-161) 201 Free236Machines.wordM201_161B",
+      "statement_sha256": "fd8757c55dd092d11962b3c4f1744788c87a63d8cb3d26436a58ac66b4eee2de"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → K",
+        "Nat.cast : ℕ → K",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "Free236Machines.thm_conjugacy_complete",
+      "statement": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : K), 2 * a = b → Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b3] = Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b2] ∧ ¬Free236Machines.IsFree a b c) ∧ (∀ (a b c : K), 2 * a = b → 5 * a = c → (a = 1 * 0 + a ∧ b = 1 * 0 + 2 * a ∧ c = 1 * 0 + 5 * a) ∧ ∀ (btn1 btn2 : Free236Machines.Btn), Free236Machines.evalWord a b c [btn1, btn2] = Free236Machines.evalWord a b c [btn2, btn1]) ∧ (∀ (a b c : K), 2 * a = b → 5 * a ≠ c → c - 5 * a ≠ 0 ∧ a = (c - 5 * a) * 0 + a ∧ b = (c - 5 * a) * 0 + 2 * a ∧ c = (c - 5 * a) * 1 + 5 * a) ∧ (∀ (u μ a b c : K), u ≠ 0 → Free236Machines.ratio (u * a + μ) (u * b + 2 * μ) (u * c + 5 * μ) = Free236Machines.ratio a b c ∧ (Free236Machines.IsFree (u * a + μ) (u * b + 2 * μ) (u * c + 5 * μ) ↔ Free236Machines.IsFree a b c)) ∧ (∀ (a b c a' b' c' : K), 2 * a ≠ b → 2 * a' ≠ b' → (Free236Machines.ratio a b c = Free236Machines.ratio a' b' c' ↔ ∃ (u : K) (μ : K), u ≠ 0 ∧ a' = u * a + μ ∧ b' = u * b + 2 * μ ∧ c' = u * c + 5 * μ) ∧ (Free236Machines.ratio a b c = Free236Machines.ratio a' b' c' → (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree a' b' c'))) ∧ (∀ (a b c : K), 2 * a ≠ b → (a = (2 * a - b) * 0 + a ∧ b = (2 * a - b) * -1 + 2 * a ∧ c = (2 * a - b) * -Free236Machines.ratio a b c + 5 * a) ∧ b - 2 * a ≠ 0 ∧ a = (b - 2 * a) * 0 + a ∧ b = (b - 2 * a) * 1 + 2 * a ∧ c = (b - 2 * a) * Free236Machines.ratio a b c + 5 * a) ∧ ∀ (a b c : K) (p : ℤ) (q : ℕ), q ≠ 0 → 2 * a ≠ b → Free236Machines.ratio a b c = ↑p / ↑q → (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree 0 (-↑q) (-p)) ∧ (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree 0 (↑q) p)",
+      "statement_sha256": "d65b0e549d98d27749f9215b26bb53ef630709529271f02d049e45f706def397",
+      "statement_typed": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : K), 2 * a = b → Free236Machines.evalWord a b c [Free236Machines.Btn.b2, Free236Machines.Btn.b3] = Free236Machines.evalWord a b c [Free236Machines.Btn.b3, Free236Machines.Btn.b2] ∧ ¬Free236Machines.IsFree a b c) ∧ (∀ (a b c : K), 2 * a = b → 5 * a = c → (a = 1 * 0 + a ∧ b = 1 * 0 + 2 * a ∧ c = 1 * 0 + 5 * a) ∧ ∀ (btn1 btn2 : Free236Machines.Btn), Free236Machines.evalWord a b c [btn1, btn2] = Free236Machines.evalWord a b c [btn2, btn1]) ∧ (∀ (a b c : K), 2 * a = b → 5 * a ≠ c → c - 5 * a ≠ 0 ∧ a = (c - 5 * a) * 0 + a ∧ b = (c - 5 * a) * 0 + 2 * a ∧ c = (c - 5 * a) * 1 + 5 * a) ∧ (∀ (u μ a b c : K), u ≠ 0 → Free236Machines.ratio (u * a + μ) (u * b + 2 * μ) (u * c + 5 * μ) = Free236Machines.ratio a b c ∧ (Free236Machines.IsFree (u * a + μ) (u * b + 2 * μ) (u * c + 5 * μ) ↔ Free236Machines.IsFree a b c)) ∧ (∀ (a b c a' b' c' : K), 2 * a ≠ b → 2 * a' ≠ b' → (Free236Machines.ratio a b c = Free236Machines.ratio a' b' c' ↔ ∃ (u : K) (μ : K), u ≠ 0 ∧ a' = u * a + μ ∧ b' = u * b + 2 * μ ∧ c' = u * c + 5 * μ) ∧ (Free236Machines.ratio a b c = Free236Machines.ratio a' b' c' → (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree a' b' c'))) ∧ (∀ (a b c : K), 2 * a ≠ b → (a = (2 * a - b) * 0 + a ∧ b = (2 * a - b) * -1 + 2 * a ∧ c = (2 * a - b) * -Free236Machines.ratio a b c + 5 * a) ∧ b - 2 * a ≠ 0 ∧ a = (b - 2 * a) * 0 + a ∧ b = (b - 2 * a) * 1 + 2 * a ∧ c = (b - 2 * a) * Free236Machines.ratio a b c + 5 * a) ∧ ∀ (a b c : K) (p : ℤ) (q : ℕ), q ≠ 0 → 2 * a ≠ b → Free236Machines.ratio a b c = (↑p : K) / (↑q : K) → (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree 0 (-(↑q : ℤ)) (-p)) ∧ (Free236Machines.IsFree a b c ↔ Free236Machines.IsFree 0 (↑q : ℤ) p)"
+    },
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → K",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "Free236Machines.thm_irrational_complete",
+      "statement": "∀ {K : Type u_1} [inst : Field K] [CharZero K], Function.Injective Free236Machines.evalAB ∧ (∀ (a b c : K), 2 * a ≠ b → ∀ (w1 w2 : List Free236Machines.Btn), w1 ≠ w2 → Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2 → ↑(Free236Machines.evalAB w1).2.2 ≠ ↑(Free236Machines.evalAB w2).2.2 ∧ Free236Machines.ratio a b c = (↑↑(Free236Machines.evalAB w2).2.1 - ↑↑(Free236Machines.evalAB w1).2.1) / (↑↑(Free236Machines.evalAB w1).2.2 - ↑↑(Free236Machines.evalAB w2).2.2)) ∧ ∀ (a b c : ℝ), 2 * a ≠ b → Irrational (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c",
+      "statement_sha256": "634f5eab2559287a1fbe7502f14d1b3a71bc7b40a118c63c15b744d6af85c93a",
+      "statement_typed": "∀ {K : Type u_1} [inst : Field K] [CharZero K], Function.Injective Free236Machines.evalAB ∧ (∀ (a b c : K), 2 * a ≠ b → ∀ (w1 w2 : List Free236Machines.Btn), w1 ≠ w2 → Free236Machines.evalWord a b c w1 = Free236Machines.evalWord a b c w2 → (↑(Free236Machines.evalAB w1).2.2 : ℤ) ≠ (↑(Free236Machines.evalAB w2).2.2 : ℤ) ∧ Free236Machines.ratio a b c = ((↑(↑(Free236Machines.evalAB w2).2.1 : ℤ) : K) - (↑(↑(Free236Machines.evalAB w1).2.1 : ℤ) : K)) / ((↑(↑(Free236Machines.evalAB w1).2.2 : ℤ) : K) - (↑(↑(Free236Machines.evalAB w2).2.2 : ℤ) : K))) ∧ ∀ (a b c : ℝ), 2 * a ≠ b → Irrational (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c"
+    },
+    {
+      "name": "Free236Machines.thm_klarner_complete",
+      "statement": "∀ {K : Type u_1} [inst : Field K] [CharZero K], (∀ (a b c : K), 2 * a ≠ b → Free236Machines.IsKlarnerRatio (Free236Machines.ratio a b c) → Free236Machines.IsFree a b c) ∧ (Free236Machines.ratio 0 2 3 = 3 / 2 ∧ Free236Machines.ratio 1 0 2 = 3 / 2 ∧ Free236Machines.ratio 0 3 10 = 10 / 3 ∧ Free236Machines.ratio 2 1 0 = 10 / 3 ∧ Free236Machines.ratio 2 0 15 = -5 / 4 ∧ Free236Machines.ratio 1 6 0 = -5 / 4) ∧ (Free236Machines.IsFree 0 2 3 ∧ Free236Machines.IsFree 1 0 2 ∧ Free236Machines.IsFree 0 3 10 ∧ Free236Machines.IsFree 2 1 0 ∧ Free236Machines.IsFree 2 0 15 ∧ Free236Machines.IsFree 1 6 0) ∧ (Free236Machines.ratio 0 (-3 / 2) (-5) = 10 / 3 ∧ Free236Machines.ratio 0 (-2) (-3) = 3 / 2 ∧ Free236Machines.ratio (-2 / 3) 0 (-5) = -5 / 4 ∧ Free236Machines.ratio (-1) 0 (-2) = 3 / 2 ∧ Free236Machines.ratio (-1 / 3) (-2) 0 = -5 / 4 ∧ Free236Machines.ratio (-1) (-1 / 2) 0 = 10 / 3) ∧ ((Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 0 = 0 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b2 1 = 1 / 2 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 0 = 1 / 2 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b6 1 = 2 / 3 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 0 = 2 / 3 ∧ Free236Machines.invBtn 0 (-2) (-3) Free236Machines.Btn.b3 1 = 1) ∧ (Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 0 = 0 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b3 1 = 1 / 3 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 0 = 1 / 3 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b6 1 = 1 / 2 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 0 = 1 / 2 ∧ Free236Machines.invBtn (-1) 0 (-2) Free236Machines.Btn.b2 1 = 1) ∧ (Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 0 = 0 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b2 1 = 1 / 2 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 0 = 1 / 2 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b3 1 = 5 / 6 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 0 = 5 / 6 ∧ Free236Machines.invBtn 0 (-3 / 2) (-5) Free236Machines.Btn.b6 1 = 1) ∧ (Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 0 = 0 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b6 1 = 1 / 6 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 0 = 1 / 6 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b3 1 = 1 / 2 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 0 = 1 / 2 ∧ Free236Machines.invBtn (-1) (-1 / 2) 0 Free236Machines.Btn.b2 1 = 1) ∧ (Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 0 = 0 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b3 1 = 1 / 3 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 0 = 1 / 3 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b2 1 = 5 / 6 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 0 = 5 / 6 ∧ Free236Machines.invBtn (-2 / 3) 0 (-5) Free236Machines.Btn.b6 1 = 1) ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 0 = 0 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b6 1 = 1 / 6 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 0 = 1 / 6 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b2 1 = 2 / 3 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 0 = 2 / 3 ∧ Free236Machines.invBtn (-1 / 3) (-2) 0 Free236Machines.Btn.b3 1 = 1) ∧ (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 (-1) = -1 ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b3 0 = -2 / 3) ∧ (Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 (-1) = -2 / 3 ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b6 0 = -1 / 2) ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 (-1) = -1 / 2 ∧ Free236Machines.invBtn 0 2 3 Free236Machines.Btn.b2 0 = 0",
+      "statement_sha256": "26914daced9b089e2ce87ea8061d77214336612812f08f8c26b97f9a3d932c85"
+    }
+  ]
+}

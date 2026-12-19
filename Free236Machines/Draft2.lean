@@ -7,7 +7,12 @@ module
 
 public import Free236Machines.Main
 
-import Mathlib.Tactic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # Draft 2 Structural Completions, Extremal Witnesses, and Paper-Claim Bundles
@@ -38,7 +43,8 @@ namespace Free236Machines
 -- ============================================================================
 
 /-- In the doubly degenerate case `2a = b` and `5a = c`, `(a, b, c)` is conjugate to
-`(0, 0, 0)` via `u = 1, μ = a`. -/
+`(0, 0, 0)` with parameters `u = 1, μ = a` mapping the normal form `(0, 0, 0)` to
+`(a, b, c)` via `(u * 0 + μ, u * 0 + 2 * μ, u * 0 + 5 * μ)`. -/
 theorem degenerate_conj_zero {K : Type*} [CommRing K] (a b c : K)
     (hb : 2 * a = b) (hc : 5 * a = c) :
     a = 1 * 0 + a ∧ b = 1 * 0 + 2 * a ∧ c = 1 * 0 + 5 * a := by
@@ -46,8 +52,9 @@ theorem degenerate_conj_zero {K : Type*} [CommRing K] (a b c : K)
   · linear_combination -hb
   · linear_combination -hc
 
-/-- Every `r = ∞` triple (`2a = b`, `5a ≠ c`) is conjugate to `(0, 0, 1)` via
-`u = c - 5a ≠ 0`, `μ = a`. -/
+/-- Every `r = ∞` triple (`2a = b`, `5a ≠ c`) is conjugate to `(0, 0, 1)` with parameters
+`u = c - 5a ≠ 0`, `μ = a` mapping the normal form `(0, 0, 1)` to `(a, b, c)` via
+`(u * 0 + μ, u * 0 + 2 * μ, u * 1 + 5 * μ)`. -/
 theorem eq_conj_inf_canonical {K : Type*} [CommRing K] (a b c : K)
     (hb : 2 * a = b) (hc : 5 * a ≠ c) :
     c - 5 * a ≠ 0 ∧
@@ -65,8 +72,9 @@ theorem ratio_pos_normalForm {K : Type*} [Field K] (q p : K) (hq : q ≠ 0) :
   rw [div_eq_div_iff (by simpa using hneg) hq]
   ring
 
-/-- Every non-degenerate triple `(a, b, c)` is conjugate to `(0, 1, ratio a b c)` via
-`u = b - 2a ≠ 0`, `μ = a`. -/
+/-- Every non-degenerate triple `(a, b, c)` is conjugate to `(0, 1, ratio a b c)` with
+parameters `u = b - 2a ≠ 0`, `μ = a` mapping the normal form `(0, 1, ratio a b c)` to
+`(a, b, c)` via `(u * 0 + μ, u * 1 + 2 * μ, u * ratio a b c + 5 * μ)`. -/
 theorem eq_conj_pos_canonical {K : Type*} [Field K] (a b c : K) (hnd : 2 * a ≠ b) :
     b - 2 * a ≠ 0 ∧
     a = (b - 2 * a) * 0 + a ∧
@@ -173,9 +181,10 @@ private theorem eq_mult_pairs_le_2 (w1 w2 : List Btn)
   | _ :: _ :: _ :: _ => simp at hl1
 
 /-- **Complete length-`≤ 2` collision classification:** for non-degenerate `(a, b, c)` over
-any characteristic-zero field `K`, two distinct words of length at most `2` collide if and
-only if `ratio a b c ∈ {0, 1, 2, 5/2}`. (In the degenerate case `2a = b`, `2.3 = 3.2`
-collides by `evalWord_b2_b3_eq_b3_b2_iff`.) -/
+any characteristic-zero field `K` under the non-degeneracy guard `2a ≠ b`, two distinct words
+of length at most `2` collide if and only if `ratio a b c ∈ {0, 1, 2, 5/2}`. (In the degenerate
+case `2a = b`, `2.3 = 3.2` collides by `evalWord_b2_b3_eq_b3_b2_iff`, whereas at `(0, 0, 1)`
+totalized `ratio` is `0` while `2.6 ≠ 6.2`.) -/
 theorem short_word_collision_iff {K : Type*} [Field K] [CharZero K]
     (a b c : K) (hnd : 2 * a ≠ b) :
     (∃ w1 w2 : List Btn, w1.length ≤ 2 ∧ w2.length ≤ 2 ∧
@@ -319,7 +328,6 @@ theorem six_stick_orders_tile_unit_interval :
      invBtn (-1 / 3) (-2) 0 .b2 0 = 1 / 6 ∧ invBtn (-1 / 3) (-2) 0 .b2 1 = 2 / 3 ∧
      invBtn (-1 / 3) (-2) 0 .b3 0 = 2 / 3 ∧ invBtn (-1 / 3) (-2) 0 .b3 1 = 1) := by
   unfold invBtn Btn.add Btn.slope
-  dsimp
   norm_num
 
 /-- Exact depth-1 stick endpoints for `(1, 1, 1)` (`r = 4`) on `[-1, -1/5]`:
@@ -330,20 +338,19 @@ theorem stick_overlap_1_1_1 :
     (invBtn 1 1 1 .b3 (-1) = -2 / 3 ∧ invBtn 1 1 1 .b3 (-1 / 5) = -2 / 5) ∧
     (invBtn 1 1 1 .b6 (-1) = -1 / 3 ∧ invBtn 1 1 1 .b6 (-1 / 5) = -1 / 5) := by
   unfold invBtn Btn.add Btn.slope
-  dsimp
   norm_num
 
 -- ============================================================================
--- 4. Four additional Table 2 extremal witnesses (all 9 in pure-kernel Lean 4)
+-- 4. Four additional Table 2 certified witnesses (all 9 collisions verified in pure-kernel Lean 4)
 -- ============================================================================
 
-/-- Lengths `(14, 15)` for the height-100 max-multiplier witness at `r = -86/69`. -/
+/-- Word lengths `(14, 15)` for the certified collision witness at `r = -86/69` (upper bound `M = 30,233,088`). -/
 theorem extremal_height100_max_mult_lengths :
     wordM86_69A.length = 14 ∧ wordM86_69B.length = 15 :=
   ⟨rfl, rfl⟩
 
-/-- Extremal witness at `r = 1353/904` (hardest of 400 random ratios; lengths `23, 20`,
-`M = 214,990,848`). -/
+/-- Certified collision witness at `r = 1353/904` (word lengths `23, 20`, common multiplier
+`M = 214,990,848`; sample ranking among 400 random ratios is external). -/
 def word1353_904A : List Btn :=
   [.b2, .b3, .b3, .b3, .b3, .b3, .b3, .b2, .b2, .b2, .b2, .b2, .b2, .b2,
    .b3, .b2, .b3, .b2, .b2, .b2, .b2, .b2, .b2]
@@ -394,8 +401,8 @@ theorem extremal_near_3_2_collision :
     rw [h1, h2, hA, hB]
     norm_num
 
-/-- Extremal witness at `r = 543/163` (near free pole `10/3`; lengths `18, 19`,
-`M = 483,729,408`). -/
+/-- Certified collision witness at `r = 543/163` (near free pole `10/3`; word lengths `18, 19`,
+common multiplier `M = 483,729,408`). -/
 def word543_163A : List Btn :=
   [.b3, .b6, .b6, .b6, .b6, .b3, .b6, .b2, .b2, .b3, .b2, .b3, .b2, .b2,
    .b2, .b3, .b2, .b2]
@@ -565,8 +572,9 @@ theorem thm_irrational_complete {K : Type*} [Field K] [CharZero K] :
 /-- **Proposition 4 bundle (Short-Word Loci and Minimal-Multiplier Distinct Ends):**
 over any characteristic-zero field `K`:
 1. Exact iff characterizations for all five length-`≤ 2` collision pairs (`2.3 = 3.2`,
-   `6 = 2.3`, `6 = 3.2`, `2.6 = 6.2`, `3.6 = 6.3`) and exhaustive classification showing
-   no other length-`≤ 2` pair collides.
+   `6 = 2.3`, `6 = 3.2`, `2.6 = 6.2`, `3.6 = 6.3`, with the non-degeneracy guard `2a ≠ b`
+   on the four ratio characterizations `r ∈ {0, 1, 2, 5/2}`) and exhaustive classification
+   showing no other length-`≤ 2` pair collides.
 2. Left/right cancellation and distinct initial/terminal letters for every minimal-multiplier
    collision. -/
 theorem prop_short_loci_complete {K : Type*} [Field K] [CharZero K] :
@@ -623,8 +631,10 @@ theorem prop_int_cube_counts_complete {K : Type*} [Field K] [CharZero K] :
    table, exact stick overlap `[-2/3, -3/5]` and gap `[-2/5, -1/3]`, proved minimality
    `M*(4) = 12`.
 2. `(1, 0, 8)` (`r = -3/2`): `3.6.2.6.2.3 = 2.3.3.3.2.3.2.2 = 1296x + 663` (`1 → 1959`).
-3. All seven extremal collision witnesses up to `M = 725,594,112` (`-29/23`, `-99/79`,
-   `-86/69`, `1353/904`, `320/213`, `543/163`, `-201/161`). -/
+3. Seven certified collision witnesses up to common multiplier `M = 725,594,112` (`-29/23`,
+   `-99/79`, `-86/69`, `1353/904`, `320/213`, `543/163`, `-201/161`; Lean certifies collision
+   equality, word lengths, and multipliers, whereas minimality is proved only for `r = 4`
+   and census/sample rankings are external). -/
 theorem prop_witnesses_complete :
     (ratio (1 : ℚ) 1 1 = 4 ∧
      evalWord (1 : ℤ) 1 1 [.b2, .b6] = (12, 7) ∧

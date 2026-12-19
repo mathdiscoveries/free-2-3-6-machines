@@ -17,7 +17,14 @@ public import Free236Machines.CertShard08
 public import Free236Machines.CertShard09
 public import Free236Machines.CertShard10
 
-import Mathlib.Tactic
+import Mathlib.Data.Int.Cast.Basic
+import Mathlib.Data.Int.GCD
+import Mathlib.Data.Rat.Cast.CharZero
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # Full Height-100 Rational Collision Census (Pure-Kernel Lean 4)
@@ -419,6 +426,10 @@ def countCoprimeRow (H q : ℕ) : ℕ :=
       countCoprimeRange (H + 1) q 1 H 0
     else if H ≤ 60 then
       countCoprimeRange (H + 1) q 1 30 0 + countCoprimeRange (H + 1) q 31 (H - 30) 0
+    else if H ≤ 75 then
+      countCoprimeRange (H + 1) q 1 25 0 +
+      countCoprimeRange (H + 1) q 26 25 0 +
+      countCoprimeRange (H + 1) q 51 (H - 50) 0
     else
       countCoprimeRange (H + 1) q 1 25 0 +
       countCoprimeRange (H + 1) q 26 25 0 +

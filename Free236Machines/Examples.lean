@@ -7,7 +7,9 @@ module
 
 public import Free236Machines.Klarner
 
-import Mathlib.Tactic
+import Mathlib.Tactic.Common
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # Worked Examples and Extremal Census Witnesses
@@ -19,9 +21,9 @@ Formalizes every worked example from `free-2-3-6-machines`:
 2. `(a, b, c) = (1, 0, 8)` (`r = -3/2`): 6-letter vs 8-letter collision
    `3.6.2.6.2.3 = 2.3.3.3.2.3.2.2 = 1296x + 663` (`1 → 1959`).
 3. Extremal census collisions:
-   - `r = -29/23`: longest height-30 collision (15 letters, `M* = 373248`);
-   - `r = -99/79`: longest height-100 collision (18 letters, `M* = 15116544`);
-   - `r = -86/69`: largest minimal multiplier in height 100 (`M* = 30233088`).
+   - `r = -29/23`: certified collision witness (word length `15`, common multiplier `M = 373,248`; height-30 ranking external);
+   - `r = -99/79`: certified collision witness (word length `18`, common multiplier `M = 15,116,544`; height-100 length ranking external);
+   - `r = -86/69`: certified collision witness (common multiplier upper bound `M = 30,233,088`; height-100 extremality external).
 -/
 
 @[expose] public section
@@ -173,10 +175,10 @@ theorem example_1_0_8_not_isFree {K : Type*} [CommRing K] :
   exact hne (hf (h1.trans h2.symm))
 
 -- ============================================================================
--- Extremal census collisions: r = -29/23 (h <= 30), r = -99/79 & -86/69 (h <= 100)
+-- Certified collision witnesses: r = -29/23, r = -99/79 & -86/69 (census rankings external)
 -- ============================================================================
 
-/-- Longest collision word in the height-30 census: `r = -29/23`, 15 letters, `M* = 373248`. -/
+/-- Certified collision witness at `r = -29/23` (word lengths `15, 11`, common multiplier `M = 373,248`; height-30 longest-word ranking and minimality external). -/
 def wordM29_23A : List Btn :=
   [.b2, .b3, .b3, .b3, .b3, .b3, .b3, .b2, .b2, .b2, .b2, .b2, .b2, .b2, .b2]
 def wordM29_23B : List Btn :=
@@ -198,7 +200,7 @@ theorem extremal_height30_collision :
     rw [h1, h2, hA, hB]
     norm_num
 
-/-- Longest collision word in the height-100 census: `r = -99/79`, 18 letters, `M* = 15116544`. -/
+/-- Certified collision witness at `r = -99/79` (word lengths `18, 12`, common multiplier `M = 15,116,544`; height-100 ranking external). -/
 def wordM99_79A : List Btn :=
   [.b2, .b3, .b3, .b3, .b3, .b3, .b3, .b3, .b2, .b2, .b3, .b2, .b3, .b3, .b2, .b2, .b2, .b2]
 def wordM99_79B : List Btn :=
@@ -220,7 +222,7 @@ theorem extremal_height100_longest_collision :
     rw [h1, h2, hA, hB]
     norm_num
 
-/-- Largest minimal multiplier in the height-100 census: `r = -86/69`, `M* = 30233088`. -/
+/-- Certified collision witness at `r = -86/69` (word lengths `14, 15`, common multiplier upper bound `M = 30,233,088`; census extremality external). -/
 def wordM86_69A : List Btn :=
   [.b2, .b6, .b6, .b6, .b6, .b2, .b2, .b2, .b3, .b3, .b3, .b3, .b3, .b6]
 def wordM86_69B : List Btn :=
