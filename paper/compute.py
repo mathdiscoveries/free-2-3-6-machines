@@ -8,8 +8,9 @@ logarithms and rounding for the Section 4.4 empirical fit and decimal distances.
 External sweeps whose raw inputs are not archived (the 400-ratio random sample,
 larger no-hit Klarner runs, and the 4-slope probe) are not regenerated here.
 
-Ported from the earlier corroboration script, with every number the
-manuscript prints emitted through `ouropen_emit`:
+Ported from the earlier corroboration script, emitting the selected values,
+table bodies, and check outcomes recorded in `numbers.json` through
+`ouropen_emit` (retaining the external exclusions above):
   1. The word invariant evalAB, the translation identity, conjugacy
      invariance of r = (5a - c)/(2a - b), and injectivity of evalAB.
   2. The short-word loci (all words of length at most 2).
@@ -631,14 +632,20 @@ def check_tables(e: Emitter, free, r100, allm, near_rows) -> None:
 
     census = read_census()
     coll = [row for row in census if row[2] > 0]
+    window_all = [row for row in census
+                  if row[1] and -3 <= Fraction(row[0], row[1]) <= 5]
     window = [row for row in coll
               if row[1] and -3 <= Fraction(row[0], row[1]) <= 5]
+    e.check('census_window_partition',
+            len(window_all) == len(window) + len(free))
     e.check('census_matches_allm',
             all(allm[proj(p, q)] == m for p, q, m, _ in coll))
     e.emit('census_rows', len(census), auxiliary=True,
            note='Rows of census.tsv')
     e.emit('census_coll', len(coll), auxiliary=True,
            note='Colliding rows of census.tsv')
+    e.emit('census_window_total', len(window_all),
+           note='All finite height <= 30 census rows with -3 <= r <= 5')
     e.emit('census_window', len(window),
            note='Colliding census rows with -3 <= r <= 5')
     longest = max(window, key=lambda row: row[3])

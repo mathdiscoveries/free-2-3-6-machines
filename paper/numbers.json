@@ -2872,6 +2872,11 @@
     },
     {
       "detail": "",
+      "name": "census_window_partition",
+      "ok": true
+    },
+    {
+      "detail": "",
       "name": "census_matches_allm",
       "ok": true
     },
@@ -3287,6 +3292,15 @@
       "raw": "963",
       "tex": "963",
       "word": "nine hundred sixty-three"
+    },
+    "census_window_total": {
+      "auxiliary": false,
+      "key": "census_window_total",
+      "note": "All finite height <= 30 census rows with -3 <= r <= 5",
+      "ratio": null,
+      "raw": "966",
+      "tex": "966",
+      "word": "nine hundred sixty-six"
     },
     "controls": {
       "auxiliary": false,

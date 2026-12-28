@@ -83,7 +83,7 @@ def panel_tiling(ax) -> None:
                                            facecolor=cols[w1],
                                            edgecolor='white', lw=0.45,
                                            alpha=0.58))
-    ax.text(-0.5, 0.0, '1/3 + 1/6 + 1/2 = 1, disjoint', fontsize=LABEL,
+    ax.text(-0.5, 0.0, '1/3 + 1/6 + 1/2 = 1, disjoint interiors', fontsize=LABEL,
             color=GREEN, ha='center', va='bottom')
     ax.set_title('A. Exact tiling at r = 3/2 (free)', fontsize=TITLE,
                  fontweight='bold', color=INK, pad=3)

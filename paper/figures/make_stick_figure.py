@@ -99,7 +99,7 @@ def main():
                         fontsize=8.0, color=INK)
     ax1.set_xticks([-1.0, -2 / 3, -0.5, -1 / 3, 0.0])
     ax1.set_xticklabels(["-1", "-2/3", "-1/2", "-1/3", "0"], fontsize=8.0, color=INK)
-    ax1.set_title("A. Free triple (0, 2, 3), r = 3/2: disjoint tiling, total length 1 at every depth",
+    ax1.set_title("A. Free triple (0, 2, 3), r = 3/2: disjoint interiors, total length 1 at every depth",
                   fontsize=9.5, fontweight="bold", color=DARK_NAVY, loc="left", pad=6)
     for s in ("top", "right"):
         ax1.spines[s].set_visible(False)
@@ -109,7 +109,7 @@ def main():
     abc2 = (1, 1, 1)
     ax2.set_facecolor("white")
 
-    # Highlight overlap band [-2/3, -3/5] and gap [-2/5, -1/3]
+    # Highlight overlap band [-2/3, -3/5] and open gap (-2/5, -1/3)
     ax2.axvspan(-2 / 3, -3 / 5, facecolor=RED, alpha=0.14, zorder=0)
     ax2.axvspan(-2 / 5, -1 / 3, facecolor="#CBD5E0", alpha=0.35, zorder=0)
 

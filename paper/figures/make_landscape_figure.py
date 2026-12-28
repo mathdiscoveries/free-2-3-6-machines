@@ -107,7 +107,7 @@ def main():
     ax1.set_ylim(1, 17.5)
     ax1.set_xlabel("Invariant ratio $r = (5a - c)/(2a - b)$", fontsize=8.5, color=INK)
     ax1.set_ylabel("Longer word length in smallest collision", fontsize=8.5, color=INK)
-    ax1.set_title("A. Word length, height $\\leq 30$ (963 ratios)", fontsize=9.2, fontweight="bold", color=DARK_NAVY, loc="left", pad=6)
+    ax1.set_title("A. Word length, height $\\leq 30$ (963 colliding)", fontsize=9.2, fontweight="bold", color=DARK_NAVY, loc="left", pad=6)
     ax1.grid(axis="y", color="#DCE3EA", lw=0.55, zorder=0)
     ax1.spines["top"].set_visible(False)
     ax1.spines["right"].set_visible(False)
