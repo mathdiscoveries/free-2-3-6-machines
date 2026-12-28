@@ -192,6 +192,25 @@ sources:
     relationship: "background"
     author_endorsement: "not-contacted"
     note: "Neighbouring survey of the Klarner-Rado setting for semigroups of integer affine maps; companion slides and search snippet only, paywalled journal text not read."
+  - title: "The Exact Overlaps Conjecture for Self-Similar Measures on the Real Line"
+    authors:
+      - "Samuel Kittle"
+      - "Constantin Kogler"
+    id: "https://arxiv.org/abs/2610.10511"
+    type: paper
+    location: "Preprint (2026), arXiv:2610.10511"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Proves the one-dimensional exact overlaps conjecture for self-similar measures on R, linking dimension drop below 1 for the critical (1/2, 1/3, 1/6) system to exact overlaps without classifying which rational translations collide."
+  - title: "Semigroups of homotheties, monomials, and polynomials under composition"
+    authors:
+      - "Wade Hindes"
+    id: "https://arxiv.org/abs/2612.06467"
+    type: paper
+    location: "Preprint (2026), arXiv:2612.06467"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Ping-pong freeness criteria for homotheties with affinely independent centers (applies over Q to irrational-ratio real triples such as (0, 1, sqrt(2)), but not to three maps on a fixed one-dimensional vector space, including all rational triples over Q)."
 
 related_formalizations: []
 
