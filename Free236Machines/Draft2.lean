@@ -27,7 +27,7 @@ axioms only):
 - Exact `[0, 1]` partition endpoints for all six interval-tiling permutations
   (`six_stick_orders_tile_unit_interval`) and exact `(1, 1, 1)` overlap/gap endpoints
   (`stick_overlap_1_1_1`).
-- Pure-kernel verification of all four remaining Table 2 extremal collision witnesses
+- Pure-kernel verification of all four remaining Table 2 certified collision witnesses
   up to `M = 725,594,112` (`1353/904`, `320/213`, `543/163`, `-201/161`).
 - Headline paper-claim bundles (`thm_conjugacy_complete`, `thm_klarner_complete`,
   `thm_irrational_complete`, `prop_short_loci_complete`, `prop_int_cube_counts_complete`,
@@ -52,7 +52,8 @@ theorem degenerate_conj_zero {K : Type*} [CommRing K] (a b c : K)
   · linear_combination -hb
   · linear_combination -hc
 
-/-- Every `r = ∞` triple (`2a = b`, `5a ≠ c`) is conjugate to `(0, 0, 1)` with parameters
+/-- Over a field every `r = ∞` triple (`2a = b`, `5a ≠ c`) is conjugate to `(0, 0, 1)`.
+Over a general commutative ring the parameter formulas still hold with
 `u = c - 5a ≠ 0`, `μ = a` mapping the normal form `(0, 0, 1)` to `(a, b, c)` via
 `(u * 0 + μ, u * 0 + 2 * μ, u * 1 + 5 * μ)`. -/
 theorem eq_conj_inf_canonical {K : Type*} [CommRing K] (a b c : K)
@@ -107,7 +108,7 @@ theorem isFree_iff_pos_normalForm_int {K : Type*} [Field K] [CharZero K]
   simpa using hcast
 
 -- ============================================================================
--- 2. Exhaustive length-≤ 2 classification and minimal-multiplier cancellation
+-- 2. Exhaustive length-≤ 2 classification and minimal-multiplier distinct ends
 -- ============================================================================
 
 private theorem evalABAux_fst_mul :
@@ -332,7 +333,7 @@ theorem six_stick_orders_tile_unit_interval :
 
 /-- Exact depth-1 stick endpoints for `(1, 1, 1)` (`r = 4`) on `[-1, -1/5]`:
 piece `2` is `[-1, -3/5]`, piece `3` is `[-2/3, -2/5]`, piece `6` is `[-1/3, -1/5]`,
-producing overlap `[-2/3, -3/5]` (length `1/15`) and gap `[-2/5, -1/3]` (length `1/15`). -/
+producing overlap `[-2/3, -3/5]` (length `1/15`) and gap `(-2/5, -1/3)` (length `1/15`). -/
 theorem stick_overlap_1_1_1 :
     (invBtn 1 1 1 .b2 (-1) = -1 ∧ invBtn 1 1 1 .b2 (-1 / 5) = -3 / 5) ∧
     (invBtn 1 1 1 .b3 (-1) = -2 / 3 ∧ invBtn 1 1 1 .b3 (-1 / 5) = -2 / 5) ∧
@@ -375,7 +376,7 @@ theorem extremal_random400_collision :
     rw [h1, h2, hA, hB]
     norm_num
 
-/-- Extremal witness at `r = 320/213` (near free pole `3/2`; lengths `21, 21`,
+/-- Certified collision witness at `r = 320/213` (near free pole `3/2`; lengths `21, 21`,
 `M = 429,981,696`). -/
 def word320_213A : List Btn :=
   [.b3, .b2, .b2, .b2, .b2, .b2, .b2, .b2, .b2, .b2, .b2, .b2, .b3, .b6,
@@ -427,7 +428,7 @@ theorem extremal_near_10_3_collision :
     rw [h1, h2, hA, hB]
     norm_num
 
-/-- Extremal witness at `r = -201/161` (near free pole `-5/4`; lengths `16, 21`,
+/-- Certified collision witness at `r = -201/161` (near free pole `-5/4`; lengths `16, 21`,
 `M = 725,594,112`). -/
 def wordM201_161A : List Btn :=
   [.b2, .b6, .b6, .b6, .b6, .b2, .b6, .b3, .b6, .b3, .b2, .b3, .b6, .b3, .b2, .b2]
@@ -575,8 +576,8 @@ over any characteristic-zero field `K`:
    `6 = 2.3`, `6 = 3.2`, `2.6 = 6.2`, `3.6 = 6.3`, with the non-degeneracy guard `2a ≠ b`
    on the four ratio characterizations `r ∈ {0, 1, 2, 5/2}`) and exhaustive classification
    showing no other length-`≤ 2` pair collides.
-2. Left/right cancellation and distinct initial/terminal letters for every minimal-multiplier
-   collision. -/
+2. Every minimal-multiplier collision consists of two nonempty words with distinct first
+   letters and distinct last letters. -/
 theorem prop_short_loci_complete {K : Type*} [Field K] [CharZero K] :
     (∀ a b c : K, evalWord a b c [.b2, .b3] = evalWord a b c [.b3, .b2] ↔ 2 * a = b) ∧
     (∀ a b c : K, 2 * a ≠ b →
@@ -626,9 +627,9 @@ theorem prop_int_cube_counts_complete {K : Type*} [Field K] [CharZero K] :
   ⟨isFree_int_iff_of_bounds, int_triples_le_12_iff,
    exact_reduced_ratio_counts, exact_triples_le_12_counts⟩
 
-/-- **Proposition 7 bundle (Worked Examples and All Nine Extremal Collision Witnesses):**
+/-- **Proposition 7 bundle (Worked Examples and Seven Certified Collision Witnesses):**
 1. `(1, 1, 1)` (`r = 4`): `2.6 = 3.2.2 = 12x + 7` (`1 → 19`), complete 5-word multiplier-12
-   table, exact stick overlap `[-2/3, -3/5]` and gap `[-2/5, -1/3]`, proved minimality
+   table, exact stick overlap `[-2/3, -3/5]` and gap `(-2/5, -1/3)`, proved minimality
    `M*(4) = 12`.
 2. `(1, 0, 8)` (`r = -3/2`): `3.6.2.6.2.3 = 2.3.3.3.2.3.2.2 = 1296x + 663` (`1 → 1959`).
 3. Seven certified collision witnesses up to common multiplier `M = 725,594,112` (`-29/23`,

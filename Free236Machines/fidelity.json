@@ -1,556 +1,175 @@
 {
   "schema_version": 2,
   "target": "Free236Machines",
-  "spec_module": "Challenge",
-  "spec_sha256": "918c3125e4e4a55e02c252fb7e1092241a0fa034f5940a691ca99b9722e0024b",
-  "sources_sha256": "320af89de8c2fc8a99a28cc138c2a31d7fbba0c3bbc26f21399706b792eb95d6",
   "discipline": "pure-math",
-  "verdict": "PASS",
-  "blocking_reds": 0,
-  "open_problems": [],
-  "external_hypotheses": [],
+  "sources_sha256": "1e0e1c4ee7979220108e86340fff37df08229356774c3b0e6a988529b206cc28",
+  "scope": {
+    "axiom_reports": 134,
+    "compared_theorems": 7,
+    "supporting": 127,
+    "note": "Free236Machines/Verify.lean runs #print axioms on 134 declarations: the 7 library theorems that prove the statements compared in Challenge.lean and 127 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
   "claims": [
     {
+      "id": "C01",
       "claim_id": "C01",
       "informal_statement": "Let `K` be any field of characteristic `0`.\n1. Whenever `2a = b`, the words `2.3` and `3.2` collide and `S(a, b, c)` is not free. If also `5a = c`, then `(a, b, c)` is conjugate to `(0, 0, 0)` with parameters `(u, μ) = (1, a)` mapping the normal form `(0, 0, 0)` to `(a, b, c)` via `(u a₀ + μ, u b₀ + 2μ, u c₀ + 5μ)` and all three generators commute pairwise; if `5a ≠ c`, then `(a, b, c)` is conjugate to `(0, 0, 1)` with parameters `(u, μ) = (c - 5a, a)` (`c - 5a ≠ 0`) mapping `(0, 0, 1)` to `(a, b, c)`.\n2. Every affine conjugation `(a, b, c) ↦ (u a + μ, u b + 2μ, u c + 5μ)` with `u ≠ 0` preserves `r` and freeness (e.g. `u = 1, μ = 1` sends `(1, 2, 5)` to `(2, 4, 10)`). Two non-degenerate triples (`2a ≠ b`, `2a' ≠ b'`) have equal ratio iff they are affine-conjugate, and then share freeness.\n3. Every non-degenerate triple `(a, b, c)` is conjugate to `(0, -1, -r)` with parameters `(u, μ) = (2a - b, a)` mapping `(0, -1, -r)` to `(a, b, c)`, and to `(0, 1, r)` with parameters `(u, μ) = (b - 2a, a)` (`b - 2a ≠ 0`) mapping `(0, 1, r)` to `(a, b, c)`. If `r = p/q` with `p ∈ ℤ`, `q ∈ ℕ`, `q ≠ 0`, then `S(a, b, c)` is free over `K` iff `(0, -q, -p)` is free over `ℤ`, iff `(0, q, p)` is free over `ℤ`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
       "lean_theorem": "Free236Machines.thm_conjugacy_complete",
       "lean_statement_sha256": "d65b0e549d98d27749f9215b26bb53ef630709529271f02d049e45f706def397",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous"
-    },
-    {
-      "claim_id": "C02",
-      "informal_statement": "The \"if\" direction is Klarner (1982). Over any field `K` of characteristic `0`:\n1. If `2a ≠ b` and `r(a, b, c) ∈ {-5/4, 3/2, 10/3}`, then `S(a, b, c)` is free.\n2. Klarner's six integer triples `(0, 2, 3), (1, 0, 2)` (`r = 3/2`), `(0, 3, 10), (2, 1, 0)` (`r = 10/3`), `(2, 0, 15), (1, 6, 0)` (`r = -5/4`) have those ratios and are free over `K`.\n3. Over `ℚ`, the six forward triples `(0, -3/2, -5)`, `(0, -2, -3)`, `(-2/3, 0, -5)`, `(-1, 0, -2)`, `(-1/3, -2, 0)`, `(-1, -1/2, 0)` for the six orders of lengths `(1/2, 1/3, 1/6)` along `[0, 1]` have ratios `10/3, 3/2, -5/4, 3/2, -5/4, 10/3`, and their backward contractions carry `0` and `1` to adjacent subinterval endpoints tiling `[0, 1]`. At `(0, 2, 3)` the backward contractions carry `-1` and `0` to `[-1, -2/3]`, `[-2/3, -1/2]` and `[-1/2, 0]`.",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Free236Machines.Sanity.thm_conjugacy_complete_nonvacuous",
+      "justification": "Write D = 2a − b and E = 5a − c. The first conjuncts give the collision, nonfreeness, pairwise commutation when E also vanishes, and the two degenerate representatives with scales 1 and −E. The coordinate equations send each representative to the given triple. Invariance requires only u ≠ 0 and includes the displayed substitution u = μ = 1. Completeness and the resulting freeness equivalence require both D values nonzero. The two remaining normalizations use D and −D with shift a. For any signed p and nonzero natural q the last conjunct equates freeness over K with each stated integer machine, hence also equates the two integer cases."
+    },
+    {
+      "id": "C02",
+      "claim_id": "C02",
+      "informal_statement": "The \"if\" direction is Klarner (1982). Over any field `K` of characteristic `0`:\n1. If `2a ≠ b` and `r(a, b, c) ∈ {-5/4, 3/2, 10/3}`, then `S(a, b, c)` is free.\n2. Klarner's six integer triples `(0, 2, 3), (1, 0, 2)` (`r = 3/2`), `(0, 3, 10), (2, 1, 0)` (`r = 10/3`), `(2, 0, 15), (1, 6, 0)` (`r = -5/4`) have those ratios and are free over `K`.\n3. Over `ℚ`, the six forward triples `(0, -3/2, -5)`, `(0, -2, -3)`, `(-2/3, 0, -5)`, `(-1, 0, -2)`, `(-1/3, -2, 0)`, `(-1, -1/2, 0)` for the six orders of lengths `(1/2, 1/3, 1/6)` along `[0, 1]` have ratios `10/3, 3/2, -5/4, 3/2, -5/4, 10/3`, and their backward contractions carry `0` and `1` to adjacent subinterval endpoints tiling `[0, 1]`. At `(0, 2, 3)` the backward contractions carry `-1` and `0` to `[-1, -2/3]`, `[-2/3, -1/2]` and `[-1/2, 0]`.",
       "is_main": true,
       "lean_theorem": "Free236Machines.thm_klarner_complete",
       "lean_statement_sha256": "26914daced9b089e2ce87ea8061d77214336612812f08f8c26b97f9a3d932c85",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "Free236Machines.Sanity.thm_klarner_complete_nonvacuous"
-    },
-    {
-      "claim_id": "C03",
-      "informal_statement": "1. `evalAB : List Btn → ℕ^3` is injective.\n2. Over any field `K` of characteristic `0`, any collision `w1 ≠ w2` at a triple with `2a ≠ b` satisfies `B(w1) ≠ B(w2)` and `r(a, b, c) = (A(w2) - A(w1)) / (B(w1) - B(w2))`.\n3. Over `ℝ`, every triple with `2a ≠ b` and irrational `r(a, b, c)` is free.",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Free236Machines.Sanity.thm_klarner_complete_nonvacuous",
+      "justification": "The sufficiency implication ranges over all characteristic-zero fields without a height bound. klarner_isFree proves the implication from rational open-interval separation and transport, with no Klarner theorem assumed. The six integer triples have both ratio and freeness assertions in K. The other six ratios and the evaluations of the inverse buttons are in ℚ. In each order consecutive endpoint pairs meet and run from 0 to 1 in steps 1/m. The final pairs give the stated subdivision of [−1,0] in order 3,6,2."
+    },
+    {
+      "id": "C03",
+      "claim_id": "C03",
+      "informal_statement": "1. `evalAB : List Btn → ℕ^3` is injective.\n2. Over any field `K` of characteristic `0`, any collision `w1 ≠ w2` at a triple with `2a ≠ b` satisfies `B(w1) ≠ B(w2)` and `r(a, b, c) = (A(w2) - A(w1)) / (B(w1) - B(w2))`.\n3. Over `ℝ`, every triple with `2a ≠ b` and irrational `r(a, b, c)` is free.",
       "is_main": true,
       "lean_theorem": "Free236Machines.thm_irrational_complete",
       "lean_statement_sha256": "634f5eab2559287a1fbe7502f14d1b3a71bc7b40a118c63c15b744d6af85c93a",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "Free236Machines.Sanity.thm_irrational_complete_nonvacuous"
-    },
-    {
-      "claim_id": "C04",
-      "informal_statement": "Over any field `K` of characteristic `0`:\n1. `2.3 = 3.2` iff `2a = b`. For `2a ≠ b`: `6 = 2.3 ⟺ r = 1`, `6 = 3.2 ⟺ r = 2`, `2.6 = 6.2 ⟺ r = 0`, `3.6 = 6.3 ⟺ r = 5/2`, and two distinct words of length at most `2` collide iff `r ∈ {0, 1, 2, 5/2}`.\n2. If `w1 ≠ w2` collide and `w1` has the least multiplier `M(w) = (evalAB w).1` among all colliding pairs, then `w1` and `w2` are nonempty with distinct first letters and distinct last letters.",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Free236Machines.Sanity.thm_irrational_complete_nonvacuous",
+      "justification": "Injectivity concerns the full natural triple for arbitrary lists. For unequal words with equal coefficient pairs and 2a ≠ b, collision_fixes_unique_ratio gives B₁ ≠ B₂ and the quotient (A₂ − A₁)/(B₁ − B₂) in exactly this order. Casting through ℤ preserves signed differences in K. The final implication uses Irrational over ℝ and concludes injectivity on all words."
+    },
+    {
+      "id": "C04",
+      "claim_id": "C04",
+      "informal_statement": "Over any field `K` of characteristic `0`:\n1. `2.3 = 3.2` iff `2a = b`. For `2a ≠ b`: `6 = 2.3 ⟺ r = 1`, `6 = 3.2 ⟺ r = 2`, `2.6 = 6.2 ⟺ r = 0`, `3.6 = 6.3 ⟺ r = 5/2`, and two distinct words of length at most `2` collide iff `r ∈ {0, 1, 2, 5/2}`.\n2. If `w1 ≠ w2` collide and `w1` has the least multiplier `M(w) = (evalAB w).1` among all colliding pairs, then `w1` and `w2` are nonempty with distinct first letters and distinct last letters.",
       "is_main": true,
       "lean_theorem": "Free236Machines.prop_short_loci_complete",
       "lean_statement_sha256": "a25e89e7492dcee5d3755210da1f77c9b719da2355dd3d9ac071aec9dd67d129",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous"
-    },
-    {
-      "claim_id": "C05",
-      "informal_statement": "Over any field `K` of characteristic `0`, let `2a ≠ b` and `r(a, b, c) = p/q` with `p ∈ ℤ`, `q ∈ ℕ`, `1 ≤ q ≤ 100`, `-100 ≤ p ≤ 100` (no coprimality assumed). Then `S(a, b, c)` is free iff `r(a, b, c) ∈ {-5/4, 3/2, 10/3}`.",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Free236Machines.Sanity.prop_short_loci_complete_nonvacuous",
+      "justification": "The 23 versus 32 test is unconditional. The other four biconditionals and the existential classification share the guard 2a ≠ b. The existential bounds each word separately and requires distinct lists. The last implication applies even at 2a = b and compares the first natural multiplier with every collision at that triple. Nonemptiness makes head? and getLast? inequalities precisely differences of the two endpoint letters."
+    },
+    {
+      "id": "C05",
+      "claim_id": "C05",
+      "informal_statement": "Over any field `K` of characteristic `0`, let `2a ≠ b` and `r(a, b, c) = p/q` with `p ∈ ℤ`, `q ∈ ℕ`, `1 ≤ q ≤ 100`, `-100 ≤ p ≤ 100` (no coprimality assumed). Then `S(a, b, c)` is free iff `r(a, b, c) ∈ {-5/4, 3/2, 10/3}`.",
       "is_main": true,
       "lean_theorem": "Free236Machines.main_height100_iff",
       "lean_statement_sha256": "f6a70acb5b6973e66295a3d176aceb984136f47cb2d7ad7ccd2f6598bb9ae52a",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "Free236Machines.Sanity.main_height100_iff_nonvacuous"
-    },
-    {
-      "claim_id": "C06",
-      "informal_statement": "Over any field `K` of characteristic `0`:\n1. Every `(a, b, c) ∈ ℤ^3` with `|5a - c| ≤ 100` and `|2a - b| ≤ 100` (degenerate `2a = b` included) is free over `K` iff `2a ≠ b ∧ (2(5a - c) = 3(2a - b) ∨ 3(5a - c) = 10(2a - b) ∨ 4(5a - c) = -5(2a - b))`; in particular this governs all `2,197` triples with `0 ≤ a, b, c ≤ 12`.\n2. `countReducedFinite` equals `1,111` at `H = 30`, `4,407` at `H = 60` and `12,175` at `H = 100`, and `countTriplesLe12 = (3, 88, 37, 2,069)`.",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Free236Machines.Sanity.main_height100_iff_nonvacuous",
+      "justification": "All bounds are inclusive. The numerator is an integer, the denominator a positive natural, and their quotient is taken in K. The hypotheses include 2a ≠ b and impose no reducedness. height100_all_collide reduces non-Klarner fractions by their gcd within the same bounds. height100_classification transports the collisions through the integer normal form and uses klarner_isFree in the reverse direction. The certificate length limit applies to witnesses and leaves IsFree unrestricted."
+    },
+    {
+      "id": "C06",
+      "claim_id": "C06",
+      "informal_statement": "Over any field `K` of characteristic `0`:\n1. Every `(a, b, c) ∈ ℤ^3` with `|5a - c| ≤ 100` and `|2a - b| ≤ 100` (degenerate `2a = b` included) is free over `K` iff `2a ≠ b ∧ (2(5a - c) = 3(2a - b) ∨ 3(5a - c) = 10(2a - b) ∨ 4(5a - c) = -5(2a - b))`; in particular this governs all `2,197` triples with `0 ≤ a, b, c ≤ 12`.\n2. `countReducedFinite` equals `1,111` at `H = 30`, `4,407` at `H = 60` and `12,175` at `H = 100`, and `countTriplesLe12 = (3, 88, 37, 2,069)`.",
       "is_main": true,
       "lean_theorem": "Free236Machines.prop_int_cube_counts_complete",
       "lean_statement_sha256": "b7b57920eb71b6ac95f3c524104b1579c43d9dfea2df8c200e627ef3344679c6",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous"
-    },
-    {
-      "claim_id": "C07",
-      "informal_statement": "1. At `(1, 1, 1)` (`r = 4`): `2.6`, `6.2`, `2.2.3`, `2.3.2`, `3.2.2` evaluate to `12x + 7`, `12x + 3`, `12x + 10`, `12x + 9`, `12x + 7` over `ℤ`; `2.6` and `3.2.2` send `1` to `19`; no two distinct words with multiplier `< 12` collide (`M*(4) = 12`). Over `ℚ`, the depth-1 backward contractions send `-1, -1/5` to `-1, -3/5` (button 2), `-2/3, -2/5` (button 3) and `-1/3, -1/5` (button 6), and the backward word maps of both `2.6` and `3.2.2` send `-1` to `-2/3` and `-1/5` to `-3/5`.\n2. At `(1, 0, 8)` (`r = -3/2`): `3.6.2.6.2.3` and `2.3.3.3.2.3.2.2` both give `1296x + 663` and send `1` to `1,959`.\n3. At `(0, -q, -p)` for `p/q ∈ {-29/23, -99/79, -86/69, 1353/904, 320/213, 543/163, -201/161}`, the listed distinct word pairs (lengths `15/11, 18/12, 14/15, 23/20, 21/21, 18/19, 16/21`) build identical affine maps of multipliers `373,248`, `15,116,544`, `30,233,088`, `214,990,848`, `429,981,696`, `483,729,408` and `725,594,112`.",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Free236Machines.Sanity.prop_int_cube_counts_complete_nonvacuous",
+      "justification": "The first equivalence bounds both signed differences in ℤ and puts 2a ≠ b on the right, covering degenerate triples. The cube uses naturals through 12 with signed integer tests and freeness in K. The last conjuncts evaluate the named counters at exactly the claimed arguments. The fraction counter visits denominators 1 through H, counts both signs and includes zero exactly at q = 1. gcdFuel_eq_gcd applies since q < H + 1. The cube loops visit each coordinate from 12 down to 0 and separate the two degenerate cases before applying the proved finite criterion."
+    },
+    {
+      "id": "C07",
+      "claim_id": "C07",
+      "informal_statement": "1. At `(1, 1, 1)` (`r = 4`): `2.6`, `6.2`, `2.2.3`, `2.3.2`, `3.2.2` evaluate to `12x + 7`, `12x + 3`, `12x + 10`, `12x + 9`, `12x + 7` over `ℤ`; `2.6` and `3.2.2` send `1` to `19`; no two distinct words with multiplier `< 12` collide (`M*(4) = 12`). Over `ℚ`, the depth-1 backward contractions send `-1, -1/5` to `-1, -3/5` (button 2), `-2/3, -2/5` (button 3) and `-1/3, -1/5` (button 6), and the backward word maps of both `2.6` and `3.2.2` send `-1` to `-2/3` and `-1/5` to `-3/5`.\n2. At `(1, 0, 8)` (`r = -3/2`): `3.6.2.6.2.3` and `2.3.3.3.2.3.2.2` both give `1296x + 663` and send `1` to `1,959`.\n3. At `(0, -q, -p)` for `p/q ∈ {-29/23, -99/79, -86/69, 1353/904, 320/213, 543/163, -201/161}`, the listed distinct word pairs (lengths `15/11, 18/12, 14/15, 23/20, 21/21, 18/19, 16/21`) build identical affine maps of multipliers `373,248`, `15,116,544`, `30,233,088`, `214,990,848`, `429,981,696`, `483,729,408` and `725,594,112`.",
       "is_main": true,
       "lean_theorem": "Free236Machines.prop_witnesses_complete",
       "lean_statement_sha256": "fd8757c55dd092d11962b3c4f1744788c87a63d8cb3d26436a58ac66b4eee2de",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": ""
+      "justification": "The forward pairs and point actions are over ℤ, with ratios and inverse evaluations over ℚ. At (1,1,1) the five translations, point values and both sets of inverse endpoints agree. The equality for 26 and 322 at multiplier 12 together with uniqueness below 12 gives the claimed minimum. At (1,0,8) the two distinct lists give (1296,663) and take 1 to 1959. For every further pair the statement gives both lengths, list inequality, the first multiplier and equality of the full pairs at (0,−q,−p), fixing the second multiplier too."
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "Free236Machines.IsKlarnerRatio",
       "kind": "division_operator",
-      "justification": "The predicate uses field quotients. In every claimed use characteristic zero keeps 2, 3 and 4 nonzero, so the three equalities represent precisely the stated fractions. Positive-characteristic specializations are outside the claims."
+      "justification": "The alternatives are field equalities with divisors 2, 3 and 4. Characteristic zero in the results keeps them nonzero and the negative numerator in −5/4 retains its sign."
     },
     {
       "declaration": "Free236Machines.countCoprimeRow",
       "kind": "nat_truncating_sub",
-      "justification": "For H ≤ 30 the single block has length H. The next three branches use H−30 only for H>30, H−50 only for H>60, and H−75 only for H>75. Each is the exact positive length of the final block beginning at 31, 51 or 76 after a prefix of 30, 50 or 75 candidates. No truncation, gap or overlap occurs."
+      "justification": "Natural subtraction truncates at zero. The H − 30 branch has H > 30, the H − 50 branch has H > 60, and the H − 75 branch has H > 75. Each remainder therefore counts exactly the remaining positive numerators through H."
     },
     {
       "declaration": "Free236Machines.countTriplesAB",
       "kind": "nat_truncating_sub",
-      "justification": "The local goC equation casts a,b,c from ℕ to ℤ before forming 5a−c and 2a−b. Thus negative values survive both the zero and cross-product tests. Pattern matching on c+1 supplies a predecessor only in the successor case. The natural counters only increase."
+      "justification": "The local goC equations cast a, b and c to ℤ before computing 5a − c and 2a − b. Negative differences survive the zero tests and signed cross-products."
     },
     {
       "declaration": "Free236Machines.invBtn",
       "kind": "division_operator",
-      "justification": "The slope belongs to {2,3,6} in ℚ. It is positive and nonzero, so (y−d)/s exactly solves sx+d=y and is a contraction."
+      "justification": "The inverse button divides y minus its constant by the rational slope 2, 3 or 6. Each slope is nonzero in ℚ."
     },
     {
       "declaration": "Free236Machines.main_height100_iff",
       "kind": "division_operator",
-      "justification": "The explicit hypothesis 2a≠b ensures D≠0. The lower bound q≥1 and characteristic zero ensure the cast of q is nonzero. The cast integer numerator and natural denominator divide in K, with no rounding or coprimality premise."
+      "justification": "Both p and q are cast into K before division. The bound 1 ≤ q and characteristic zero ensure a nonzero divisor. The separate hypothesis 2a ≠ b ensures the denominator of ratio is nonzero."
     },
     {
       "declaration": "Free236Machines.prop_int_cube_counts_complete",
       "kind": "nat_truncating_sub",
-      "justification": "The first clause uses ℤ throughout the bounds and tests. The cube clause casts all natural inputs to ℤ for both differences, as the typed packet shows. Casting to K occurs on the freeness side. For example a=0,b=2,c=3 retains D=−2,T=−3. No signed difference is clipped."
+      "justification": "Both absolute values and the linear tests use ℤ subtraction. In the cube clause casts of natural coordinates force integer arithmetic throughout the differences, including when 2a < b or 5a < c."
     },
     {
       "declaration": "Free236Machines.prop_short_loci_complete",
       "kind": "division_operator",
-      "justification": "All ratio clauses have 2a≠b, and 2 is a unit in the characteristic-zero field. Thus 5/2 is exact. The universal commutation test and the minimality implication require no division."
+      "justification": "The test 5/2 uses field division with 2 nonzero by characteristic zero. The four ratio tests and the short-pair existence equivalence all assume 2a ≠ b. The minimum clause has no such guard."
     },
     {
       "declaration": "Free236Machines.prop_witnesses_complete",
       "kind": "division_operator",
-      "justification": "The two explicit ratio computations are in ℚ with D=1 and D=2. The inverse inputs and outputs use rational denominators 3 and 5 or integers, and all inverse slopes are nonzero. The constant −3/2 is rational. The forward equalities use integer arithmetic without division."
+      "justification": "The ratios and inverse values have type ℚ. Both worked triples have nonzero 2a − b, and all displayed rational denominators and inverse slopes are nonzero. The integer forward evaluations do not use a quotient."
     },
     {
       "declaration": "Free236Machines.ratio",
       "kind": "division_operator",
-      "justification": "Lean field division gives zero at D=2a−b=0, exactly the ledger convention even for 0/0. When D≠0 the quotient is ordinary field division. The two degenerate census classes are distinguished by D and T directly, never by comparing this zero with a finite ratio."
+      "justification": "The definition divides in the field and returns zero when 2a = b, even at 0/0. Conjugation scales both differences by the same nonzero u and preserves that locus. Finite-ratio tests assume nondegeneracy or use explicit triples with nonzero denominator."
     },
     {
       "declaration": "Free236Machines.thm_conjugacy_complete",
       "kind": "division_operator",
-      "justification": "The transformation multiplies T=5a−c and D=2a−b by u≠0. For D=0 both quotients are zero, otherwise u cancels. The comparison and normal forms assume nondegeneracy. The p/q clause also assumes q≠0, preserved by casting into a characteristic-zero field."
+      "justification": "The ratio comparison divides the casts of p and q in K. Here q ≠ 0 in ℕ and characteristic zero preserves this after casting. Negation of q for the integer machine follows conversion to ℤ."
     },
     {
       "declaration": "Free236Machines.thm_conjugacy_complete",
       "kind": "nat_truncating_sub",
-      "justification": "The differences c−5a, 2a−b and b−2a are in K. The only natural parameter q is cast into ℤ before negation in the negative normal form. Neither sign uses natural subtraction."
+      "justification": "The coordinates a, b and c have type K. In particular c − 5a, 2a − b and b − 2a use field subtraction. The indicated case hypotheses ensure nonzero scales."
     },
     {
       "declaration": "Free236Machines.thm_irrational_complete",
       "kind": "division_operator",
-      "justification": "The collision conclusion includes B₁≠B₂ in ℤ as a conjunct. Its image remains unequal in K by characteristic zero. The typed quotient subtracts after casting each coordinate through ℤ to K, giving (A₂−A₁)/(B₁−B₂) with nonzero denominator. Both ratio implications require 2a≠b."
+      "justification": "The typed quotient casts each invariant coordinate from ℕ through ℤ into K before subtraction. This equals casting signed integer differences. The proved inequality of B values and injectivity of the integer cast make the divisor nonzero, and 2a ≠ b guards the ratio."
     },
     {
       "declaration": "Free236Machines.thm_klarner_complete",
       "kind": "division_operator",
-      "justification": "The general clause requires D≠0. The six integer examples have D values −2, 2, −3, 3, 4, −4 in K. In the stated order the rational examples have D values 3/2, 2, −4/3, −2, 4/3, −3/2. All are nonzero. Fractional constants and inverse slopes have nonzero denominators or divisors in their characteristic-zero carriers."
+      "justification": "The integer triples use division in K and the stick examples use ℚ. All fixed divisors are nonzero there. For the integer triples the differences 2a − b in statement order are −2, 2, −3, 3, 4, −4. For the six rational ratio identities they are 3/2, 2, −4/3, −2, 4/3, −3/2."
     }
   ],
-  "domain_model_checks": [
-    {
-      "decl": "Free236Machines.Btn",
-      "discipline": "pure-math",
-      "canonical_reference": "Ledger alphabet {b2,b3,b6}",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Three distinct nullary constructors. Lists retain order and repetitions."
-    },
-    {
-      "decl": "Free236Machines.stepAB",
-      "discipline": "pure-math",
-      "canonical_reference": "Normal-form coefficients of Nx−Aq−Bp",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Each button scales all coordinates by its slope. Only b3 adds one to A and only b6 adds one to B, accounting for −q and −p."
-    },
-    {
-      "decl": "Free236Machines.evalABAux",
-      "discipline": "pure-math",
-      "canonical_reference": "Iterated normal-form update",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The empty tail returns the accumulator. The head updates it before the tail, preserving the press order."
-    },
-    {
-      "decl": "Free236Machines.evalAB",
-      "discipline": "pure-math",
-      "canonical_reference": "C03 invariant and C04 multiplier",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Seed (1,0,0) is the identity. Induction with stepAB gives the ledger formula over any commutative ring after casting. The first component is the natural slope product."
-    },
-    {
-      "decl": "Free236Machines.Btn.slopeNat",
-      "discipline": "pure-math",
-      "canonical_reference": "Natural multipliers 2, 3, 6 in the button convention",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Source lines 88–91 map b2, b3, b6 to 2, 3, 6 respectively. This unused helper has no packet or back-translation entry and no dedicated Sanity test."
-    },
-    {
-      "decl": "Free236Machines.Btn.slope",
-      "discipline": "pure-math",
-      "canonical_reference": "Button multipliers in the coefficient ring",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Cases give 2, 3, 6 in order. The ring definition specializes to ℤ and every claimed field."
-    },
-    {
-      "decl": "Free236Machines.Btn.add",
-      "discipline": "pure-math",
-      "canonical_reference": "Button offsets in the ledger",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The three cases select a, b, c respectively without arithmetic or extra hypotheses."
-    },
-    {
-      "decl": "Free236Machines.press",
-      "discipline": "pure-math",
-      "canonical_reference": "Postcomposition by x ↦ sx+d",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Acting on Nx+T gives sN x + (sT+d). Both projections agree."
-    },
-    {
-      "decl": "Free236Machines.evalWord",
-      "discipline": "pure-math",
-      "canonical_reference": "Left-to-right word coefficients (M,T)",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The left fold starts at (1,0), including the identity for the empty list. No length bound."
-    },
-    {
-      "decl": "Free236Machines.applyBtn",
-      "discipline": "pure-math",
-      "canonical_reference": "Single affine action on a point",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The same slope and offset selectors give sx+d."
-    },
-    {
-      "decl": "Free236Machines.applyWord",
-      "discipline": "pure-math",
-      "canonical_reference": "Action in press order",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "A left fold starting at x applies each next button to the current point. Induction gives Mx+T."
-    },
-    {
-      "decl": "Free236Machines.IsFree",
-      "discipline": "pure-math",
-      "canonical_reference": "Freeness on the three specified generators",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Injectivity compares coefficient pairs for all lists. Values at 0 and 1 recover T and M. Nonempty products have natural multiplier at least 2, distinct from 1 in the claimed domains, so including the empty list adds no collision."
-    },
-    {
-      "decl": "Free236Machines.ratio",
-      "discipline": "pure-math",
-      "canonical_reference": "Ledger invariant (5a−c)/(2a−b) with total division",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Uses field subtraction and division. The stated convention gives zero on the whole degenerate locus. Census infinity is a separate case label."
-    },
-    {
-      "decl": "Free236Machines.IsKlarnerRatio",
-      "discipline": "pure-math",
-      "canonical_reference": "Klarner set in C02 and C05",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Exactly the three equalities r=3/2, r=10/3, r=−5/4. Characteristic zero enters at use sites."
-    },
-    {
-      "decl": "Free236Machines.gcdFuel",
-      "discipline": "pure-math",
-      "canonical_reference": "Fuelled Euclidean gcd in the counting convention",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "At zero fuel it returns the current first argument. With positive second argument each division decreases that argument strictly, preserving gcd. For q ≤ H the H+1 fuel used by the census suffices."
-    },
-    {
-      "decl": "Free236Machines.invBtn",
-      "discipline": "pure-math",
-      "canonical_reference": "Rational inverse of a button in C02 and C07",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Subtracting its offset and dividing by the positive slope uniquely undoes each press on ℚ."
-    },
-    {
-      "decl": "Free236Machines.invWord",
-      "discipline": "pure-math",
-      "canonical_reference": "Inverse of a rational composite",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The empty list fixes y. The recursive call undoes the tail before undoing the head."
-    },
-    {
-      "decl": "Free236Machines.countCoprimeRange",
-      "discipline": "pure-math",
-      "canonical_reference": "Accumulator for consecutive coprime candidates",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Tests lo then advances once, adding the count for [lo,lo+cnt) to acc. Correct gcd tests require sufficient fuel, provided by the row caller for every census candidate."
-    },
-    {
-      "decl": "Free236Machines.countCoprimeRow",
-      "discipline": "pure-math",
-      "canonical_reference": "Signed reduced numerators for one positive denominator",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Contiguous blocks cover 1 through H once. Doubling counts both signs. Only q=1 admits p=0. Even for q>H, after one division the second argument is at most the initial candidate ≤ H."
-    },
-    {
-      "decl": "Free236Machines.countReducedBlock",
-      "discipline": "pure-math",
-      "canonical_reference": "Sum over a consecutive block of denominator rows",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Zero length returns zero. Each successor takes qLo once and starts the remaining rows at qLo+1."
-    },
-    {
-      "decl": "Free236Machines.countReducedFinite",
-      "discipline": "pure-math",
-      "canonical_reference": "Distinct finite reduced ratios of height at most H in C06",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "H rows starting at 1 exclude zero and negative denominators. Reduced representatives with positive denominator are unique. H=0 gives the empty sum."
-    },
-    {
-      "decl": "Free236Machines.addQuad",
-      "discipline": "pure-math",
-      "canonical_reference": "Coordinatewise sum of four census counts",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Each projection adds only the matching coordinate, retaining the class order."
-    },
-    {
-      "decl": "Free236Machines.countTriplesAB",
-      "discipline": "pure-math",
-      "canonical_reference": "C06 line of the cube for fixed a,b",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Starting goC at 13 with four zeros counts c=12 down to 0. The enclosing loops supply the other two bounds."
-    },
-    {
-      "decl": "Free236Machines.countTriplesAB.goC",
-      "discipline": "pure-math",
-      "canonical_reference": "C06 classification for one c at fixed a,b",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "At c+1 the tested index is c. With D=2a−b and T=5a−c in ℤ, D=0 splits by T=0. Otherwise the three cross-products select the free class in the cube. Exactly one counter increases."
-    },
-    {
-      "decl": "Free236Machines.countTriplesA",
-      "discipline": "pure-math",
-      "canonical_reference": "C06 slice at fixed a",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "goB at 13 sums all 13 lines with b from 0 to 12, each covering all 13 c values."
-    },
-    {
-      "decl": "Free236Machines.countTriplesA.goB",
-      "discipline": "pure-math",
-      "canonical_reference": "Accumulation over b below a natural limit",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The zero case is the zero vector. The successor adds the line for the predecessor to the previous sum."
-    },
-    {
-      "decl": "Free236Machines.countTriplesLe12",
-      "discipline": "pure-math",
-      "canonical_reference": "C06 census of the integer cube [0,12]³",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "goA at 13 covers 13³ ordered triples. Here −12 ≤ T ≤ 60 and −12 ≤ D ≤ 24, so the bounded classification applies throughout. The four counts sum to 2197."
-    },
-    {
-      "decl": "Free236Machines.countTriplesLe12.goA",
-      "discipline": "pure-math",
-      "canonical_reference": "Accumulation over a below a natural limit",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Zero contributes no slices. Each successor adds precisely the new slice with index one less than that limit."
-    },
-    {
-      "decl": "Free236Machines.word108A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 2, r=-3/2, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 362623 has length 6. At (1, 0, 8) it gives (M,T)=(1296, 663). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.word108B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 2, r=-3/2, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 23332322 has length 8. At (1, 0, 8) it gives (M,T)=(1296, 663). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM29_23A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-29/23, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 233333322222222 has length 15. At (0, -23, 29) it gives (M,T)=(373248, -2143232). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM29_23B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-29/23, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 36662222263 has length 11. At (0, -23, 29) it gives (M,T)=(373248, -2143232). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM99_79A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-99/79, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 233333332232332222 has length 18. At (0, -79, 99) it gives (M,T)=(15116544, -298443040). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM99_79B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-99/79, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 366662332663 has length 12. At (0, -79, 99) it gives (M,T)=(15116544, -298443040). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM86_69A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-86/69, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 26666222333336 has length 14. At (0, -69, 86) it gives (M,T)=(30233088, 259753928). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM86_69B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-86/69, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 633333322266622 has length 15. At (0, -69, 86) it gives (M,T)=(30233088, 259753928). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.word1353_904A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=1353/904, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 23333332222222323222222 has length 23. At (0, -904, -1353) it gives (M,T)=(214990848, -48521686528). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.word1353_904B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=1353/904, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 62222222263326223323 has length 20. At (0, -904, -1353) it gives (M,T)=(214990848, -48521686528). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.word320_213A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=320/213, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 322222222222362362336 has length 21. At (0, -213, -320) it gives (M,T)=(429981696, -30535091456). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.word320_213B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=320/213, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 633333222622222222622 has length 21. At (0, -213, -320) it gives (M,T)=(429981696, -30535091456). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.word543_163A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=543/163, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 366663622323222322 has length 18. At (0, -163, -543) it gives (M,T)=(483729408, -43790747500). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.word543_163B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=543/163, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 6222222222336336363 has length 19. At (0, -163, -543) it gives (M,T)=(483729408, -43790747500). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM201_161A",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-201/161, word A",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 2666626363236322 has length 16. At (0, -161, 201) it gives (M,T)=(725594112, 14576806336). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    },
-    {
-      "decl": "Free236Machines.wordM201_161B",
-      "discipline": "pure-math",
-      "canonical_reference": "C07 part 3, r=-201/161, word B",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "In press order 633333332222222262233 has length 21. At (0, -161, 201) it gives (M,T)=(725594112, 14576806336). The list agrees letter for letter across source, packet and rendering, and differs from its partner."
-    }
-  ]
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [],
+  "open_problems": []
 }

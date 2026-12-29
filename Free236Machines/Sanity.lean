@@ -64,8 +64,9 @@ theorem irrational_premise_witness :
   rw [h]
   exact irrational_sqrt_two
 
-/-- The collision clauses of Theorem 3 and Proposition 4 have an instance at
-`(1, 1, 1)`: `2.6 = 3.2.2`. -/
+/-- Theorem 3 has a collision instance at `(1, 1, 1)` with `2.6 = 3.2.2`.
+Only the collision premises are witnessed here. The minimality required by Proposition 4(2)
+follows separately from `example_1_1_1_minimal_mult12` over `ℤ` and injectivity of `ℤ → ℚ`. -/
 theorem collision_premise_witness :
     ∃ (a b c : ℚ) (w1 w2 : List Btn),
       2 * a ≠ b ∧ w1 ≠ w2 ∧ evalWord a b c w1 = evalWord a b c w2 := by
@@ -73,8 +74,8 @@ theorem collision_premise_witness :
   exact ⟨1, 1, 1, [.b2, .b6], [.b3, .b2, .b2], by norm_num, by decide,
     h1.trans h2.symm⟩
 
-/-- Theorem 5 is not trivially true: a non-Klarner height-100 ratio gives a
-non-free triple, a Klarner ratio a free one. -/
+/-- Theorem 5 is not trivially true: a non-Klarner ratio of height 4 within the height-100 range
+gives a non-free triple, a Klarner ratio a free one. -/
 theorem height100_both_sides :
     ¬ IsFree (1 : ℚ) 1 1 ∧ IsFree (0 : ℚ) 2 3 :=
   ⟨example_1_1_1_not_isFree, isFree_klarner_0_2_3_rat⟩
@@ -152,11 +153,13 @@ theorem countCoprimeRange_negate : countCoprimeRange 7 6 1 6 0 ≠ 3 := by decid
 theorem countCoprimeRow_affirm : countCoprimeRow 3 2 = 4 := by decide
 theorem countCoprimeRow_negate : countCoprimeRow 3 2 ≠ 7 := by decide
 
-/-- One row per branch (`H ≤ 30`, `≤ 60`, `≤ 75`, `> 75`); `61` and `74` exercise the `≤ 75` branch. -/
+/-- At least one row per branch (`H ≤ 30`, `≤ 60`, `≤ 75`, `> 75`).
+`61` and `74` exercise the `≤ 75` branch. -/
 theorem countCoprimeRow_branches_affirm :
     countCoprimeRow 25 4 = 26 ∧ countCoprimeRow 45 3 = 60 ∧ countCoprimeRow 61 1 = 123 ∧
       countCoprimeRow 74 2 = 74 ∧ countCoprimeRow 80 1 = 161 := by decide
-/-- `p ∈ [-61, 61]` with `q = 1` is `123` integers, not `151` (which would double-count `[62, 75]`). -/
+/-- `p ∈ [-61, 61]` with `q = 1` is `123` integers, not `151`
+(which would wrongly include both signs of every integer in `[62, 75]`). -/
 theorem countCoprimeRow_61_negate : countCoprimeRow 61 1 ≠ 151 := by decide
 
 theorem countReducedBlock_affirm : countReducedBlock 1 1 1 = 3 := by decide

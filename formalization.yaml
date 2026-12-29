@@ -76,10 +76,16 @@ sources:
     id: "https://doi.org/10.1090/proc/15832"
     type: "paper"
     location: "Proceedings of the American Mathematical Society 150 (2022), no. 6, 2301-2307 (arXiv:2105.09387)"
-    relationship: "background"
+    relationship: "adapts"
     note: >-
       Ping-pong derivation of Klarner-type sufficiency for affine semigroups on
-      the real line, and relations above the balance sum 1/m_i = 1.
+      the real line (Theorem 1), and relations above the balance sum 1/m_i = 1.
+      Part 1 of Theorem 2 (thm_klarner_complete) adapts its method, ping-pong
+      for the inverse maps on an open interval, through
+      isFree_of_open_ping_pong. Part 1 of Proposition 7
+      (prop_witnesses_complete) proves the relation of its Example 4 at
+      (1, 1, 1), 2.6 = 3.2.2, and adds that no two distinct words collide at a
+      multiplier below 12.
     author_endorsement: "not-contacted"
   - title: "Unique expansions in number systems via refinement equations"
     authors:
@@ -91,7 +97,7 @@ sources:
     location: "Sbornik: Mathematics 216 (2025), 1614-1627 (arXiv:2502.13066)"
     relationship: "background"
     note: >-
-      Complete freeness algorithm for equal slopes nx + a_i (n >= 2) and
+      Complete freeness algorithm for n maps nx + a_i with integer digits and n >= 2, and
       prime-n residue criterion under irreducibility; states that freeness of
       integer affine maps remains open in general.
     author_endorsement: "not-contacted"
@@ -200,9 +206,9 @@ sources:
     id: "https://arxiv.org/abs/2612.06467"
     type: "paper"
     location: "Preprint (2026), arXiv:2612.06467"
-    relationship: "background"
+    relationship: "independently-proves"
     author_endorsement: "not-contacted"
-    note: "Ping-pong freeness criteria for homotheties with affinely independent centers (applies over Q to irrational-ratio real triples such as (0, 1, sqrt(2)), but not to three maps on a fixed one-dimensional vector space, including all rational triples over Q)."
+    note: "Ping-pong freeness criteria for homotheties with affinely independent centers (applies over Q to irrational-ratio real triples such as (0, 1, sqrt(2)), but not to three maps on a fixed one-dimensional vector space, including all rational triples over Q). Part 3 of Theorem 3 (thm_irrational_complete), freeness of real triples with 2a != b and irrational ratio, is the case of its Theorem 1.1(1) with the reals as a vector space over Q and ratios 2, 3, 6; the Lean proof is another argument, that a collision with 2a != b forces a rational ratio (collision_fixes_unique_ratio)."
 
 related_formalizations: []
 
@@ -214,12 +220,13 @@ status:
     the degenerate locus and the complete affine-conjugacy invariant r.
     Theorem 2 gives Klarner sufficiency, his six triples and the six interval
     tilings. Theorem 3 gives injectivity of the word invariant, the unique
-    collision ratio and freeness at irrational r over the reals. Proposition 4
+    collision ratio for 2a != b and freeness at irrational r over the reals. Proposition 4
     gives the short-word collision loci and distinct ends of minimal-multiplier
-    collisions. Theorem 5 classifies every ratio of height at most 100.
+    collisions. Theorem 5 classifies every finite rational ratio of height at most 100.
+    Theorem 1 covers infinity.
     Proposition 6 decides bounded integer triples and gives the exact ratio and
-    cube counts. Proposition 7 checks the worked examples and nine explicit
-    collision witnesses. Conjecture 8 (the rational converse) is open and is
+    cube counts. Proposition 7 checks nine explicit collisions, two in the
+    worked examples and seven further witnesses. Conjecture 8 (the rational converse) is open and is
     not claimed.
   sorry_count: 0
   sorry_in_definitions: 0
@@ -256,16 +263,20 @@ automation:
 
 fidelity:
   divergences: >-
-    Each compared theorem bundles all parts of one numbered result as a single
-    conjunction. Freeness IsFree a b c is injectivity of the word evaluation
+    Each compared theorem represents one numbered result. Six have conjunctive
+    conclusions and Theorem 5 has a single equivalence. Freeness IsFree a b c is injectivity of the word evaluation
     List Btn -> K x K, with words pressed left to right. The ratio
     r = (5a - c)/(2a - b) uses field division, which Lean totalizes to 0 when
     2a = b: the conjugacy-invariance clause of Theorem 1 also holds on the
     degenerate locus 2a = b via that totalized value 0 (shared by both distinct
     degenerate normal forms (0, 0, 0) and (0, 0, 1)), whereas classification by
     equal ratios requires both triples to be nondegenerate (2a != b).
-    Theorem 3 part 3 is stated over the reals; the other field statements
-    quantify over every field of characteristic zero. Theorem 5 takes
+    Theorem 3 part 3 is stated over the reals. In Theorem 2 the interval
+    tilings of [0, 1], the ratios of their six triples and the cut of [-1, 0]
+    are stated over the rationals, as are the ratios and inverse maps of
+    Proposition 7, whose forward maps are over the integers. Freeness of
+    the integer normal forms in Theorem 1 is stated over the integers. The other
+    field statements quantify over every field of characteristic zero. Theorem 5 takes
     r = p/q with p an integer and q a natural number, 1 <= q <= 100 and
     |p| <= 100, without a coprimality assumption. The counts of Proposition 6
     are evaluations of explicit counting functions, and the collision words
@@ -289,7 +300,7 @@ review:
 alignment:
   namespace: "Free236Machines"
   statements:
-    - source: "Theorem 1 (degenerate locus and complete affine-conjugacy invariant): 2a = b forces 2.3 = 3.2 with normal forms (0, 0, 0) and (0, 0, 1); conjugation preserves r and freeness; equal ratio iff conjugate; normal forms (0, -1, -r), (0, 1, r) and the integer reduction to (0, -q, -p)"
+    - source: "Theorem 1 (degenerate locus and complete affine-conjugacy invariant): 2a = b forces 2.3 = 3.2 with normal forms (0, 0, 0) and (0, 0, 1); conjugation preserves r and freeness; for two nondegenerate triples, equal ratio iff conjugate; normal forms (0, -1, -r), (0, 1, r) and the integer reduction to (0, -q, -p)"
       lean: "Free236Machines.thm_conjugacy_complete"
       module: "Challenge"
       status: proved

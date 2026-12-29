@@ -1,37 +1,893 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
+      "path": "Challenge.lean",
+      "source_sha256": "fa7772124cffa0ff09e58b4aa0e1c6a5134bd7a32a518cb29216e748e16600b7",
+      "source_lines": 496,
+      "reader_sha256": "fa7772124cffa0ff09e58b4aa0e1c6a5134bd7a32a518cb29216e748e16600b7",
+      "reader_lines": 496,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "918c3125e4e4a55e02c252fb7e1092241a0fa034f5940a691ca99b9722e0024b",
+      "dossier_code_sha256": "186c9e92988488a281d054bf2e97c27e126f2884071ca0690ade88a5402ed2d2",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Free236Machines/CensusHeight100.lean",
+      "source_sha256": "f7eb7d52ba460632ab215cdf577d6c56339e03103b2a40b58bfad026857c5345",
+      "source_lines": 565,
+      "reader_sha256": "f7eb7d52ba460632ab215cdf577d6c56339e03103b2a40b58bfad026857c5345",
+      "reader_lines": 565,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "838ec75cb857220380080b9b5518765b3ee988501c74ff8964ea7cbd4565795c",
+      "dossier_code_sha256": "81903415459c8c04567f9a2d94fbef23f798fd17ff29d6508d2cf2b19039bc9d",
+      "dossier_doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          390,
+          false,
+          "decl_doc"
+        ],
+        [
+          429,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ],
+        [
+          447,
+          false,
+          "decl_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Free236Machines/CertChecker.lean",
+      "source_sha256": "ae1f99e03e04deca363a4f801b41da9d8741e672e3e40212a0b68c3fc07bb41a",
+      "source_lines": 342,
+      "reader_sha256": "ae1f99e03e04deca363a4f801b41da9d8741e672e3e40212a0b68c3fc07bb41a",
+      "reader_lines": 342,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "4d4d9c64054b65ca8c8fd88552b2acc4fcef2b4ed4f82fb774690d83fc53db21",
+      "dossier_code_sha256": "4104e3ed6956542e4c52eb28e07c38323cb1a45048f9c4360e725d8258e5f8f6",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Free236Machines/Conjugacy.lean",
+      "source_sha256": "41d8ad88783d952d947362758254acc90773199b0f8ea81c9f932ad1fa9c9ed8",
+      "source_lines": 265,
+      "reader_sha256": "41d8ad88783d952d947362758254acc90773199b0f8ea81c9f932ad1fa9c9ed8",
+      "reader_lines": 265,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ecae9b9c889b9a0f3168646e1c1a9d27f777609d7f5f891b9ae0c4a053aa7800",
+      "dossier_code_sha256": "c6fb00c1157145df1d774e05d0e9f74c2b430ee21d3ead9dbece9243fb2780f1",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Free236Machines/Draft2.lean",
+      "source_sha256": "cff760376274a19773ddc27a619d297c254d2de9648d2802c3002ae059034093",
+      "source_lines": 700,
+      "reader_sha256": "cff760376274a19773ddc27a619d297c254d2de9648d2802c3002ae059034093",
+      "reader_lines": 700,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "88b3d2d582320dadcef45a17f50f239586bc04e9e76a75eb7980e94ae1104e28",
+      "dossier_code_sha256": "293a85227e025f4003867d54c39be8e0e5630344d44e63e3868c6fca75d22d2f",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          314,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          422,
+          false,
+          "decl_doc"
+        ],
+        [
+          444,
+          false,
+          "decl_doc"
+        ],
+        [
+          463,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Free236Machines/Klarner.lean",
+      "source_sha256": "a87c1d5a2ad291deed0d1150e713c7300fbce39cb95da868f29edda6cac3c162",
+      "source_lines": 341,
+      "reader_sha256": "a87c1d5a2ad291deed0d1150e713c7300fbce39cb95da868f29edda6cac3c162",
+      "reader_lines": 341,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "39beff28a4b3d33c7455a128805f70003f64626fdbe2df15b1a749182a2b86e6",
+      "dossier_code_sha256": "8f35f2a233f667b64f2a58ef2cf5fe826f90c5342a80b3d6abec44c105f56593",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Free236Machines/Main.lean",
+      "source_sha256": "e176fe290d94bf2001d95593b7701ffcbb867367eb912c4607163629eff87822",
+      "source_lines": 82,
+      "reader_sha256": "e176fe290d94bf2001d95593b7701ffcbb867367eb912c4607163629eff87822",
+      "reader_lines": 82,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "12e045d9de3f9b42c3a4b1b1881f57e8f06e1f2728bec2fd93bb607fab321a87",
+      "dossier_code_sha256": "e8605a94da3197d36649d4dfbe9abcbeb1beb4629c3df18d1a87aeca6fad918e",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Free236Machines/Sanity.lean",
+      "source_sha256": "5be265dbfa74d69f480bda261997a149824fff73079ff004b8d0bd7a29a13d6d",
+      "source_lines": 240,
+      "reader_sha256": "5be265dbfa74d69f480bda261997a149824fff73079ff004b8d0bd7a29a13d6d",
+      "reader_lines": 240,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ac0763afac79497beeb3694e0222159f3230e3a6a662560c4100342717c3318e",
+      "dossier_code_sha256": "ba0db53b7f513c930e1b4e5967feb8145c31cba253822bd49d54ec94a001ba3a",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "mod_doc"
+        ],
+        [
+          72,
+          false,
+          "mod_doc"
+        ],
+        [
+          88,
+          false,
+          "mod_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "mod_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "Free236Machines/fidelity.json",
-      "source_sha256": "e5ed11ebec24fa3656bb7d98969972c7170218cc31191f2e12989a8dff1596a3",
-      "source_lines": 585,
-      "reader_sha256": "3e6e5f12bc243d56617867f0ab239cea59311d6168185c5947022d468c061e3a",
-      "reader_lines": 556,
+      "source_sha256": "9d2626267b2f75a64212383cfbb9431aae2d4104a31074e7e032566fa64c0ee1",
+      "source_lines": 193,
+      "reader_sha256": "76bdd94d83c4956def767ed19ecabe7c7499098865b6a8237b858f49030561f6",
+      "reader_lines": 175,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "Free236Machines/receipt.json",
-      "source_sha256": "1e27297940549150413b83d5433c4d5083d86c6bd944d9a037044413f9feccae",
-      "source_lines": 3323,
-      "reader_sha256": "6e3734da405d6c83f1e21a6e772a829659a5939478823c303bd89e410a827d2f",
+      "source_sha256": "962203b46dc7eb526c72621b3afba177827dbb555a19a7719cebbb35444fe39e",
+      "source_lines": 3387,
+      "reader_sha256": "bb183a50de7b981a1801de5ed8961851e19f20572485b60ec7994fff2559da7c",
       "reader_lines": 2908,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "ef5757f937aa3e6926f9d897a90e04ffb44df36d577bdd44a0636226647d9130",
-      "source_lines": 46,
-      "reader_sha256": "4949b520bbeb30941206e4ee640501bb8c56f3f989ead5667d42f5919e976b44",
-      "reader_lines": 48,
+      "source_sha256": "a027395f0f04fd923d9215c9cbe4f902477d0e10859fc880d22d8d2c84358b10",
+      "source_lines": 47,
+      "reader_sha256": "50f6b3b1d5af018c8e9361b864634ebf366886404a27411ea174c8f0b584cb20",
+      "reader_lines": 49,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "cd93980fc03a3b3d3dda41beea74090d45acb5f4be25eccf583ddb343b2b34ed",
-      "source_lines": 327,
-      "reader_sha256": "0aeb52de6a777cce165f891552c656b4b231d5d298cf1b6ad91b213080f6832f",
-      "reader_lines": 327,
+      "source_sha256": "4f4ce99fd36ffee235b7d153811897347388db40306bf8b5a6ebd75719a55ab4",
+      "source_lines": 338,
+      "reader_sha256": "bfb9435e6e47d8c785294765a78ab0df9b65449e76992bb095c90a13b7ee85e1",
+      "reader_lines": 338,
       "summary": "standalone reader metadata export"
     }
   ]

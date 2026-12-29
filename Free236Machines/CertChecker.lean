@@ -47,8 +47,8 @@ def evalAB (w : List Btn) : Nat × Nat × Nat :=
   evalABAux (1, 0, 0) w
 
 /-- Decode a base-4 packed natural number (LSB-first digits `1 = b2`, `2 = b3`, `3 = b6`,
-terminated by `0`) within `fuel` steps. Returns `none` on an invalid digit `0` before
-termination or fuel exhaustion. -/
+terminated by `0`) within `fuel` steps. Returns `none` on a zero digit in a nonzero residual code
+or if the residual code is still nonzero after the last step. -/
 def decodeCodeAux : Nat → Nat → Option (List Btn)
   | 0, code => if code == 0 then some [] else none
   | fuel + 1, code =>
@@ -61,7 +61,7 @@ def decodeCodeAux : Nat → Nat → Option (List Btn)
       | _ => none
 
 /-- Fast pure-`Nat` evaluation of a base-4 packed word code starting from accumulator `(N, A, B)`.
-Returns `(0, 0, 0)` on invalid digit or fuel exhaustion. -/
+Returns `(0, 0, 0)` on an invalid digit or if fuel runs out with a nonzero residual code. -/
 def evalABCode : Nat → Nat → Nat → Nat → Nat → Nat × Nat × Nat
   | 0, code, N, A, B => if code == 0 then (N, A, B) else (0, 0, 0)
   | fuel + 1, code, N, A, B =>

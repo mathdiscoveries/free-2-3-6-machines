@@ -22,8 +22,9 @@ Proves unconditionally in pure-kernel Lean 4:
 2. Klarner's 1982 Theorem ("if" half) over EVERY characteristic-zero field `K`:
    if `2a ≠ b` and `r ∈ {3/2, 10/3, -5/4}`, then `(a, b, c)` is free.
 3. Explicit freeness and exact ratios for all six of Klarner's triples
-   `(0,2,3)`, `(1,0,2)`, `(0,3,10)`, `(2,1,0)`, `(2,0,15)`, `(1,6,0)`
-   and exact stick-tiling geometry on `[0, 1]` and `[-1, 0]`.
+   `(0,2,3)`, `(1,0,2)`, `(0,3,10)`, `(2,1,0)`, `(2,0,15)`, `(1,6,0)`,
+   exact ratios of the six `[0, 1]` stick-tiling triples (`six_stick_orders_ratios`)
+   and exact endpoints of the cut of `[-1, 0]` at `(0, 2, 3)` (`stick_cut_0_2_3`).
 4. Injectivity of the universal word invariant `evalAB : List Btn → ℕ × ℕ × ℕ`
    (no two distinct words collide at two distinct ratios).
 5. Irrationality theorem (`irrational_ratio_isFree`): over `ℝ`, every non-degenerate
@@ -137,7 +138,8 @@ theorem isFree_of_open_ping_pong (a b c lo hi : ℚ) (hlo : lo < hi)
   exact aux
 
 /-- Klarner's canonical triple `(0, 2, 3)` (`r = 3/2`) is free over `ℚ`
-via stick tiling of `(-1, 0)` into `(-1, -2/3)`, `(-2/3, -1/2)`, `(-1/2, 0)`. -/
+via ping-pong on `(-1, 0)` with disjoint open images
+`(-1, -2/3)`, `(-2/3, -1/2)`, `(-1/2, 0)`. -/
 theorem isFree_klarner_0_2_3_rat : IsFree (0 : ℚ) 2 3 := by
   refine isFree_of_open_ping_pong 0 2 3 (-1) 0 (by norm_num) ?_ ?_
   · intro btn y h1 h2
@@ -155,7 +157,8 @@ theorem isFree_klarner_0_2_3_rat : IsFree (0 : ℚ) 2 3 := by
     · exact absurd rfl hne
 
 /-- Klarner's canonical triple `(0, 3, 10)` (`r = 10/3`) is free over `ℚ`
-via stick tiling of `(-2, 0)` into `(-2, -5/3)`, `(-5/3, -1)`, `(-1, 0)`. -/
+via ping-pong on `(-2, 0)` with disjoint open images
+`(-2, -5/3)`, `(-5/3, -1)`, `(-1, 0)`. -/
 theorem isFree_klarner_0_3_10_rat : IsFree (0 : ℚ) 3 10 := by
   refine isFree_of_open_ping_pong 0 3 10 (-2) 0 (by norm_num) ?_ ?_
   · intro btn y h1 h2
@@ -173,7 +176,8 @@ theorem isFree_klarner_0_3_10_rat : IsFree (0 : ℚ) 3 10 := by
     · exact absurd rfl hne
 
 /-- Klarner's canonical triple `(2, 0, 15)` (`r = -5/4`) is free over `ℚ`
-via stick tiling of `(-3, 0)` into `(-3, -5/2)`, `(-5/2, -1)`, `(-1, 0)`. -/
+via ping-pong on `(-3, 0)` with disjoint open images
+`(-3, -5/2)`, `(-5/2, -1)`, `(-1, 0)`. -/
 theorem isFree_klarner_2_0_15_rat : IsFree (2 : ℚ) 0 15 := by
   refine isFree_of_open_ping_pong 2 0 15 (-3) 0 (by norm_num) ?_ ?_
   · intro btn y h1 h2
@@ -267,7 +271,7 @@ theorem stick_cut_0_2_3 :
 -- ============================================================================
 
 /-- **No two distinct words have the same `(N, A, B)` triple:**
-if `evalAB w1 = evalAB w2`, then `w1` and `w2` would collide at every parameter triple,
+if `evalAB w1 = evalAB w2`, then `w1` and `w2` would give equal maps at every parameter triple,
 in particular at Klarner's free triple `(0, 2, 3)`, forcing `w1 = w2`. -/
 theorem evalAB_injective : Function.Injective evalAB := by
   intro w1 w2 h

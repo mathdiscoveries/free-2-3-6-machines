@@ -413,7 +413,8 @@ theorem int_triples_le_12_iff {K : Type*} [Field K] [CharZero K]
 -- Exact verified census counts (height 30, 60, 100 and 0 ≤ a, b, c ≤ 12)
 -- ============================================================================
 
-/-- Counts integers `p ∈ [lo, lo + cnt)` with `gcd(p, q) = 1` (pure-kernel, shallow depth). -/
+/-- Adds to `acc` the count of `p ∈ [lo, lo + cnt)` with `gcdFuel fuel p q = 1`.
+This counts coprime `p` when `q < fuel`. -/
 def countCoprimeRange (fuel q lo : ℕ) : ℕ → ℕ → ℕ
   | 0, acc => acc
   | c + 1, acc =>

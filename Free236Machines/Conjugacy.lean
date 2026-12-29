@@ -23,7 +23,9 @@ applicable):
 - Completeness of the ratio invariant: two non-degenerate triples with equal `ratio`
   are affine-conjugate, hence have identical freeness; every non-degenerate triple
   is conjugate to canonical `(0, -1, -r)`.
-- Exact characterization of all five short-word (`≤ 2` letter) equal-multiplier pairs.
+- The five pairs of distinct words of length at most two with equal natural multiplier
+  have exact collision tests. The last four tests below assume a characteristic-zero field
+  and a nondegenerate triple.
 -/
 
 @[expose] public section
@@ -82,8 +84,8 @@ theorem evalWord_conj {K : Type*} [CommRing K] (u μ a b c : K) (w : List Btn) :
   · rfl
   · dsimp; ring
 
-/-- Geometric meaning of parameter conjugation: renaming the line by `φ(x) = u * x - μ`
-conjugates every word's action `applyWord`. -/
+/-- The map `φ(x) = u * x - μ` intertwines every word's action `applyWord`
+and gives a conjugacy when `u` is a unit. -/
 theorem applyWord_conj {K : Type*} [CommRing K] (u μ a b c : K) (w : List Btn) (x : K) :
     applyWord (u * a + μ) (u * b + 2 * μ) (u * c + 5 * μ) w (u * x - μ) =
       u * applyWord a b c w x - μ := by
@@ -198,7 +200,7 @@ theorem isFree_iff_normalForm_int {K : Type*} [Field K] [CharZero K]
   simpa using hcast
 
 -- ============================================================================
--- Exact characterization of the five short-word (≤ 2 letter) collisions
+-- The four remaining short-word tests over characteristic-zero fields with 2a ≠ b
 -- ============================================================================
 
 /-- `6` and `2.3` collide iff `r = 1` (for non-degenerate `2a ≠ b`). -/

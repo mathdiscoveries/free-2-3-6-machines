@@ -13,12 +13,13 @@ public import Free236Machines.CensusHeight100
 
 Summary entrypoint re-exposing the flagship unconditional pure-kernel Lean 4 results:
 1. Ratio invariance & conjugacy completeness (`main_ratio_decides_freeness`,
-   `main_degenerate_not_free`).
+   `exists_conj_of_ratio_eq`, `not_isFree_of_two_mul_eq`).
 2. Klarner's 1982 Sufficiency Theorem ("if" half) over every characteristic-zero field `K`
-   and all six Klarner triples (`main_klarner_sufficiency`, `main_klarner_six_free`).
+   and all six Klarner triples (`main_klarner_sufficiency`, `klarner_six_all_free`).
 3. Irrational ratio freeness over `ℝ` (`main_irrational_ratio_free`).
 4. Complete height-100 rational collision census and `iff` classification for every
-   rational ratio of height `≤ 100` (`12,172` finite collisions + `∞`, `main_height100_iff`)
+   rational ratio of height `≤ 100` (`12,172` finite colliding ratios covered by
+   `main_height100_iff`, plus `∞` by `not_isFree_of_two_mul_eq`)
    and every integer triple with `0 ≤ a, b, c ≤ 12` (`main_int_triples_le_12_iff`).
 5. Clean formal statement of the open converse conjecture (`Free236ConverseConjecture`).
 -/
@@ -27,10 +28,11 @@ Summary entrypoint re-exposing the flagship unconditional pure-kernel Lean 4 res
 
 namespace Free236Machines
 
-/-- **Main Theorem 1 (Degenerate case & Ratio Invariance):**
-- Whenever `2a = b`, `2.3 = 3.2` collides, so `(a, b, c)` is never free.
-- Whenever `2a ≠ b` and `2a' ≠ b'` have the same ratio `(5a - c)/(2a - b)`, they are
-  affine-conjugate and have identical freeness. -/
+/-- **Main Theorem 1 (Ratio Decides Freeness):**
+Over any field `K`, if `2a ≠ b`, `2a' ≠ b'` and the triples `(a, b, c)` and `(a', b', c')` have
+the same ratio `(5a - c)/(2a - b)`, then one is free if and only if the other is. The degenerate
+case `2a = b` is `not_isFree_of_two_mul_eq`, and `exists_conj_of_ratio_eq` gives the affine
+conjugacy of two such triples. -/
 theorem main_ratio_decides_freeness {K : Type*} [Field K]
     (a b c a' b' c' : K)
     (hnd : 2 * a ≠ b) (hnd' : 2 * a' ≠ b')
