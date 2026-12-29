@@ -58,11 +58,6 @@
       "identifier": "https://doi.org/10.1142/S0218196791000146",
       "relation": "references",
       "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://doi.org/10.4169/amer.math.monthly.123.08.753",
-      "relation": "references",
-      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed AI-assisted Lean 4 formalization. No human mathematician has yet refereed the proof."
