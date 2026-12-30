@@ -1,4 +1,4 @@
-# Free (2, 3, 6) Affine Button Machines: Conjugacy Reduction, Stick Tilings, and Pure-Kernel Height-100 Classification
+# Free 2-3-6 affine button machines: partial converse to Klarner (1982)
 
 Lean 4 + Mathlib (`v4.35.0`) formalization of the freeness classification (free generation by the three specified generators) for the ordered affine generator triple $(2x + a, 3x + b, 6x + c)$ generating $S(a, b, c)$ over a field of characteristic zero (`Solution.lean` and the proved `Free236Machines` library have `0 sorry`, `0 native_decide`, and standard axioms only; `Challenge.lean` intentionally holds `7` Palomar Comparator specification `sorry` placeholders).
 

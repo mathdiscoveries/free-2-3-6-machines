@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Free (2, 3, 6) Affine Button Machines: Conjugacy Reduction, Stick Tilings, and Pure-Kernel Height-100 Classification",
+  "title": "Free 2-3-6 affine button machines: partial converse to Klarner (1982)",
   "description": "Lean 4 + Mathlib formalization of the classification of free (2, 3, 6) affine semigroups up to height 100 (free-2-3-6-machines; 7 of 7 numbered results of the companion paper; Solution.lean and the proved Free236Machines library have zero sorry, zero native_decide, and standard axioms only, while Challenge.lean intentionally holds 7 Palomar Comparator specification sorry placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/free-2-3-6-machines",
   "upload_type": "software",
   "access_right": "open",
@@ -58,6 +58,41 @@
       "identifier": "https://doi.org/10.1142/S0218196791000146",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/math/0309224",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2507.06875",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2008.09170",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.22034",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2607.05219",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.10511",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.06467",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Unrefereed AI-assisted Lean 4 formalization. No human mathematician has yet refereed the proof."
