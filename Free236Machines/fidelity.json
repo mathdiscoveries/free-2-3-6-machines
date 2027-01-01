@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "Free236Machines",
   "discipline": "pure-math",
-  "sources_sha256": "1e0e1c4ee7979220108e86340fff37df08229356774c3b0e6a988529b206cc28",
+  "sources_sha256": "7425d157775ebd4981cf42c2752dd08d90537c9ca03a4388fd318f1385500001",
   "scope": {
     "axiom_reports": 134,
     "compared_theorems": 7,
@@ -171,5 +171,6 @@
   "verdict": "PASS",
   "blocking_reds": 0,
   "external_hypotheses": [],
-  "open_problems": []
+  "open_problems": [],
+  "shipped_source_files": 22
 }

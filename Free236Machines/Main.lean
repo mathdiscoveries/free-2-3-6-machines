@@ -32,7 +32,7 @@ namespace Free236Machines
 Over any field `K`, if `2a ≠ b`, `2a' ≠ b'` and the triples `(a, b, c)` and `(a', b', c')` have
 the same ratio `(5a - c)/(2a - b)`, then one is free if and only if the other is. The degenerate
 case `2a = b` is `not_isFree_of_two_mul_eq`, and `exists_conj_of_ratio_eq` gives the affine
-conjugacy of two such triples. -/
+conjugacy of two nondegenerate triples with equal ratios. -/
 theorem main_ratio_decides_freeness {K : Type*} [Field K]
     (a b c a' b' c' : K)
     (hnd : 2 * a ≠ b) (hnd' : 2 * a' ≠ b')
